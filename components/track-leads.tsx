@@ -2,7 +2,7 @@
 
 import { useEffect } from "react"
 
-// Sends Google Analytics an event for every Call, WhatsApp and quote tap
+// Sends Google Analytics an event for every Call, WhatsApp, email and quote tap
 export function TrackLeads() {
   useEffect(() => {
     function onClick(event: MouseEvent) {
@@ -16,7 +16,9 @@ export function TrackLeads() {
           ? "call_click"
           : href.startsWith("https://wa.me/")
             ? "whatsapp_click"
-            : null
+            : href.startsWith("mailto:")
+              ? "email_click"
+              : null
       if (!name) return
 
       const w = window as typeof window & { gtag?: (...args: unknown[]) => void }
