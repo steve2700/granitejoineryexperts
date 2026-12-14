@@ -267,9 +267,9 @@ export default function AboutPage() {
               asChild
               className="border-white text-white hover:bg-white hover:text-amber-600 text-lg px-8"
             >
-              <a href="tel:+27-11-XXX-XXXX">
+              <a href="tel:+27676014490">
                 <Phone className="mr-2 w-5 h-5" />
-                Call: 011-XXX-XXXX
+                Call: 067 601 4490
               </a>
             </Button>
           </div>

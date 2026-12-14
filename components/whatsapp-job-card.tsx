@@ -215,6 +215,7 @@ export function WhatsAppJobCard() {
         {/* Send */}
         <a
           href={ready ? href : undefined}
+          data-quote
           target="_blank"
           rel="noopener noreferrer"
           aria-disabled={!ready}

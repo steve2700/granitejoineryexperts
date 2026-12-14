@@ -10,6 +10,7 @@ import { AnalyticsProvider } from "@/components/analytics-provider"
 import { ThemeProvider } from "@/components/theme-provider"
 import { Toaster } from "@/components/ui/toaster"
 import { Suspense } from "react"
+import { TrackLeads } from "@/components/track-leads"
 
 const inter = Inter({ subsets: ["latin"] })
 
@@ -326,6 +327,7 @@ export default function RootLayout({
                 <Footer />
               </div>
               <FloatingWhatsApp />
+              <TrackLeads />
               <GoogleBusinessSchema
                 businessName="Granite Carpentry"
                 description="Professional carpenter and granite installation specialists in Johannesburg. Kitchen renovations, built-in cupboards, and stone installations with 5-star service."
