@@ -9,18 +9,18 @@ import { CheckCircle, ArrowRight, Phone, Star, Award, Building2, MapPin, Clock, 
 
 export const metadata: Metadata = {
   title:
-    "Best Carpenter Sandton 2026 | Kitchen Renovations & Built-in Cupboards | Free Quote",
+    "Carpenter Sandton | Kitchens, Cupboards & Plumbing",
   description:
-    "★★★★★ #1 Carpenter & Plumber in Sandton. Expert kitchen renovations, luxury built-in cupboards & 24/7 emergency plumbing. Serving Rosebank, Hyde Park, Illovo. Licensed & insured. Call 067 601 4490",
+    "Carpenter and plumber in Rosebank, Hyde Park and Illovo: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Sandton, plumber Sandton, kitchen renovation Sandton, carpenter Rosebank, carpenter Hyde Park, carpenter Illovo, granite installation Sandton, built-in cupboards Sandton, emergency plumbing Sandton, quartz countertops Sandton, carpenter near me Sandton",
   alternates: {
     canonical: "https://granitecarpentry.co.za/areas/sandton",
   },
   openGraph: {
-    title: "Best Carpenter Sandton 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Sandton | Kitchens, Cupboards & Plumbing",
     description:
-      "★★★★★ #1 Carpenter & Plumber in Sandton. Expert kitchen renovations, luxury built-in cupboards & 24/7 emergency plumbing. Free quotes. Call 067 601 4490",
+      "Carpenter and plumber in Rosebank, Hyde Park and Illovo: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/sandton",
     images: [
       {

@@ -6,15 +6,15 @@ import { CheckCircle2, Phone, MapPin, Clock, Award, Shield, Hammer, Home } from 
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Countertop Cutting Service Gauteng | Stove & Hob Cutouts 2026',
+  title: "Countertop Cutting Gauteng | Hob & Sink Cutouts",
   description:
-    'Professional countertop cutting service across Gauteng. Stove and hob cutouts, sink cutouts, edge finishing, and cabinet modifications. Fast turnaround. Call 067 601 4490',
+    "Countertop cutting across Gauteng: stove and hob cutouts, sink cutouts, edge finishing and cabinet modifications. Fast turnaround.",
   keywords:
     'countertop cutting service Gauteng, granite countertop cutting, quartz countertop cutting, hob cutout service, sink cutout service, stove space modification, countertop edge finishing, cabinet modification for stove, kitchen modification Gauteng',
   openGraph: {
-    title: 'Countertop Cutting Service Gauteng | Stove & Hob Cutouts 2026',
+    title: "Countertop Cutting Gauteng | Hob & Sink Cutouts",
     description:
-      'Professional countertop cutting across Gauteng. Hob/sink cutouts, edge finishing, and kitchen modifications with clean results.',
+      "Countertop cutting across Gauteng: stove and hob cutouts, sink cutouts, edge finishing and cabinet modifications. Fast turnaround.",
     url: 'https://granitecarpentry.co.za/countertop-cutting-service-gauteng',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',

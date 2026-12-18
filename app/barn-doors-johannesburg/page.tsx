@@ -5,12 +5,12 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "★★★★★ Best Barn Door Installation Johannesburg 2026 | Sliding Doors",
-  description: "★★★★★ Professional barn door installation in Johannesburg. Custom sliding barn doors, rustic & modern designs. Space-saving solutions for homes & offices. FREE quotes & expert fitting.",
+  title: "Barn Door Installation Johannesburg | Sliding Doors",
+  description: "Sliding barn doors installed in Johannesburg: rustic and modern designs, space-saving for homes and offices. Free quotes.",
   keywords: "barn doors Johannesburg, sliding barn doors Johannesburg, barn door installation Johannesburg, rustic barn doors, modern barn doors, space saving doors Johannesburg, barn door hardware Johannesburg, custom barn doors",
   openGraph: {
-    title: "Best Barn Door Installation Johannesburg 2026 | Granite Carpentry",
-    description: "Professional barn door installation services in Johannesburg. Custom sliding barn doors, rustic & modern designs.",
+    title: "Barn Door Installation Johannesburg | Sliding Doors",
+    description: "Sliding barn doors installed in Johannesburg: rustic and modern designs, space-saving for homes and offices. Free quotes.",
     url: "https://granitecarpentry.co.za/barn-doors-johannesburg",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

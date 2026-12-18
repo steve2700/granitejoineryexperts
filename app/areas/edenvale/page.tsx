@@ -7,15 +7,15 @@ import { CheckCircle, Phone, Star, MapPin, Award, Users, Clock, Shield, Gem } fr
 
 export const metadata: Metadata = {
   title:
-    "★★★★★ Best Carpenter & Plumber Edenvale 2026 | #1 Quality Kitchen Renovations, Built-in Cupboards & Professional Plumbing",
+    "Carpenter Edenvale | Kitchens, Cupboards & Plumbing",
   description:
-    "★★★★★ #1 quality carpenter & plumber in Edenvale 2026. Premium kitchen renovations, built-in cupboards, granite installations & professional plumbing services. 450+ East Rand projects. FREE quotes. Licensed & insured. Call 067 601 4490.",
+    "Carpenter and plumber in Edenvale: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "best carpenter Edenvale, quality plumber Edenvale 2026, kitchen renovation Edenvale, built-in cupboards Edenvale, granite installation Edenvale, professional plumbing Edenvale, premium carpenter Edenvale, professional carpentry Edenvale, #1 carpenter Edenvale, carpenter near me Edenvale, Bedfordview carpenter, Germiston carpenter, East Rand carpenter, emergency plumbing Edenvale, Edenvale kitchen renovations 2026, Edenvale plumber 2026",
   openGraph: {
-    title: "★★★★★ Best Carpenter & Plumber Edenvale 2026 | #1 Quality Services",
+    title: "Carpenter Edenvale | Kitchens, Cupboards & Plumbing",
     description:
-      "★★★★★ #1 quality carpenter & plumber in Edenvale. Premium kitchen renovations, built-in cupboards, granite installations & professional plumbing services. 450+ East Rand projects. FREE quotes.",
+      "Carpenter and plumber in Edenvale: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/edenvale",
   },
   alternates: {

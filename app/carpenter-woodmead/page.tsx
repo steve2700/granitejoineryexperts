@@ -8,18 +8,18 @@ import { Badge } from "@/components/ui/badge"
 import { CheckCircle, ArrowRight, Phone, Star, Award, Building2, MapPin, Clock, Shield, Users, Home } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Carpenter Woodmead 2026 | Kitchen Renovations & Built-in Cupboards | Same Day Quotes",
+  title: "Carpenter Woodmead | Kitchens, Cupboards & Granite",
   description:
-    "★★★★★ #1 Carpenter in Woodmead. Expert kitchen renovations, luxury built-in cupboards & granite installations. 50+ completed Woodmeadprojects. Licensed & insured. Call 067 601 4490",
+    "Carpenter in Woodmead: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
   keywords:
     "carpenter Woodmead, kitchen renovation Woodmead, built-in cupboards Woodmead, granite installation Woodmead, carpenter near me Woodmead, Woodmeadcarpenter, kitchen cabinets Woodmead, cupboards Woodmead, best carpenter Woodmead",
   alternates: {
     canonical: "https://granitecarpentry.co.za/carpenter-woodmead",
   },
   openGraph: {
-    title: "Carpenter Woodmead 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Woodmead | Kitchens, Cupboards & Granite",
     description:
-      "★★★★★ #1 Carpenter in Woodmead. Expert kitchen renovations, luxury built-in cupboards & granite installations. Call 067 601 4490",
+      "Carpenter in Woodmead: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/carpenter-woodmead",
     images: [
       {

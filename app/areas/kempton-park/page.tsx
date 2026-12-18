@@ -20,18 +20,18 @@ import {
 
 export const metadata: Metadata = {
   title:
-    "Best Carpenter & Plumber Kempton Park 2026 | Kitchen Renovations, Joinery Services & Airport Area Plumbing | Free Quotes",
+    "Carpenter Kempton Park | Kitchens, Cupboards & Plumbing",
   description:
-    "★★★★★ #1 Rated Carpenter & Plumber in Kempton Park near OR Tambo. Expert kitchen renovations, professional joinery, built-in cupboards & airport area plumbing. Serving Edenvale, Bedfordview, Boksburg. Licensed & insured. Call 067 601 4490",
+    "Carpenter and plumber in Kempton Park near OR Tambo: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Kempton Park, plumber Kempton Park, kitchen renovation Kempton Park, built-in cupboards Kempton Park, granite installation Kempton Park, airport plumbing Kempton Park, carpenter Edenvale, carpenter Bedfordview, joinery Kempton Park, kitchen cabinets Kempton Park, best carpenter Kempton Park, affordable carpenter Kempton Park, OR Tambo carpenter, East Rand carpenter, emergency plumbing Kempton Park",
   alternates: {
     canonical: "https://granitecarpentry.co.za/areas/kempton-park",
   },
   openGraph: {
-    title: "Best Carpenter & Plumber Kempton Park 2026 | Kitchen Renovations & Joinery Services",
+    title: "Carpenter Kempton Park | Kitchens, Cupboards & Plumbing",
     description:
-      "★★★★★ #1 Rated Carpenter & Plumber in Kempton Park. Expert kitchen renovations, joinery services & airport area plumbing. Free quotes. Call 067 601 4490",
+      "Carpenter and plumber in Kempton Park near OR Tambo: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/kempton-park",
     images: [
       {

@@ -5,15 +5,15 @@ import { Card } from "@/components/ui/card"
 import { Phone, Mail, MapPin, Clock, Award, Shield, CheckCircle2, Star, ArrowRight } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "★★★★★ Premium Quartz Countertops Installation Johannesburg | Granite Carpentry",
+  title: "Quartz Countertops Johannesburg | Caesarstone & Silestone",
   description:
-    "★★★★★ Expert quartz countertop installation in Johannesburg, Sandton & Pretoria. Caesarstone, Silestone, engineered stone, low-maintenance. Free quotes. Quality guaranteed.",
+    "Quartz countertops installed in Johannesburg, Sandton and Pretoria: Caesarstone, Silestone and engineered stone. Free quotes.",
   keywords:
     "quartz countertops Johannesburg, Caesarstone installation, Silestone countertops, engineered quartz, quartz countertops Sandton, quartz countertops Pretoria, kitchen quartz countertops, bathroom quartz vanity, quartz vs granite, marble-look quartz, non-porous countertops, stain-resistant countertops, quartz installation Gauteng",
   openGraph: {
-    title: "Premium Quartz Countertops Installation Johannesburg | Granite Carpentry",
+    title: "Quartz Countertops Johannesburg | Caesarstone & Silestone",
     description:
-      "Expert quartz countertop installation in Johannesburg, Sandton & Pretoria. Caesarstone, Silestone, low-maintenance. Free quotes.",
+      "Quartz countertops installed in Johannesburg, Sandton and Pretoria: Caesarstone, Silestone and engineered stone. Free quotes.",
     url: "https://granitecarpentry.co.za/quartz-countertops",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

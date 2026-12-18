@@ -6,15 +6,15 @@ import { CheckCircle2, Phone, MapPin, Clock, Award, Shield, Hammer, Home } from 
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Door Lock Replacement Gauteng | Latch & Handle Install 2026',
+  title: "Door Lock Replacement Gauteng | Latches & Locksets",
   description:
-    'Door lock replacement across Gauteng. Replace latches, privacy locks, handles and locksets fast. Fix doors that won’t open/close properly. Free quotes. Call 067 601 4490',
+    "Latches, privacy locks, handles and locksets replaced across Gauteng, including doors that won't open or close properly. Free quotes.",
   keywords:
     'door lock replacement Gauteng, latch replacement near me, door handle replacement service, privacy lock installation, lock failure door repair, door won’t close fix, door latch repair Gauteng, urgent locksmith carpenter Gauteng',
   openGraph: {
-    title: 'Door Lock Replacement Gauteng | Latch & Handle Install 2026',
+    title: "Door Lock Replacement Gauteng | Latches & Locksets",
     description:
-      'Fast door lock and latch replacements across Gauteng. Fix lock failures, replace handles, privacy locks and locksets.',
+      "Latches, privacy locks, handles and locksets replaced across Gauteng, including doors that won't open or close properly. Free quotes.",
     url: 'https://granitecarpentry.co.za/door-lock-replacement-gauteng',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',

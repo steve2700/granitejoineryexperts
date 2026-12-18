@@ -5,12 +5,12 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Phone, Mail, MapPin, Clock, CheckCircle, ArrowRight, Shield, Award, Wrench } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Pivot Doors Installation | Custom Pivot Door Systems | Granite Carpentry',
-  description: 'Professional pivot door installation services in Johannesburg and Pretoria. Custom pivot doors with premium hardware, modern designs, and expert craftsmanship. Get a free quote today.',
+  title: "Pivot Door Installation | Custom Pivot Doors",
+  description: "Custom pivot doors with quality hardware and modern designs, installed in Johannesburg and Pretoria. Free quote.",
   keywords: 'pivot doors, pivot door installation, custom pivot doors, modern pivot doors, pivot door hardware, pivot door systems, Johannesburg pivot doors, Pretoria pivot doors, luxury pivot doors',
   openGraph: {
-    title: 'Expert Pivot Door Installation Services | Granite Carpentry',
-    description: 'Transform your entrance with custom pivot doors. Professional installation, premium hardware, and stunning designs for residential and commercial properties.',
+    title: "Pivot Door Installation | Custom Pivot Doors",
+    description: "Custom pivot doors with quality hardware and modern designs, installed in Johannesburg and Pretoria. Free quote.",
     type: 'website',
   },
 }

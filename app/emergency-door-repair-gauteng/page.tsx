@@ -5,15 +5,15 @@ import { CheckCircle2, Phone, MapPin, Clock, Award, Shield, Hammer, Home } from 
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Emergency Door Repair Gauteng | Same-Day Door Fixes 2026',
+  title: "Emergency Door Repair Gauteng | Same-Day Service",
   description:
-    'Fast emergency door repair across Gauteng. Same-day service for broken doors, kicked-in doors, lock failures, door alignment and urgent replacements. Free quotes. Call 067 601 4490',
+    "Broken or kicked-in door? Lock failure? Same-day emergency door repair across Gauteng, including alignment and urgent replacements. Call 067 601 4490.",
   keywords:
     'emergency door repair Gauteng, same day door repair, urgent door repair near me, door kicked in repair, broken door repair, lock failure door repair, door latch replacement, door handle replacement, door alignment repair, internal door replacement Gauteng, emergency carpenter Gauteng',
   openGraph: {
-    title: 'Emergency Door Repair Gauteng | Same-Day Door Fixes 2026',
+    title: "Emergency Door Repair Gauteng | Same-Day Service",
     description:
-      'Same-day emergency door repairs across Gauteng. Kicked-in doors, lock failures, broken doors, urgent replacements & alignment fixes.',
+      "Broken or kicked-in door? Lock failure? Same-day emergency door repair across Gauteng, including alignment and urgent replacements. Call 067 601 4490.",
     url: 'https://granitecarpentry.co.za/emergency-door-repair-gauteng',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',

@@ -5,15 +5,15 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle2, Phone, Clock, Shield, Award, MapPin, Star } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Ceiling Installation Bryanston | Professional Ceiling Contractors 2026",
+  title: "Ceiling Installation Bryanston | Suspended & Gypsum",
   description:
-    "Expert ceiling installation services in Bryanston. Suspended ceilings, gypsum ceilings, acoustic solutions. Licensed contractors, 5-year warranty. Call 079 468 7537 for free quotes.",
+    "Ceiling installation in Bryanston: suspended ceilings, gypsum ceilings and acoustic solutions. Free quotes.",
   keywords:
     "ceiling installation Bryanston, suspended ceilings Bryanston, gypsum ceiling Bryanston, acoustic ceiling installation, ceiling contractors Bryanston, professional ceiling installers",
   openGraph: {
-    title: "Ceiling Installation Bryanston | Professional Ceiling Contractors 2026",
+    title: "Ceiling Installation Bryanston | Suspended & Gypsum",
     description:
-      "Expert ceiling installation services in Bryanston. Suspended ceilings, gypsum ceilings, acoustic solutions. Licensed contractors, 5-year warranty.",
+      "Ceiling installation in Bryanston: suspended ceilings, gypsum ceilings and acoustic solutions. Free quotes.",
     url: "https://granitecarpentry.co.za/ceiling-installation-bryanston",
     siteName: "Granite Carpentry & Joinery Experts",
     locale: "en_ZA",

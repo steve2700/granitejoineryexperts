@@ -9,15 +9,15 @@ import { Phone, Star, CheckCircle, Clock, Shield, MapPin, ArrowRight, Quote, Bui
 
 export const metadata: Metadata = {
   title:
-    "Industrial Carpenter & Plumber Germiston | Commercial Carpentry, Granite Installation & Industrial Plumbing | Granite Carpentry",
+    "Carpenter Germiston | Kitchens, Cupboards & Plumbing",
   description:
-    "Industrial carpenter & plumber services in Germiston. Commercial carpentry, kitchen renovations, built-in cupboards, granite installation & industrial plumbing. Licensed & insured. Call 067 601 4490 for free quote.",
+    "Carpenter and plumber in Germiston: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Germiston, industrial plumber Germiston, commercial carpentry Germiston, kitchen renovations Germiston, built-in cupboards Germiston, granite installation Germiston, industrial plumbing Germiston",
   openGraph: {
-    title: "Industrial Carpenter Germiston | Commercial Carpentry & Granite Installation",
+    title: "Carpenter Germiston | Kitchens, Cupboards & Plumbing",
     description:
-      "Industrial carpenter services in Germiston. Commercial carpentry, kitchen renovations, built-in cupboards, granite installation. Licensed & insured.",
+      "Carpenter and plumber in Germiston: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/germiston",
     siteName: "Granite Carpentry",
     images: [
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Industrial Carpenter Germiston | Commercial Carpentry & Granite Installation",
+    title: "Carpenter Germiston | Kitchens, Cupboards & Plumbing",
     description:
-      "Industrial carpenter services in Germiston. Commercial carpentry, kitchen renovations, built-in cupboards, granite installation. Licensed & insured.",
+      "Carpenter and plumber in Germiston: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     images: ["https://granitecarpentry.co.za/og-image.png"],
   },
   alternates: {

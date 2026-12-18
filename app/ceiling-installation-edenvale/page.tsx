@@ -6,9 +6,9 @@ import { Badge } from "@/components/ui/badge"
 import { Phone, ArrowRight, Building } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Ceiling Installation Edenvale 2026 | Professional Ceiling Services",
+  title: "Ceiling Installation Edenvale | Suspended & Acoustic",
   description:
-    "Professional ceiling installation in Edenvale. Suspended ceilings, acoustic ceilings, false ceilings. Residential & commercial. 5-star rated. Free quotes. Call 067 601 4490.",
+    "Suspended, acoustic and false ceilings installed in Edenvale for homes and businesses. Free quotes.",
   keywords:
     "ceiling installation Edenvale, suspended ceilings Edenvale, acoustic ceilings Edenvale, false ceiling Edenvale, ceiling contractors Edenvale, ceiling tiles Edenvale, office ceilings Edenvale, residential ceilings Edenvale, ceiling cost Edenvale, ceiling installation cost Edenvale",
 }

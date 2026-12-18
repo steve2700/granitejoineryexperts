@@ -6,9 +6,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle, ArrowRight, Phone, Star, Award, Home } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Trusted Carpenter & Plumber Randburg | Kitchen Renovations, Built-in Cupboards & Emergency Plumbing",
+  title: "Carpenter Randburg | Kitchens, Cupboards & Plumbing",
   description:
-    "Trusted carpenter & plumber in Randburg with 5-star rating. Expert kitchen renovations, built-in cupboards, granite installation & emergency plumbing for Randburg, Northcliff, Ferndale. Affordable quality carpentry & plumbing. Free quotes.",
+    "Carpenter and plumber in Randburg, Northcliff and Ferndale: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Randburg, plumber Randburg, kitchen renovation Randburg, built-in cupboards Randburg, granite installation Randburg, emergency plumbing Randburg, carpenter Northcliff, kitchen cabinets Ferndale, affordable carpenter Randburg, trusted carpenter Randburg, best carpenter Randburg, custom carpentry Randburg, 24/7 plumber Randburg",
 }

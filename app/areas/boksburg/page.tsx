@@ -7,15 +7,15 @@ import { CheckCircle, Phone, Star, MapPin, Award, Users, Clock, Shield, Wrench, 
 
 export const metadata: Metadata = {
   title:
-    "★★★★★ Best Carpenter & Plumber Boksburg 2026 | #1 Reliable Kitchen Renovations, Built-in Cupboards & Emergency Plumbing",
+    "Carpenter Boksburg | Kitchens, Cupboards & Plumbing",
   description:
-    "★★★★★ #1 reliable carpenter & plumber in Boksburg 2026. Professional kitchen renovations, built-in cupboards, granite installations & emergency plumbing services. 400+ East Rand projects. FREE quotes. Licensed & insured. Call 067 601 4490.",
+    "Carpenter and plumber in Boksburg: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "best carpenter Boksburg, reliable plumber Boksburg 2026, kitchen renovation Boksburg, built-in cupboards Boksburg, granite installation Boksburg, emergency plumbing Boksburg, affordable carpenter Boksburg, professional carpentry Boksburg, #1 carpenter Boksburg, carpenter near me Boksburg, Benoni carpenter, Germiston carpenter, East Rand carpenter, 24/7 plumber Boksburg, Boksburg kitchen renovations 2026, Boksburg plumber 2026",
   openGraph: {
-    title: "★★★★★ Best Carpenter & Plumber Boksburg 2026 | #1 Reliable Services",
+    title: "Carpenter Boksburg | Kitchens, Cupboards & Plumbing",
     description:
-      "★★★★★ #1 reliable carpenter & plumber in Boksburg. Professional kitchen renovations, built-in cupboards, granite installations & emergency plumbing services. 400+ East Rand projects. FREE quotes.",
+      "Carpenter and plumber in Boksburg: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/boksburg",
   },
   alternates: {

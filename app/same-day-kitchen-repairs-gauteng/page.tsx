@@ -19,13 +19,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "Same-Day Kitchen Repairs Gauteng 2026 | Fast Kitchen Fix Service",
+  title: "Same-Day Kitchen Repairs Gauteng | Fast Kitchen Fix Service",
   description:
-    "Same-day kitchen repairs across Gauteng. Broken cupboard doors, hinges, handles, countertops & more fixed today. Rapid response. Call 067 601 4490 for immediate help!",
+    "Broken cupboard doors, hinges, handles and countertops fixed fast across Gauteng. Same-day kitchen repairs: call 067 601 4490.",
   openGraph: {
-    title: "Same-Day Kitchen Repairs Gauteng | Fixed Today",
+    title: "Same-Day Kitchen Repairs Gauteng | Fast Kitchen Fix Service",
     description:
-      "Fast same-day kitchen repair service across Gauteng. Broken cupboard doors, hinges, drawers, countertops fixed the same day you call.",
+      "Broken cupboard doors, hinges, handles and countertops fixed fast across Gauteng. Same-day kitchen repairs: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/same-day-kitchen-repairs-gauteng",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

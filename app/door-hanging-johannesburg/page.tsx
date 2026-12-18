@@ -13,16 +13,16 @@ const SLUG = "door-hanging-johannesburg"
 const CANONICAL = `https://granitecarpentry.co.za/${SLUG}`
 
 export const metadata: Metadata = {
-  title: `Door Hanging ${CITY} 2026 | Door Fitters, Hinges, Locks & Door Repairs | Same-Day Quotes`,
+  title: "Door Hanging Johannesburg | Same-Day Door Repairs",
   description:
-    `★★★★★ Door hanging in ${CITY}. We hang internal & external doors, fix doors that don’t close, replace hinges, align doors, install locksets/handles, and do bathroom door replacements. Fast turnaround. Call 067 601 4490`,
+    "Door hanging in Johannesburg: internal and external doors hung, hinges replaced, sticking doors aligned and locks fitted. Call 067 601 4490.",
   keywords:
     `door hanging ${CITY}, door fitters ${CITY}, hang a door ${CITY}, interior door hanging ${CITY}, external door hanging ${CITY}, door won’t close repair ${CITY}, door hinge repair ${CITY}, door alignment ${CITY}, door scraping floor ${CITY}, door latch alignment ${CITY}, strike plate adjustment ${CITY}, lockset installation ${CITY}, door handle replacement ${CITY}, bathroom door replacement ${CITY}, hollow core door installation ${CITY}, solid door installation ${CITY}`,
   alternates: { canonical: CANONICAL },
   openGraph: {
-    title: `Door Hanging ${CITY} 2026 | Door Fitters, Hinges, Locks & Door Repairs`,
+    title: "Door Hanging Johannesburg | Same-Day Door Repairs",
     description:
-      `★★★★★ Door hanging in ${CITY}. Hanging, alignment, hinges, locks and fast door repairs. Call 067 601 4490`,
+      "Door hanging in Johannesburg: internal and external doors hung, hinges replaced, sticking doors aligned and locks fitted. Call 067 601 4490.",
     url: CANONICAL,
     images: [
       {

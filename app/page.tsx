@@ -1,4 +1,6 @@
 import Link from "next/link"
+import { ContactActions } from "@/components/contact-actions"
+import { QuoteFlowButton } from "@/components/quote-flow"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
@@ -248,11 +250,11 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="relative container mx-auto px-4 py-10 sm:py-14 lg:py-16">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
-            {/* Left: message, buttons, trust */}
+            {/* Left: message and contact buttons */}
             <div className="space-y-5 lg:space-y-6">
               <div className="space-y-4">
                 <Badge className="bg-amber-600 hover:bg-amber-700 text-white px-4 py-2">
-                  Johannesburg's #1 Rated Carpenter, Plumber & Granite Installer 2025
+                  Carpenter, Plumber & Granite Installer, Johannesburg & Gauteng
                 </Badge>
                 <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">
                   Expert Carpentry, Plumbing &{" "}
@@ -260,32 +262,21 @@ export default function HomePage() {
                   <span className="block">Services Johannesburg</span>
                 </h1>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
-                  Johannesburg's most trusted home improvement specialists. Door installation, granite cutting, kitchen
-                  renovations, built-in cupboards and 24/7 emergency plumbing, backed by 5-star reviews and a 24-month
-                  warranty across Gauteng.
+                  Doors, kitchens, built-in cupboards, granite countertops and emergency plumbing across Gauteng. Tell us
+                  what you need and get a free quote.
                 </p>
               </div>
 
-              {/* Buttons first, so they show without scrolling */}
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                <Button
-                  asChild
-                  size="lg"
-                  className="bg-amber-600 hover:bg-amber-700 text-base sm:text-lg px-6 sm:px-8 py-4 sm:py-6"
-                >
-                  <Link href="/contact">
-                    <Phone className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                    Get Free Quote
-                  </Link>
-                </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                  size="lg"
-                  className="border-white text-white hover:bg-white hover:text-slate-900 text-base sm:text-lg px-6 sm:px-8 py-4 sm:py-6 bg-transparent"
-                >
-                  <Link href="/portfolio">View Our Work</Link>
-                </Button>
+              {/* Three clear ways to reach us */}
+              <ContactActions tone="dark" />
+
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-1 text-sm sm:text-base">
+                <QuoteFlowButton className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-amber-300 underline-offset-4 hover:underline">
+                  Build a quote in 4 quick questions <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </QuoteFlowButton>
+                <Link href="/portfolio" className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-white underline-offset-4 hover:underline">
+                  See our work <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
               </div>
 
               {/* Instant quotes (mobile: here; desktop: under the image) */}
@@ -322,28 +313,27 @@ export default function HomePage() {
 
             {/* Right: image starts at the top and fills the height; Yebo note sits underneath on desktop */}
             <div className="flex flex-col gap-4">
-              <div className="relative min-h-[260px] sm:min-h-[340px] lg:min-h-[360px] flex-1 rounded-2xl overflow-hidden shadow-2xl">
-                <Image
-                  src="/granitecarpentry.webp"
-                  alt="Professional Carpenter, Plumber & Granite Installation Johannesburg"
-                  fill
+              <Link
+                href="/portfolio"
+                className="group relative block min-h-[260px] sm:min-h-[340px] lg:min-h-[360px] flex-1 overflow-hidden rounded-2xl shadow-2xl"
+              >
+                <img
+                  src="/portfolio/white-shaker-kitchen-navy-metro-tiles-johannesburg-800.webp"
+                  srcSet="/portfolio/white-shaker-kitchen-navy-metro-tiles-johannesburg-480.webp 480w, /portfolio/white-shaker-kitchen-navy-metro-tiles-johannesburg-800.webp 800w, /portfolio/white-shaker-kitchen-navy-metro-tiles-johannesburg-1200.webp 1200w"
                   sizes="(min-width: 1024px) 50vw, 100vw"
-                  className="object-cover"
-                  priority
+                  width={1200}
+                  height={1600}
+                  alt="White shaker kitchen with navy metro tile splashback installed by Granite Carpentry, Johannesburg"
+                  fetchPriority="high"
+                  className="absolute inset-0 h-full w-full object-cover object-bottom transition-transform duration-700 group-hover:scale-105 motion-reduce:transition-none"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
-                <div className="absolute bottom-4 sm:bottom-6 left-4 sm:left-6 right-4 sm:right-6">
-                  <div className="bg-white/90 backdrop-blur-sm rounded-lg p-3 sm:p-4">
-                    <div className="flex items-center justify-between">
-                      <div>
-                        <p className="font-semibold text-slate-900 text-sm sm:text-base">Quick Response</p>
-                        <p className="text-xs sm:text-sm text-slate-600">Call 067 601 4490</p>
-                      </div>
-                      <Phone className="h-6 w-6 sm:h-8 sm:w-8 text-amber-600" />
-                    </div>
-                  </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                <div className="absolute bottom-4 sm:bottom-6 left-4 sm:left-6">
+                  <span className="inline-flex items-center gap-2 rounded-full bg-white/90 px-4 py-2 text-sm font-semibold text-slate-900">
+                    See more of our work <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </span>
                 </div>
-              </div>
+              </Link>
               <div className="hidden lg:block">{yeboCallout}</div>
             </div>
           </div>

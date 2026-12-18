@@ -22,13 +22,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "Carpenter Near Me Johannesburg 2026 | Local Carpenter Available Today",
+  title: "Carpenter Near Me in Johannesburg | Same-Day Available",
   description:
-    "Looking for a carpenter near you in Johannesburg? Local, trusted, same-day available. Doors, cupboards, kitchens, built-ins & more. Call 067 601 4490 — we come to you!",
+    "Local carpenter in Johannesburg for doors, cupboards, kitchens and built-ins. Same-day available, and we come to you. Call 067 601 4490.",
   openGraph: {
-    title: "Carpenter Near Me Johannesburg | Local Carpenter Available Today",
+    title: "Carpenter Near Me in Johannesburg | Same-Day Available",
     description:
-      "Find a trusted local carpenter in Johannesburg. Same-day available across Sandton, Randburg, Fourways, Midrand & all of Gauteng. Call now.",
+      "Local carpenter in Johannesburg for doors, cupboards, kitchens and built-ins. Same-day available, and we come to you. Call 067 601 4490.",
     url: "https://granitecarpentry.co.za/carpenter-near-me-johannesburg",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

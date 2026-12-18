@@ -6,15 +6,15 @@ import { CheckCircle2, Phone, MapPin, Clock, Award, Shield, Hammer, Home } from 
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Cupboard Door Repair Gauteng | Hinges & Alignment Fixes 2026',
+  title: "Cupboard Door Repair Gauteng | Hinges & Alignment",
   description:
-    'Cupboard door repair across Gauteng. Fix loose hinges, broken cupboard doors, misalignment and handle replacements for kitchens and bedrooms. Free quotes. Call 067 601 4490',
+    "Loose hinges, broken cupboard doors, misalignment and handle replacements for kitchens and bedrooms across Gauteng. Free quotes.",
   keywords:
     'cupboard door repair Gauteng, cabinet hinge replacement, kitchen cupboard door repair, cupboard hinge repair near me, cupboard door alignment, cabinet door won’t close, cupboard handle replacement, small carpentry repairs Gauteng',
   openGraph: {
-    title: 'Cupboard Door Repair Gauteng | Hinges & Alignment Fixes 2026',
+    title: "Cupboard Door Repair Gauteng | Hinges & Alignment",
     description:
-      'Fast cupboard door repairs across Gauteng. Fix hinges, alignment, handles and cupboard doors that won’t close.',
+      "Loose hinges, broken cupboard doors, misalignment and handle replacements for kitchens and bedrooms across Gauteng. Free quotes.",
     url: 'https://granitecarpentry.co.za/cupboard-door-repair-gauteng',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',

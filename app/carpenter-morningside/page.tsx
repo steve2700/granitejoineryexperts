@@ -8,18 +8,18 @@ import { Badge } from "@/components/ui/badge"
 import { CheckCircle, ArrowRight, Phone, Star, Award, Building2, MapPin, Clock, Shield, Users, Home } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Carpenter MorningSide 2026 | Kitchen Renovations & Built-in Cupboards | Same Day Quotes",
+  title: "Carpenter Morningside | Kitchens, Cupboards & Granite",
   description:
-    "★★★★★ #1 Carpenter in MorningSide. Expert kitchen renovations, luxury built-in cupboards & granite installations. 50+ completed MorningSide projects. Licensed & insured. Call 067 601 4490",
+    "Carpenter in Morningside: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
   keywords:
     "carpenter MorningSide, kitchen renovation MorningSide, built-in cupboards MorningSide, granite installation MorningSide, carpenter near me MorningSide, MorningSide carpenter, kitchen cabinets MorningSide, cupboards MorningSide, best carpenter MorningSide",
   alternates: {
     canonical: "https://granitecarpentry.co.za/carpenter-morningside",
   },
   openGraph: {
-    title: "Carpenter MorningSide 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Morningside | Kitchens, Cupboards & Granite",
     description:
-      "★★★★★ #1 Carpenter in MorningSide. Expert kitchen renovations, luxury built-in cupboards & granite installations. Call 067 601 4490",
+      "Carpenter in Morningside: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/carpenter-morningside",
     images: [
       {

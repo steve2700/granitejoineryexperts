@@ -8,18 +8,18 @@ import { Badge } from "@/components/ui/badge"
 import { CheckCircle, ArrowRight, Phone, Star, Award, Building2, MapPin, Clock, Shield, Users, Home } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Carpenter Illovo 2026 | Kitchen Renovations & Built-in Cupboards | Same Day Quotes",
+  title: "Carpenter Illovo | Kitchens, Cupboards & Granite",
   description:
-    "★★★★★ #1 Carpenter in Illovo. Expert kitchen renovations, luxury built-in cupboards & granite installations. 50+ completed Illovo projects. Licensed & insured. Call 067 601 4490",
+    "Carpenter in Illovo: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
   keywords:
     "carpenter Illovo, kitchen renovation Illovo, built-in cupboards Illovo, granite installation Illovo, carpenter near me Illovo, Illovo carpenter, kitchen cabinets Illovo, cupboards Illovo, best carpenter Illovo",
   alternates: {
     canonical: "https://granitecarpentry.co.za/carpenter-illovo",
   },
   openGraph: {
-    title: "Carpenter Illovo 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Illovo | Kitchens, Cupboards & Granite",
     description:
-      "★★★★★ #1 Carpenter in Illovo. Expert kitchen renovations, luxury built-in cupboards & granite installations. Call 067 601 4490",
+      "Carpenter in Illovo: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/carpenter-illovo",
     images: [
       {

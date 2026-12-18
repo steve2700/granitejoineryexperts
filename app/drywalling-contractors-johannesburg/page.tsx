@@ -5,15 +5,15 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle2, Phone, Mail, MapPin, Star, Award, Shield, Users, Hammer } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Drywalling Contractors Johannesburg | Expert Drywall Services 2026",
+  title: "Drywalling Contractors Johannesburg | Install & Repair",
   description:
-    "Professional drywalling contractors in Johannesburg. Expert drywall installation, repair, and finishing services for residential and commercial properties. Free quotes available.",
+    "Drywall installation, repair and finishing in Johannesburg for homes and commercial properties. Free quotes.",
   keywords:
     "drywalling contractors Johannesburg, drywall contractors Johannesburg, drywall installation Johannesburg, drywall services Johannesburg, professional drywalling Johannesburg",
   openGraph: {
-    title: "Drywalling Contractors Johannesburg | Expert Drywall Services 2026",
+    title: "Drywalling Contractors Johannesburg | Install & Repair",
     description:
-      "Professional drywalling contractors in Johannesburg offering expert installation, repair, and finishing services for all property types.",
+      "Drywall installation, repair and finishing in Johannesburg for homes and commercial properties. Free quotes.",
     url: "https://granitecarpentry.co.za/drywalling-contractors-johannesburg",
     siteName: "Granite Carpentry & Joinery Experts",
     locale: "en_ZA",

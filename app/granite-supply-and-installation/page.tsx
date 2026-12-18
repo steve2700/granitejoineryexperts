@@ -6,15 +6,15 @@ import { Badge } from "@/components/ui/badge"
 import { Phone, Mail, MapPin, Clock, CheckCircle, ArrowRight, Package } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Granite Supply & Installation Johannesburg | Premium Stone Suppliers 2026",
+  title: "Granite Supply & Installation Johannesburg | From R900/m²",
   description:
-    "Complete granite supply and installation services in Johannesburg. Import & local granite slabs, expert fabrication, professional installation from R900/m². Free quotes & delivery available.",
+    "Granite slabs supplied, fabricated and installed in Johannesburg, import and local stone, from R900/m². Free quotes and delivery available.",
   keywords:
     "granite supply johannesburg, granite installation gauteng, granite suppliers sandton, stone supply pretoria, granite slabs centurion, kitchen granite midrand, granite fabrication randburg",
   openGraph: {
-    title: "Granite Supply & Installation Johannesburg | Premium Stone Suppliers",
+    title: "Granite Supply & Installation Johannesburg | From R900/m²",
     description:
-      "Complete granite supply and installation services. Premium imported and local granite slabs with expert fabrication and professional installation.",
+      "Granite slabs supplied, fabricated and installed in Johannesburg, import and local stone, from R900/m². Free quotes and delivery available.",
     url: "https://granitecarpentry.co.za/granite-supply-and-installation",
   },
   alternates: {

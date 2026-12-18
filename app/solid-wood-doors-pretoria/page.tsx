@@ -5,11 +5,11 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Check, Home, Clock, Award, Phone, MapPin, Star } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: "★★★★★ Solid Wood Doors Pretoria 2026 | #1 Custom Wooden Door Installation",
-  description: "★★★★★ #1 solid wood door specialists in Pretoria. Expert craftsmanship in meranti, oak, mahogany & pine doors. 300+ Tshwane installations. FREE quotes & design consultation.",
+  title: "Solid Wood Doors Pretoria | Meranti, Oak & Pine",
+  description: "Solid wood doors in meranti, oak, mahogany and pine, made and installed in Pretoria. Free quotes and design consultation.",
   openGraph: {
-    title: "Solid Wood Doors Pretoria | Custom Wooden Door Installation",
-    description: "Premium solid wood door installation in Pretoria. Custom meranti, oak, mahogany & pine doors. FREE design consultation.",
+    title: "Solid Wood Doors Pretoria | Meranti, Oak & Pine",
+    description: "Solid wood doors in meranti, oak, mahogany and pine, made and installed in Pretoria. Free quotes and design consultation.",
     url: "https://granitecarpentry.co.za/solid-wood-doors-pretoria",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

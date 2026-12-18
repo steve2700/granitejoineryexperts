@@ -9,18 +9,18 @@ import { CheckCircle, ArrowRight, Phone, Star, Award, Building2, MapPin, Clock, 
 
 export const metadata: Metadata = {
   title:
-    "Best Carpenter Pretoria 2026 | Kitchen Renovations & Built-in Cupboards | Free Quote",
+    "Carpenter Pretoria | Kitchens, Cupboards & Plumbing",
   description:
-    "★★★★★ #1 Carpenter & Plumber in Pretoria & Centurion. Expert kitchen renovations, built-in cupboards & 24/7 emergency plumbing. Licensed & insured. Call 067 601 4490 for same-day quotes.",
+    "Carpenter and plumber in Pretoria and Centurion: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Pretoria, kitchen renovation Pretoria Centurion, carpenter Waterkloof, carpenter Lynnwood, carpenter Menlyn, carpenter Groenkloof, carpenter Faerie Glen, carpenter Sunnyside, built-in cupboards Pretoria, granite installation Pretoria, plumber Pretoria, carpenter near me Pretoria",
   alternates: {
     canonical: "https://granitecarpentry.co.za/areas/pretoria",
   },
   openGraph: {
-    title: "Best Carpenter Pretoria 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Pretoria | Kitchens, Cupboards & Plumbing",
     description:
-      "★★★★★ #1 Carpenter & Plumber serving Pretoria & Centurion. Expert kitchen renovations, granite installation & 24/7 emergency plumbing. Free quotes. Call 067 601 4490",
+      "Carpenter and plumber in Pretoria and Centurion: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/pretoria",
     images: [
       {

@@ -8,15 +8,15 @@ import { Input } from "@/components/ui/input"
 import { Calendar, Clock, User, ArrowRight, Search, Hammer } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "★★★★★ Professional Carpentry Blog | Expert Tips & Guides 2026",
+  title: "Carpentry Blog | Tips & Guides for Gauteng Homes",
   description:
-    "★★★★★ Expert carpentry tips, kitchen renovation guides, and home improvement advice from Johannesburg's #1 rated carpenter. Free professional insights and project ideas for 2026.",
+    "Carpentry tips, kitchen renovation guides and home improvement advice for Johannesburg and Gauteng homeowners.",
   keywords:
     "carpentry blog 2026, kitchen renovation tips, home improvement guides, carpentry advice, DIY tips, professional carpenter blog, Johannesburg carpentry",
   openGraph: {
-    title: "★★★★★ Professional Carpentry Blog | Expert Tips & Guides 2026",
+    title: "Carpentry Blog | Tips & Guides for Gauteng Homes",
     description:
-      "Expert carpentry tips, kitchen renovation guides, and home improvement advice from Johannesburg's #1 rated carpenter for 2026.",
+      "Carpentry tips, kitchen renovation guides and home improvement advice for Johannesburg and Gauteng homeowners.",
     images: [{ url: "/granite-carpentry.webp", width: 1200, height: 630 }],
   },
 }

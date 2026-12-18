@@ -9,15 +9,15 @@ import { Phone, Star, CheckCircle, Clock, Shield, MapPin, ArrowRight, Quote, Wre
 
 export const metadata: Metadata = {
   title:
-    "West Rand Carpenter & Plumber Westonaria | Mining Carpentry, Granite Installation & Heavy-Duty Plumbing | Granite Carpentry",
+    "Carpenter Westonaria | Kitchens, Cupboards & Plumbing",
   description:
-    "West Rand carpenter & plumber services in Westonaria. Mining carpentry, kitchen renovations, built-in cupboards, granite installation & heavy-duty plumbing. Licensed & insured for mining town living. Call 067 601 4490 for free quote.",
+    "Carpenter and plumber in Westonaria: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Westonaria, West Rand plumber Westonaria, mining carpentry Westonaria, kitchen renovations Westonaria, built-in cupboards Westonaria, granite installation Westonaria, heavy-duty plumbing Westonaria, mining town carpenter, emergency plumber Westonaria, industrial plumbing Westonaria",
   openGraph: {
-    title: "West Rand Carpenter & Plumber Westonaria | Mining Carpentry & Heavy-Duty Plumbing",
+    title: "Carpenter Westonaria | Kitchens, Cupboards & Plumbing",
     description:
-      "West Rand carpenter & plumber services in Westonaria. Mining carpentry, kitchen renovations, built-in cupboards, granite installation & heavy-duty plumbing. Licensed & insured for mining town living.",
+      "Carpenter and plumber in Westonaria: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/westonaria",
     siteName: "Granite Carpentry",
     images: [
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "West Rand Carpenter & Plumber Westonaria | Mining Carpentry & Heavy-Duty Plumbing",
+    title: "Carpenter Westonaria | Kitchens, Cupboards & Plumbing",
     description:
-      "West Rand carpenter & plumber services in Westonaria. Mining carpentry, kitchen renovations, built-in cupboards, granite installation & heavy-duty plumbing. Licensed & insured for mining town living.",
+      "Carpenter and plumber in Westonaria: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     images: ["https://granitecarpentry.co.za/og-image.png"],
   },
   alternates: {

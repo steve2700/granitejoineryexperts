@@ -8,15 +8,15 @@ import { CheckCircle, Star, Shield, Award, Phone, ArrowRight, Home, Cable as Cab
 import { FAQAccordion } from "@/components/faq-accordion"
 
 export const metadata: Metadata = {
-  title: "Built-in Cupboards Johannesburg 2026 | Custom Wardrobes & Storage Solutions",
+  title: "Built-In Cupboards & Wardrobes Johannesburg | Free Quote",
   description:
-    "Expert built-in cupboard installation in Johannesburg, Sandton, Randburg & Midrand. Custom wardrobes, bedroom cupboards, walk-in closets. 5-star rated. Free quotes. Call 067 601 4490.",
+    "Built-in cupboards, bedroom wardrobes and walk-in closets in Johannesburg, Sandton, Randburg and Midrand. Designed, built and fitted. Free quotes.",
   keywords:
     "built-in cupboards johannesburg, custom wardrobes sandton, bedroom cupboards randburg, built-in storage midrand, fitted wardrobes gauteng, walk-in closets johannesburg, custom storage solutions, built-in wardrobes johannesburg, cupboard installation sandton, bedroom storage solutions",
   openGraph: {
-    title: "Built-in Cupboards Johannesburg 2026 | Custom Wardrobes & Storage Solutions",
+    title: "Built-In Cupboards & Wardrobes Johannesburg | Free Quote",
     description:
-      "Expert built-in cupboard installation in Johannesburg. Custom wardrobes, bedroom cupboards, and storage solutions. Quality guaranteed, 5-star rated service.",
+      "Built-in cupboards, bedroom wardrobes and walk-in closets in Johannesburg, Sandton, Randburg and Midrand. Designed, built and fitted. Free quotes.",
     images: [{ url: "/Custom-Bedroom-Built-In-Cupboards-and-Wardrobes-JHB.png", width: 1200, height: 630 }],
     url: "https://granitecarpentry.co.za/services/built-in-cupboards",
   },

@@ -9,15 +9,15 @@ import { Phone, Star, CheckCircle, Clock, Shield, Award, MapPin, ArrowRight, Quo
 
 export const metadata: Metadata = {
   title:
-    "Country Carpenter & Plumber Nigel | Rural Carpentry, Granite Installation & Country Plumbing | Granite Carpentry",
+    "Carpenter Nigel | Kitchens, Cupboards & Plumbing",
   description:
-    "Country carpenter & plumber services in Nigel. Rural carpentry, kitchen renovations, built-in cupboards, granite installation & country plumbing. Licensed & insured with country service. Call 067 601 4490 for free quote.",
+    "Carpenter and plumber in Nigel: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Nigel, country plumber Nigel, rural carpentry Nigel, kitchen renovations Nigel, built-in cupboards Nigel, granite installation Nigel, country plumbing Nigel, East Rand carpenter",
   openGraph: {
-    title: "Country Carpenter & Plumber Nigel | Rural Carpentry & Granite Installation",
+    title: "Carpenter Nigel | Kitchens, Cupboards & Plumbing",
     description:
-      "Country carpenter & plumber services in Nigel. Rural carpentry, kitchen renovations, built-in cupboards, granite installation & country plumbing. Licensed & insured with country service.",
+      "Carpenter and plumber in Nigel: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/nigel",
     siteName: "Granite Carpentry",
     images: [
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Country Carpenter & Plumber Nigel | Rural Carpentry & Granite Installation",
+    title: "Carpenter Nigel | Kitchens, Cupboards & Plumbing",
     description:
-      "Country carpenter & plumber services in Nigel. Rural carpentry, kitchen renovations, built-in cupboards, granite installation & country plumbing. Licensed & insured with country service.",
+      "Carpenter and plumber in Nigel: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     images: ["https://granitecarpentry.co.za/og-image.png"],
   },
   alternates: {

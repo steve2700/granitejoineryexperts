@@ -21,13 +21,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "Waterproofing & Leak Repairs Gauteng 2026 | Emergency Leak Specialists",
+  title: "Waterproofing & Leak Repairs Gauteng | Fast Response",
   description:
-    "Expert waterproofing & leak repairs across Gauteng. Leaking roofs, wet walls, bathroom seepage, ceiling water damage fixed fast. Emergency response. Call 067 601 4490!",
+    "Leaking roofs, wet walls, bathroom seepage and ceiling water damage repaired across Gauteng. Emergency response: call 067 601 4490.",
   openGraph: {
-    title: "Waterproofing & Leak Repairs Gauteng | Emergency Leak Specialists",
+    title: "Waterproofing & Leak Repairs Gauteng | Fast Response",
     description:
-      "Fast waterproofing and leak repair service across Gauteng. Roofs, walls, bathrooms, ceilings — fixed properly the first time. Emergency response available.",
+      "Leaking roofs, wet walls, bathroom seepage and ceiling water damage repaired across Gauteng. Emergency response: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/waterproofing-repairs-gauteng",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

@@ -6,9 +6,9 @@ import { ArrowRight, Phone, Star } from "lucide-react"
 import { FAQAccordion } from "@/components/faq-accordion"
 
 export const metadata: Metadata = {
-  title: "FAQ - Frequently Asked Questions | Granite & Joinery Experts Johannesburg",
+  title: "FAQ | Granite Carpentry Johannesburg",
   description:
-    "Get answers to frequently asked questions about our carpentry, kitchen renovation, granite installation, and built-in cupboard services in Johannesburg and Gauteng.",
+    "Answers to common questions about our carpentry, kitchen renovation, granite installation and built-in cupboard services in Gauteng.",
   keywords:
     "carpentry FAQ Johannesburg, kitchen renovation questions, granite installation FAQ, built-in cupboards questions, carpenter pricing Johannesburg South",
 }

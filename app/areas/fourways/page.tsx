@@ -7,15 +7,15 @@ import { CheckCircle, Phone, Star, MapPin, Award, Users, Clock, Shield, Gem } fr
 
 export const metadata: Metadata = {
   title:
-    "★★★★★ Best Carpenter & Plumber Fourways 2025 | #1 Luxury Kitchen Renovations, Built-in Cupboards & Premium Plumbing Services",
+    "Carpenter Fourways | Kitchens, Cupboards & Plumbing",
   description:
-    "★★★★★ #1 luxury carpenter & plumber in Fourways 2025. Premium kitchen renovations, custom built-in cupboards, granite installations & luxury plumbing services. 700+ upmarket projects completed. FREE quotes & flexible scheduling. Licensed & insured. Call 067 601 4490.",
+    "Carpenter and plumber in Fourways: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "best carpenter Fourways 2025, luxury plumber Fourways, kitchen renovation Fourways, built-in cupboards Fourways, granite installation Fourways, premium plumbing Fourways, professional carpentry Fourways, #1 carpenter Fourways, upmarket carpenter Fourways, carpenter near me Fourways, Dainfern carpenter, Bryanston carpenter, Steyn City carpenter, luxury plumbing Fourways, emergency plumber Fourways, kitchen cabinets Fourways, custom cupboards Fourways",
   openGraph: {
-    title: "★★★★★ Best Carpenter & Plumber Fourways 2025 | #1 Luxury Services",
+    title: "Carpenter Fourways | Kitchens, Cupboards & Plumbing",
     description:
-      "★★★★★ #1 luxury carpenter & plumber in Fourways 2025. Premium kitchen renovations, custom built-in cupboards, granite installations & luxury plumbing services. 700+ upmarket projects. FREE quotes.",
+      "Carpenter and plumber in Fourways: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/fourways",
   },
   alternates: {

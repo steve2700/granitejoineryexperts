@@ -6,15 +6,15 @@ import { CheckCircle2, Phone, MapPin, Clock, Award, Shield, Hammer, Home } from 
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Move Out Repairs Gauteng | Rental Inspection Fixes 2026',
+  title: "Move-Out Repairs Gauteng | Landlords & Tenants",
   description:
-    'Move out repairs across Gauteng for landlords and tenants. Doors, locks, cupboards, small carpentry fixes before inspection. Fast turnaround. Call 067 601 4490',
+    "Doors, locks, cupboards and small carpentry fixes before your move-out inspection, across Gauteng. Fast turnaround.",
   keywords:
     'move out repairs Gauteng, rental inspection repairs, move out maintenance near me, tenant damage repairs, landlord punch list repairs, door repairs before inspection, cupboard repairs rental property',
   openGraph: {
-    title: 'Move Out Repairs Gauteng | Rental Inspection Fixes 2026',
+    title: "Move-Out Repairs Gauteng | Landlords & Tenants",
     description:
-      'Fast move-out repairs across Gauteng. Doors, locks, cupboards and small carpentry fixes before rental inspections.',
+      "Doors, locks, cupboards and small carpentry fixes before your move-out inspection, across Gauteng. Fast turnaround.",
     url: 'https://granitecarpentry.co.za/move-out-repairs-gauteng',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',

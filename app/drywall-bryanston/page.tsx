@@ -5,9 +5,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle2, Phone, Award, Shield, Users } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Drywall Installation Bryanston | Professional Drywalling Services 2026",
+  title: "Drywall Installation Bryanston | Premium Finishes",
   description:
-    "Expert drywall installation in Bryanston. Serving affluent residential areas with premium finishes. Call 0676014490 for a free quote today.",
+    "Drywall installation in Bryanston with premium finishes for residential projects. Free quotes.",
   keywords:
     "drywall Bryanston, drywalling Bryanston, drywall installation Bryanston, ceiling installation Bryanston, drywall contractors Bryanston",
 }

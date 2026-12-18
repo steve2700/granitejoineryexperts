@@ -5,12 +5,12 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 
 export const metadata: Metadata = {
-  title: 'Wooden Doors Installation & Manufacturing | Custom Wood Doors Johannesburg',
-  description: 'Expert wooden door installation and custom manufacturing in Johannesburg. Solid wood, meranti, oak, pine doors. Professional craftsmanship, 10-year guarantee. Call 067 601 4490',
+  title: "Wooden Doors Johannesburg | Custom Made & Installed",
+  description: "Custom wooden doors made and installed in Johannesburg: solid wood, meranti, oak and pine. Call 067 601 4490 for a quote.",
   keywords: 'wooden doors, solid wood doors, meranti doors, oak doors, pine doors, wooden door installation, custom wood doors, timber doors, wood door manufacturers, wooden door repair, Johannesburg',
   openGraph: {
-    title: 'Wooden Doors Installation & Manufacturing | Custom Wood Doors Johannesburg',
-    description: 'Expert wooden door installation and custom manufacturing. Solid wood, meranti, oak, pine doors. Professional craftsmanship, 10-year guarantee.',
+    title: "Wooden Doors Johannesburg | Custom Made & Installed",
+    description: "Custom wooden doors made and installed in Johannesburg: solid wood, meranti, oak and pine. Call 067 601 4490 for a quote.",
     url: 'https://granitecarpentry.co.za/wooden-doors',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',

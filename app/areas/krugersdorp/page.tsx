@@ -9,15 +9,15 @@ import { Phone, Star, CheckCircle, Clock, Shield, Award, MapPin, ArrowRight, Quo
 
 export const metadata: Metadata = {
   title:
-    "Industrial Carpenter & Plumber Krugersdorp | Commercial Carpentry, Granite Installation & Industrial Plumbing | Granite Carpentry",
+    "Carpenter Krugersdorp | Kitchens, Cupboards & Plumbing",
   description:
-    "Industrial carpenter & plumber services in Krugersdorp. Commercial carpentry, kitchen renovations, built-in cupboards, granite installation & industrial plumbing. Licensed & insured for industrial projects. Call 067 601 4490 for free quote.",
+    "Carpenter and plumber in Krugersdorp: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Krugersdorp, industrial plumber Krugersdorp, commercial carpentry Krugersdorp, kitchen renovations Krugersdorp, built-in cupboards Krugersdorp, granite installation Krugersdorp, industrial plumbing Krugersdorp",
   openGraph: {
-    title: "Industrial Carpenter & Plumber Krugersdorp | Commercial Carpentry & Granite Installation",
+    title: "Carpenter Krugersdorp | Kitchens, Cupboards & Plumbing",
     description:
-      "Industrial carpenter & plumber services in Krugersdorp. Commercial carpentry, kitchen renovations, built-in cupboards, granite installation & industrial plumbing. Licensed & insured for industrial projects.",
+      "Carpenter and plumber in Krugersdorp: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/krugersdorp",
     siteName: "Granite Carpentry",
     images: [
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Industrial Carpenter & Plumber Krugersdorp | Commercial Carpentry & Granite Installation",
+    title: "Carpenter Krugersdorp | Kitchens, Cupboards & Plumbing",
     description:
-      "Industrial carpenter & plumber services in Krugersdorp. Commercial carpentry, kitchen renovations, built-in cupboards, granite installation & industrial plumbing. Licensed & insured for industrial projects.",
+      "Carpenter and plumber in Krugersdorp: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     images: ["https://granitecarpentry.co.za/og-image.png"],
   },
   alternates: {

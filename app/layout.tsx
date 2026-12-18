@@ -5,7 +5,7 @@ import "./globals.css"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { GoogleBusinessSchema } from "@/components/google-business-schema"
-import { FloatingWhatsApp } from "@/components/floating-whatsapp"
+import { StickyContactBar } from "@/components/sticky-contact-bar"
 import { AnalyticsProvider } from "@/components/analytics-provider"
 import { ThemeProvider } from "@/components/theme-provider"
 import { Toaster } from "@/components/ui/toaster"
@@ -17,11 +17,11 @@ const inter = Inter({ subsets: ["latin"] })
 export const metadata: Metadata = {
   metadataBase: new URL("https://granitecarpentry.co.za"),
   title: {
-    default: "Professional Carpenter & Granite Installation Johannesburg 2025 | 5-Star Rated Experts",
-    template: "%s | Granite Carpentry - Professional Carpentry Services",
+    default: "Granite Carpentry | Carpenter in Johannesburg & Gauteng",
+    template: "%s",
   },
   description:
-    "Johannesburg's #1 rated carpenter & granite installation specialists. Kitchen renovations, built-in cupboards, quartz countertops. 5-star service, 1000+ projects, 24-month warranty. Licensed & insured. Free quotes. Call 067 601 4490.",
+    "Johannesburg carpenter and granite installer: kitchens, built-in cupboards, doors and countertops across Gauteng. Rated 5.0 on Google. Free quotes.",
   keywords:
     "professional carpenter Johannesburg 2025, granite installation Johannesburg, kitchen renovations Johannesburg, built-in cupboards Johannesburg, quartz countertops Johannesburg, carpenter Sandton, carpenter Randburg, granite installation Sandton, kitchen renovation company Johannesburg, best carpenter Johannesburg South, affordable carpenter Johannesburg, licensed carpenter Gauteng, granite specialists Johannesburg, custom kitchen cabinets Johannesburg, bathroom renovations Johannesburg, decking installation Johannesburg, drywall contractor Johannesburg",
   authors: [{ name: "Granite Carpentry", url: "https://granitecarpentry.co.za" }],
@@ -43,9 +43,9 @@ export const metadata: Metadata = {
     locale: "en_ZA",
     url: "https://granitecarpentry.co.za",
     siteName: "Granite Carpentry - Professional Carpentry & Granite Installation",
-    title: "Professional Carpenter & Granite Installation Johannesburg 2025 | 5-Star Rated",
+    title: "Granite Carpentry | Carpenter in Johannesburg & Gauteng",
     description:
-      "Johannesburg's #1 rated carpenter & granite installation specialists. Kitchen renovations, built-in cupboards, quartz countertops. 5-star service with 24-month warranty.",
+      "Johannesburg carpenter and granite installer: kitchens, built-in cupboards, doors and countertops across Gauteng. Rated 5.0 on Google. Free quotes.",
     images: [
       {
         url: "/og-image.png",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Professional Carpenter & Granite Installation Johannesburg 2025",
+    title: "Granite Carpentry | Carpenter in Johannesburg & Gauteng",
     description:
-      "Johannesburg's #1 rated carpenter. Kitchen renovations, built-in cupboards, granite installation. 5-star service, 24-month warranty.",
+      "Johannesburg carpenter and granite installer: kitchens, built-in cupboards, doors and countertops across Gauteng. Rated 5.0 on Google. Free quotes.",
     images: ["/og-image.png"],
     creator: "@granitecarpentry",
   },
@@ -326,7 +326,7 @@ export default function RootLayout({
                 <main className="flex-grow">{children}</main>
                 <Footer />
               </div>
-              <FloatingWhatsApp />
+              <StickyContactBar />
               <TrackLeads />
               <GoogleBusinessSchema
                 businessName="Granite Carpentry"

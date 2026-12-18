@@ -8,18 +8,18 @@ import { Badge } from "@/components/ui/badge"
 import { CheckCircle, ArrowRight, Phone, Star, Award, Building2, MapPin, Clock, Shield, Users, Home } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Carpenter Rivonia 2026 | Kitchen Renovations & Built-in Cupboards | Same Day Quotes",
+  title: "Carpenter Rivonia | Kitchens, Cupboards & Granite",
   description:
-    "★★★★★ #1 Carpenter in Rivonia. Expert kitchen renovations, luxury built-in cupboards & granite installations. 50+ completed Rivonia projects. Licensed & insured. Call 067 601 4490",
+    "Carpenter in Rivonia: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
   keywords:
     "carpenter Rivonia, kitchen renovation Rivonia, built-in cupboards Rivonia, granite installation Rivonia, carpenter near me Rivonia, Rivonia carpenter, kitchen cabinets Rivonia, cupboards Rivonia, best carpenter Rivonia",
   alternates: {
     canonical: "https://granitecarpentry.co.za/carpenter-rivonia",
   },
   openGraph: {
-    title: "Carpenter Rivonia 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Rivonia | Kitchens, Cupboards & Granite",
     description:
-      "★★★★★ #1 Carpenter in Rivonia. Expert kitchen renovations, luxury built-in cupboards & granite installations. Call 067 601 4490",
+      "Carpenter in Rivonia: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/carpenter-rivonia",
     images: [
       {

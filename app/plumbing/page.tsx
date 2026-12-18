@@ -20,15 +20,15 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Professional Plumber Johannesburg 2026 | Emergency Plumbing Services | Licensed & Insured",
+  title: "Plumber Johannesburg | Emergency Plumbing & Geysers",
   description:
-    "Expert plumber in Johannesburg offering 24/7 emergency plumbing services. Licensed, insured & 5-star rated. Kitchen, bathroom, geyser repairs & installations. Call 067 601 4490 for same-day service.",
+    "Emergency plumbing in Johannesburg: kitchen and bathroom plumbing, geyser repairs and installations. Call 067 601 4490 for same-day service.",
   keywords:
     "plumber Johannesburg, emergency plumber Johannesburg, plumbing services Johannesburg, 24 hour plumber Johannesburg, bathroom plumber Johannesburg, kitchen plumber Johannesburg, geyser installation Johannesburg, plumber Sandton, plumber Randburg, plumber Pretoria",
   openGraph: {
-    title: "Professional Plumber Johannesburg 2026 | Emergency Plumbing Services",
+    title: "Plumber Johannesburg | Emergency Plumbing & Geysers",
     description:
-      "Expert plumber in Johannesburg offering 24/7 emergency plumbing services. Licensed, insured & 5-star rated.",
+      "Emergency plumbing in Johannesburg: kitchen and bathroom plumbing, geyser repairs and installations. Call 067 601 4490 for same-day service.",
     url: "https://granitecarpentry.co.za/services/plumbing",
     siteName: "Granite Carpentry & Joinery Experts",
     locale: "en_ZA",
@@ -36,9 +36,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Professional Plumber Johannesburg 2026 | Emergency Plumbing Services",
+    title: "Plumber Johannesburg | Emergency Plumbing & Geysers",
     description:
-      "Expert plumber in Johannesburg offering 24/7 emergency plumbing services. Licensed, insured & 5-star rated.",
+      "Emergency plumbing in Johannesburg: kitchen and bathroom plumbing, geyser repairs and installations. Call 067 601 4490 for same-day service.",
   },
   alternates: {
     canonical: "https://granitecarpentry.co.za/services/plumbing",

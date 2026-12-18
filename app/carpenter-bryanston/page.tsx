@@ -8,18 +8,18 @@ import { Badge } from "@/components/ui/badge"
 import { CheckCircle, ArrowRight, Phone, Star, Award, Building2, MapPin, Clock, Shield, Users, Home } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Carpenter Bryanston 2026 | Kitchen Renovations & Built-in Cupboards | Same Day Quotes",
+  title: "Carpenter Bryanston | Kitchens, Cupboards & Granite",
   description:
-    "★★★★★ #1 Carpenter in Bryanston. Expert kitchen renovations, luxury built-in cupboards & granite installations. 50+ completed Bryanston projects. Licensed & insured. Call 067 601 4490",
+    "Carpenter in Bryanston: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
   keywords:
     "carpenter Bryanston, kitchen renovation Bryanston, built-in cupboards Bryanston, granite installation Bryanston, carpenter near me Bryanston, Bryanston carpenter, kitchen cabinets Bryanston, cupboards Bryanston, best carpenter Bryanston",
   alternates: {
     canonical: "https://granitecarpentry.co.za/carpenter-bryanston",
   },
   openGraph: {
-    title: "Carpenter Bryanston 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Bryanston | Kitchens, Cupboards & Granite",
     description:
-      "★★★★★ #1 Carpenter in Bryanston. Expert kitchen renovations, luxury built-in cupboards & granite installations. Call 067 601 4490",
+      "Carpenter in Bryanston: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/carpenter-bryanston",
     images: [
       {

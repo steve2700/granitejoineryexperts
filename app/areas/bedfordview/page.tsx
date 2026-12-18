@@ -8,15 +8,15 @@ import { CheckCircle, ArrowRight, Phone, Star, MapPin, Award, Users, Clock, Shie
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Best Carpenter Bedfordview 2026 | Kitchen Renovations & Built-in Cupboards | Free Quote",
+  title: "Carpenter Bedfordview | Kitchens, Cupboards & Plumbing",
   description:
-    "★★★★★ #1 Carpenter & Plumber in Bedfordview. Expert kitchen renovations, luxury built-in cupboards, Caesarstone installations & 24/7 emergency plumbing. 600+ projects. Licensed & insured. Call 067 601 4490",
+    "Carpenter and plumber in Bedfordview: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Bedfordview, kitchen renovation Bedfordview, built-in cupboards Bedfordview, plumber Bedfordview, granite installation Bedfordview, Caesarstone Bedfordview, carpenter Edenvale, emergency plumber Bedfordview, carpenter near me Bedfordview",
   openGraph: {
-    title: "Best Carpenter Bedfordview 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Bedfordview | Kitchens, Cupboards & Plumbing",
     description:
-      "★★★★★ #1 Carpenter & Plumber in Bedfordview. Expert kitchen renovations, luxury built-in cupboards & 24/7 emergency plumbing. Free quotes. Call 067 601 4490",
+      "Carpenter and plumber in Bedfordview: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/bedfordview",
     siteName: "Granite Carpentry",
     images: [

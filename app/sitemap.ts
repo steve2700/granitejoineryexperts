@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next"
+import { largestSrc, portfolio } from "@/lib/portfolio"
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://granitecarpentry.co.za"
@@ -136,6 +137,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return allPages.map((page) => ({
     url: `${baseUrl}${page}`,
     lastModified: new Date(),
+    ...(page === "/portfolio" ? { images: portfolio.map((p) => `${baseUrl}${largestSrc(p)}`) } : {}),
     changeFrequency:
       page === ""
         ? "daily"

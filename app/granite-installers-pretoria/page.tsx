@@ -5,13 +5,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "★★★★★ Expert Granite Installers Pretoria 2026 | #1 Professional Installation",
+  title: "Granite Installers Pretoria | Countertop Supply & Fitting",
   description:
-    "★★★★★ #1 professional granite installers in Pretoria. Expert countertop installation, supply & fitting. Serving all Pretoria suburbs. Free quotes. Call 067 601 4490!",
+    "Granite countertop supply and fitting in Pretoria for kitchens and bathrooms. Free quotes: call 067 601 4490.",
   openGraph: {
-    title: "Expert Granite Installers Pretoria | Professional Installation Services",
+    title: "Granite Installers Pretoria | Countertop Supply & Fitting",
     description:
-      "Professional granite installers in Pretoria. Expert countertop installation, supply & fitting. Serving all Pretoria suburbs. Free quotes.",
+      "Granite countertop supply and fitting in Pretoria for kitchens and bathrooms. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/granite-installers-pretoria",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

@@ -5,9 +5,9 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Shield, Lock, Eye, FileText, Phone, Mail } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Granite Carpentry - POPIA Compliant Data Protection 2026",
+  title: "Privacy Policy | Granite Carpentry",
   description:
-    "Granite Carpentry's comprehensive privacy policy. POPIA compliant data protection for South African customers. Learn how we protect your personal information and carpentry project details.",
+    "How Granite Carpentry collects, uses and protects your personal information, in line with POPIA.",
   keywords:
     "privacy policy, POPIA compliance, data protection South Africa, carpenter privacy policy, granite installation privacy, personal information protection",
   robots: "index, follow",

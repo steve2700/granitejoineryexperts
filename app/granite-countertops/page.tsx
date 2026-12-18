@@ -20,15 +20,15 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Premium Granite Countertops Installation Johannesburg | Granite Carpentry",
+  title: "Granite Countertops Johannesburg | Supply & Installation",
   description:
-    "Professional granite countertop installation in Johannesburg, Sandton & Pretoria. Custom granite kitchen & bathroom countertops. Free quotes. 20+ years experience. Call 067 601 4490.",
+    "Granite kitchen and bathroom countertops installed in Johannesburg, Sandton and Pretoria. Custom cuts and finishes. Free quotes.",
   keywords:
     "granite countertops johannesburg, granite installation johannesburg, kitchen granite countertops sandton, granite counters pretoria, natural stone countertops gauteng, black granite johannesburg, white granite countertops, granite vanity tops, granite suppliers johannesburg, granite fabrication johannesburg",
   openGraph: {
-    title: "Premium Granite Countertops Installation Johannesburg | Granite Carpentry",
+    title: "Granite Countertops Johannesburg | Supply & Installation",
     description:
-      "Professional granite countertop installation in Johannesburg, Sandton & Pretoria. Custom granite kitchen & bathroom countertops with 20+ years experience.",
+      "Granite kitchen and bathroom countertops installed in Johannesburg, Sandton and Pretoria. Custom cuts and finishes. Free quotes.",
     images: [{ url: "/granite-countertop.jpg", width: 1200, height: 630 }],
     url: "https://granitecarpentry.co.za/granite-countertops",
   },

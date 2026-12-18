@@ -6,15 +6,15 @@ import { CheckCircle2, Phone, MapPin, Clock, Award, Shield, Hammer, Home } from 
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Bathroom Door Replacement Gauteng | Fast Supply & Install 2026',
+  title: "Bathroom Door Replacement Gauteng | Supply & Fit",
   description:
-    'Bathroom door replacement across Gauteng. Fast supply and installation of white internal doors with hinges, latch and privacy lock options. Free quotes. Call 067 601 4490',
+    "Bathroom doors supplied and fitted across Gauteng: white internal doors with hinges, latch and privacy lock options. Free quotes.",
   keywords:
     'bathroom door replacement Gauteng, bathroom door repair near me, bathroom door installation, white bathroom door installation, bathroom door lock replacement, privacy lock installation, internal door replacement Gauteng, same day bathroom door replacement, bathroom door latch repair',
   openGraph: {
-    title: 'Bathroom Door Replacement Gauteng | Fast Supply & Install 2026',
+    title: "Bathroom Door Replacement Gauteng | Supply & Fit",
     description:
-      'Fast bathroom door replacement across Gauteng. Supply + installation with quality hardware and clean finishing.',
+      "Bathroom doors supplied and fitted across Gauteng: white internal doors with hinges, latch and privacy lock options. Free quotes.",
     url: 'https://granitecarpentry.co.za/bathroom-door-replacement-gauteng',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',

@@ -12,16 +12,16 @@ const SLUG = "randburg"
 const CANONICAL = `https://granitecarpentry.co.za/door-fitters-${SLUG}`
 
 export const metadata: Metadata = {
-  title: `Door Fitters ${CITY} 2026 | Door Hanging, Alignment & Repairs | Same-Day Quotes`,
+  title: "Door Fitters Randburg | Hanging, Alignment & Repairs",
   description:
-    `★★★★★ Trusted door fitters in ${CITY}. Door hanging, door alignment repair, handle replacement, lock replacement & emergency door repairs. Fast turnaround. Call 067 601 4490`,
+    "Door fitters in Randburg: door hanging, alignment, handle and lock replacement and emergency door repairs. Fast turnaround. Call 067 601 4490.",
   keywords:
     `door fitters ${CITY}, door hanging ${CITY}, door fitters near me ${CITY}, door installation ${CITY}, door alignment repair ${CITY}, door repair ${CITY}, door handle replacement ${CITY}, door lock replacement ${CITY}, emergency door repair ${CITY}, interior door fitter ${CITY}, bathroom door fitter ${CITY}`,
   alternates: { canonical: CANONICAL },
   openGraph: {
-    title: `Door Fitters ${CITY} 2026 | Door Hanging & Repairs`,
+    title: "Door Fitters Randburg | Hanging, Alignment & Repairs",
     description:
-      `Trusted door fitters in ${CITY}. Door hanging, alignment fixes, locks & handles. Same-day quotes.`,
+      "Door fitters in Randburg: door hanging, alignment, handle and lock replacement and emergency door repairs. Fast turnaround. Call 067 601 4490.",
     url: CANONICAL,
     images: [
       {

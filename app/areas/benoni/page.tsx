@@ -9,15 +9,15 @@ import { Phone, Star, CheckCircle, Clock, Shield, Award, Users, MapPin, ArrowRig
 
 export const metadata: Metadata = {
   title:
-    "Professional Carpenter & Plumber Benoni | Kitchen Renovations, Built-in Cupboards & Emergency Plumbing | Granite Carpentry",
+    "Carpenter Benoni | Kitchens, Cupboards & Plumbing",
   description:
-    "Professional carpenter & plumber services in Benoni. Kitchen renovations, built-in cupboards, granite installation & emergency plumbing. Licensed & insured with 24-month warranty. Call 067 601 4490 for free quote.",
+    "Carpenter and plumber in Benoni: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Benoni, plumber Benoni, kitchen renovations Benoni, built-in cupboards Benoni, granite installation Benoni, emergency plumbing Benoni, professional carpenter East Rand, carpentry services Benoni, plumbing services Benoni",
   openGraph: {
-    title: "Professional Carpenter & Plumber Benoni | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Benoni | Kitchens, Cupboards & Plumbing",
     description:
-      "Professional carpenter & plumber services in Benoni. Kitchen renovations, built-in cupboards, granite installation & emergency plumbing. Licensed & insured with 24-month warranty.",
+      "Carpenter and plumber in Benoni: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/benoni",
     siteName: "Granite Carpentry",
     images: [
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Professional Carpenter & Plumber Benoni | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Benoni | Kitchens, Cupboards & Plumbing",
     description:
-      "Professional carpenter & plumber services in Benoni. Kitchen renovations, built-in cupboards, granite installation & emergency plumbing. Licensed & insured with 24-month warranty.",
+      "Carpenter and plumber in Benoni: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     images: ["https://granitecarpentry.co.za/og-image.png"],
   },
   alternates: {

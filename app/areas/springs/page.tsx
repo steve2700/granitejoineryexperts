@@ -9,15 +9,15 @@ import { Phone, Star, CheckCircle, Clock, Shield, Award, MapPin, ArrowRight, Quo
 
 export const metadata: Metadata = {
   title:
-    "Efficient Carpenter & Plumber Springs | Fast Kitchen Renovations, Built-in Cupboards & Emergency Plumbing | Granite Carpentry",
+    "Carpenter Springs | Kitchens, Cupboards & Plumbing",
   description:
-    "Efficient carpenter & plumber services in Springs. Fast kitchen renovations, built-in cupboards, granite installation & emergency plumbing. Licensed & insured with quick turnaround. Call 067 601 4490 for free quote.",
+    "Carpenter and plumber in Springs: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Springs, efficient plumber Springs, fast kitchen renovations Springs, built-in cupboards Springs, granite installation Springs, emergency plumbing Springs, quick carpentry Springs, fast plumbing Springs",
   openGraph: {
-    title: "Efficient Carpenter & Plumber Springs | Fast Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Springs | Kitchens, Cupboards & Plumbing",
     description:
-      "Efficient carpenter & plumber services in Springs. Fast kitchen renovations, built-in cupboards, granite installation & emergency plumbing. Licensed & insured with quick turnaround.",
+      "Carpenter and plumber in Springs: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/springs",
     siteName: "Granite Carpentry",
     images: [
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Efficient Carpenter & Plumber Springs | Fast Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Springs | Kitchens, Cupboards & Plumbing",
     description:
-      "Efficient carpenter & plumber services in Springs. Fast kitchen renovations, built-in cupboards, granite installation & emergency plumbing. Licensed & insured with quick turnaround.",
+      "Carpenter and plumber in Springs: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     images: ["https://granitecarpentry.co.za/og-image.png"],
   },
   alternates: {

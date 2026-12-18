@@ -19,15 +19,15 @@ import {
 import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = {
-  title: "★★★★★ Complete Bathroom Renovations Johannesburg 2026 | Professional Design & Installation",
+  title: "Bathroom Renovations Johannesburg | Free Quotes",
   description:
-    "★★★★★ Professional bathroom renovations in Johannesburg, Sandton & Pretoria. Complete bathroom makeovers. Quality workmanship. Free quotes. 20+ years experience. Call 067 601 4490.",
+    "Complete bathroom makeovers in Johannesburg, Sandton and Pretoria: design and installation with quality workmanship. Free quotes.",
   keywords:
     "bathroom renovations Johannesburg, bathroom makeover Johannesburg, bathroom renovation Sandton, ensuite renovation Pretoria, bathroom design Johannesburg, bathroom installation, luxury bathroom renovation, small bathroom renovation, bathroom plumbing, bathroom tiles Johannesburg",
   openGraph: {
-    title: "Complete Bathroom Renovations Johannesburg | Granite Carpentry",
+    title: "Bathroom Renovations Johannesburg | Free Quotes",
     description:
-      "Professional bathroom renovations in Johannesburg, Sandton & Pretoria. Complete bathroom makeovers with quality workmanship and 20+ years experience.",
+      "Complete bathroom makeovers in Johannesburg, Sandton and Pretoria: design and installation with quality workmanship. Free quotes.",
     url: "https://granitecarpentry.co.za/bathroom-renovations",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

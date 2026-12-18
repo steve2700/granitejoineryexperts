@@ -5,9 +5,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle2, Phone, Clock, Shield, Building2 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Suspended Ceilings Sandton | Commercial Ceiling Installation 2026",
+  title: "Suspended Ceilings Sandton | Office & Commercial",
   description:
-    "Professional suspended ceiling installation in Sandton. Expert commercial and office ceiling solutions. Call 0676014490 for a free quote.",
+    "Suspended ceiling installation in Sandton for offices and commercial spaces. Free quotes.",
   keywords:
     "suspended ceilings Sandton, ceiling installation Sandton, commercial ceilings Sandton, office ceilings Sandton, drop ceilings Sandton",
 }

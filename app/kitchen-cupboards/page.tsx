@@ -19,15 +19,15 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Custom Kitchen Cupboards Johannesburg | Professional Cabinet Installation 2026",
+  title: "Custom Kitchen Cupboards Johannesburg | From R35,000",
   description:
-    "Custom kitchen cupboards in Johannesburg, Sandton & Pretoria. Modern & traditional designs. Expert installation. Free quotes. Transform your kitchen today with quality cabinets from R35,000.",
+    "Custom kitchen cupboards in Johannesburg, Sandton and Pretoria, modern and traditional designs with expert installation. From R35,000. Free quotes.",
   keywords:
     "kitchen cupboards johannesburg, kitchen cabinets sandton, custom kitchen cupboards pretoria, kitchen cabinets installation johannesburg, kitchen cupboard prices johannesburg, shaker kitchen cupboards, modern kitchen cabinets gauteng, kitchen cupboard manufacturers johannesburg, kitchen renovation cupboards, affordable kitchen cupboards",
   openGraph: {
-    title: "Custom Kitchen Cupboards Johannesburg | Professional Cabinet Installation 2026",
+    title: "Custom Kitchen Cupboards Johannesburg | From R35,000",
     description:
-      "Custom kitchen cupboards in Johannesburg. Modern & traditional designs. Expert installation. Transform your kitchen with quality cabinets from Granite Carpentry.",
+      "Custom kitchen cupboards in Johannesburg, Sandton and Pretoria, modern and traditional designs with expert installation. From R35,000. Free quotes.",
     images: [{ url: "/carpenter-johannesburg-installing-kitchen-cupboards.jpg", width: 1200, height: 630 }],
     url: "https://granitecarpentry.co.za/kitchen-cupboards",
   },

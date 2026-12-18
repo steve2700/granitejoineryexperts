@@ -20,13 +20,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "Custom Built-In Cupboards Johannesburg 2026 | Bespoke Storage Solutions",
+  title: "Custom Built-In Cupboards Johannesburg | From R4,500/m",
   description:
-    "Premium custom built-in cupboards in Johannesburg. Bespoke bedroom, kitchen & living room cupboards designed & installed to your exact specs. From R4,500/m. Call 067 601 4490!",
+    "Custom bedroom, kitchen and living room cupboards designed and installed to your measurements in Johannesburg. From R4,500/m. Free quotes.",
   openGraph: {
-    title: "Custom Built-In Cupboards Johannesburg | Bespoke Carpentry",
+    title: "Custom Built-In Cupboards Johannesburg | From R4,500/m",
     description:
-      "Bespoke built-in cupboard solutions for Johannesburg homes. Custom-designed, professionally installed. Free consultation and design service.",
+      "Custom bedroom, kitchen and living room cupboards designed and installed to your measurements in Johannesburg. From R4,500/m. Free quotes.",
     url: "https://granitecarpentry.co.za/custom-built-in-cupboards-johannesburg",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

@@ -5,9 +5,9 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { FileText, Scale, Shield, AlertTriangle, Phone, Mail, CheckCircle } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Terms of Service | Granite Carpentry - Professional Carpentry Service Agreement 2026",
+  title: "Terms of Service | Granite Carpentry",
   description:
-    "Granite Carpentry's comprehensive terms of service for kitchen renovations, built-in cupboards, and granite installations. Professional carpentry service agreements for Johannesburg customers.",
+    "Terms of service for Granite Carpentry kitchen renovations, built-in cupboards, granite installations and other carpentry work.",
   keywords:
     "terms of service, carpentry service agreement, kitchen renovation terms, granite installation contract, built-in cupboards agreement, professional carpenter terms",
   robots: "index, follow",

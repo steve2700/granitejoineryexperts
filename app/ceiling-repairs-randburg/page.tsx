@@ -20,18 +20,18 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Ceiling Repairs Randburg 2026 | Water Damage, Cracks & Restoration | 24/7 Emergency Service",
+  title: "Ceiling Repairs Randburg | Water Damage & Cracks",
   description:
-    "★★★★★ Expert ceiling repairs in Randburg. Water damage restoration, crack repairs, sagging ceilings. Serving Cresta, Northcliff, Ferndale. 24/7 emergency service. Call 067 601 4490 for immediate assistance.",
+    "Ceiling repairs in Randburg: water damage, cracks and sagging ceilings fixed in Cresta, Northcliff and Ferndale. Emergency repairs: 067 601 4490.",
   keywords:
     "ceiling repairs Randburg, ceiling repair Randburg, water damage ceiling Randburg, ceiling cracks Randburg, sagging ceiling Randburg, ceiling restoration Randburg, emergency ceiling repairs Randburg, ceiling contractors Randburg, ceiling repair Cresta, ceiling repair Northcliff, ceiling repair Ferndale, ceiling water damage Randburg, ceiling leak repair Randburg 2026",
   alternates: {
     canonical: "https://granitecarpentry.co.za/ceiling-repairs-randburg",
   },
   openGraph: {
-    title: "Ceiling Repairs Randburg 2026 | Water Damage, Cracks & Restoration",
+    title: "Ceiling Repairs Randburg | Water Damage & Cracks",
     description:
-      "★★★★★ Expert ceiling repairs in Randburg. Water damage restoration, crack repairs, sagging ceilings. 24/7 emergency service. Free quotes.",
+      "Ceiling repairs in Randburg: water damage, cracks and sagging ceilings fixed in Cresta, Northcliff and Ferndale. Emergency repairs: 067 601 4490.",
     url: "https://granitecarpentry.co.za/ceiling-repairs-randburg",
     images: [{ url: "/drywall-contractor.jpg", width: 1200, height: 630 }],
   },
