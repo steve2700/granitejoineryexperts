@@ -1,4 +1,5 @@
 // app/countertop-cutting-service-gauteng/page.tsx
+import { CutoutPrices } from "@/components/cutout-prices"
 import type { Metadata } from 'next'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
@@ -6,15 +7,15 @@ import { CheckCircle2, Phone, MapPin, Clock, Award, Shield, Hammer, Home } from 
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: "Countertop Cutting Gauteng | Hob & Sink Cutouts",
+  title: "Oven & Hob Cutout Resizing Gauteng | From R1,800",
   description:
-    "Countertop cutting across Gauteng: stove and hob cutouts, sink cutouts, edge finishing and cabinet modifications. Fast turnaround.",
+    "New oven won't fit your granite or quartz cutout? We resize oven and hob cutouts across Gauteng, from R1,800 to R3,200. Call 067 601 4490.",
   keywords:
     'countertop cutting service Gauteng, granite countertop cutting, quartz countertop cutting, hob cutout service, sink cutout service, stove space modification, countertop edge finishing, cabinet modification for stove, kitchen modification Gauteng',
   openGraph: {
-    title: "Countertop Cutting Gauteng | Hob & Sink Cutouts",
+    title: "Oven & Hob Cutout Resizing Gauteng | From R1,800",
     description:
-      "Countertop cutting across Gauteng: stove and hob cutouts, sink cutouts, edge finishing and cabinet modifications. Fast turnaround.",
+      "New oven won't fit your granite or quartz cutout? We resize oven and hob cutouts across Gauteng, from R1,800 to R3,200. Call 067 601 4490.",
     url: 'https://granitecarpentry.co.za/countertop-cutting-service-gauteng',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',
@@ -264,56 +265,8 @@ export default function CountertopCuttingServiceGautengPage() {
       </section>
 
       {/* Pricing */}
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Countertop Cutting Pricing Guide</h2>
-          <div className="max-w-4xl mx-auto">
-            <Card>
-              <CardContent className="p-8">
-                <div className="space-y-6">
-                  <div className="flex justify-between items-center pb-4 border-b">
-                    <div>
-                      <h3 className="font-bold text-lg">Hob Cutout</h3>
-                      <p className="text-sm text-gray-600">Cut + edge finishing</p>
-                    </div>
-                    <div className="text-right">
-                      <p className="font-bold text-2xl text-amber-600">R650 - R1,800</p>
-                      <p className="text-sm text-gray-600">estimated</p>
-                    </div>
-                  </div>
-                  <div className="flex justify-between items-center pb-4 border-b">
-                    <div>
-                      <h3 className="font-bold text-lg">Sink Cutout</h3>
-                      <p className="text-sm text-gray-600">Cut + finishing (template required)</p>
-                    </div>
-                    <div className="text-right">
-                      <p className="font-bold text-2xl text-amber-600">R750 - R2,200</p>
-                      <p className="text-sm text-gray-600">estimated</p>
-                    </div>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <div>
-                      <h3 className="font-bold text-lg">Stove Space Modification</h3>
-                      <p className="text-sm text-gray-600">Cut + cabinet modification</p>
-                    </div>
-                    <div className="text-right">
-                      <p className="font-bold text-2xl text-amber-600">R1,800 - R4,500</p>
-                      <p className="text-sm text-gray-600">estimated</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="mt-8 p-4 bg-amber-50 rounded-lg">
-                  <p className="text-sm text-gray-700">
-                    <strong>Note:</strong> Pricing depends on material (granite/quartz), thickness, access, and cut complexity. Share photos for a fast quote.
-                  </p>
-                </div>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
+      <CutoutPrices />
 
-      {/* CTA */}
       <section className="py-16 bg-gradient-to-br from-amber-600 to-amber-700 text-white">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Need a Cutout or Modification?</h2>

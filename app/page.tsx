@@ -1,6 +1,8 @@
 import Link from "next/link"
 import { ContactActions } from "@/components/contact-actions"
 import { QuoteFlowButton } from "@/components/quote-flow"
+import { HeroCarousel } from "@/components/hero-carousel"
+import { CUTOUT_PRICES, DOOR_PRICES, rand } from "@/lib/prices"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
@@ -270,6 +272,28 @@ export default function HomePage() {
               {/* Three clear ways to reach us */}
               <ContactActions tone="dark" />
 
+              {/* Our prices, linked to the full price sections */}
+              <div className="space-y-2">
+                <p className="text-sm font-semibold text-slate-300">Standard door prices and oven cutouts</p>
+                <ul className="flex flex-wrap gap-2 text-sm">
+                  <li>
+                    <Link href="/door-hanging-johannesburg#prices" className="inline-flex min-h-11 items-center rounded-full border border-white/25 bg-white/10 px-4 font-semibold hover:bg-white/20">
+                      Interior doors {rand(DOOR_PRICES.interior)}
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/door-hanging-johannesburg#prices" className="inline-flex min-h-11 items-center rounded-full border border-white/25 bg-white/10 px-4 font-semibold hover:bg-white/20">
+                      Exterior doors {rand(DOOR_PRICES.exterior)}
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/countertop-cutting-service-gauteng#prices" className="inline-flex min-h-11 items-center rounded-full border border-white/25 bg-white/10 px-4 font-semibold hover:bg-white/20">
+                      Oven not fitting? Cutouts from {rand(CUTOUT_PRICES.from)}
+                    </Link>
+                  </li>
+                </ul>
+              </div>
+
               <div className="flex flex-wrap items-center gap-x-6 gap-y-1 text-sm sm:text-base">
                 <QuoteFlowButton className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-amber-300 underline-offset-4 hover:underline">
                   Build a quote in 4 quick questions <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -313,27 +337,7 @@ export default function HomePage() {
 
             {/* Right: image starts at the top and fills the height; Yebo note sits underneath on desktop */}
             <div className="flex flex-col gap-4">
-              <Link
-                href="/portfolio"
-                className="group relative block min-h-[260px] sm:min-h-[340px] lg:min-h-[360px] flex-1 overflow-hidden rounded-2xl shadow-2xl"
-              >
-                <img
-                  src="/portfolio/white-shaker-kitchen-navy-metro-tiles-johannesburg-800.webp"
-                  srcSet="/portfolio/white-shaker-kitchen-navy-metro-tiles-johannesburg-480.webp 480w, /portfolio/white-shaker-kitchen-navy-metro-tiles-johannesburg-800.webp 800w, /portfolio/white-shaker-kitchen-navy-metro-tiles-johannesburg-1200.webp 1200w"
-                  sizes="(min-width: 1024px) 50vw, 100vw"
-                  width={1200}
-                  height={1600}
-                  alt="White shaker kitchen with navy metro tile splashback installed by Granite Carpentry, Johannesburg"
-                  fetchPriority="high"
-                  className="absolute inset-0 h-full w-full object-cover object-bottom transition-transform duration-700 group-hover:scale-105 motion-reduce:transition-none"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                <div className="absolute bottom-4 sm:bottom-6 left-4 sm:left-6">
-                  <span className="inline-flex items-center gap-2 rounded-full bg-white/90 px-4 py-2 text-sm font-semibold text-slate-900">
-                    See more of our work <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </span>
-                </div>
-              </Link>
+              <HeroCarousel />
               <div className="hidden lg:block">{yeboCallout}</div>
             </div>
           </div>
