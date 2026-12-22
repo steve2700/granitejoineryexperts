@@ -148,15 +148,19 @@ export function ServicesGrid() {
       <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {SERVICES.map((s, i) => {
           const item = "slug" in s.photo ? portfolio.find((p) => p.slug === (s.photo as { slug: string }).slug) : undefined
+          const own = "slug" in s.photo ? undefined : (s.photo as Exclude<Service["photo"], { slug: string }>)
           const photo = item
             ? { src: imgSrc(item, 800), srcSet: imgSrcSet(item), width: item.width, height: item.height, alt: item.alt, color: item.color }
-            : { ...(s.photo as Exclude<Service["photo"], { slug: string }>), color: "#e2e8f0" }
+            : own
+              ? { ...own, color: "#e2e8f0" }
+              : null
           const Icon = s.icon
           return (
             <li key={s.service}>
               <Reveal className="h-full" delay={(i % 4) * 90}>
                 <article className="group flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-md ring-1 ring-slate-900/5 transition duration-300 hover:-translate-y-1 hover:shadow-xl motion-reduce:transform-none motion-reduce:transition-none">
-                  <div className="relative aspect-[4/3] overflow-hidden" style={{ backgroundColor: photo.color }}>
+                  <div className="relative aspect-[4/3] overflow-hidden" style={{ backgroundColor: photo?.color }}>
+                    {photo ? (
                     <img
                       src={photo.src}
                       srcSet={photo.srcSet}
@@ -168,6 +172,11 @@ export function ServicesGrid() {
                       decoding="async"
                       className="h-full w-full object-cover object-bottom transition-transform duration-700 group-hover:scale-105 motion-reduce:transition-none"
                     />
+                    ) : (
+                      <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-slate-100 to-amber-100">
+                        <Icon className="h-16 w-16 text-amber-600/60" aria-hidden="true" />
+                      </div>
+                    )}
                     <span className="absolute left-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-amber-700 shadow">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </span>

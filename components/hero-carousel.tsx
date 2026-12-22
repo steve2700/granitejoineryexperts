@@ -150,7 +150,7 @@ export function HeroCarousel() {
       </button>
 
       <div className="absolute bottom-4 left-4 max-w-[68%] sm:bottom-6 sm:left-6">
-        <Link href="/portfolio" className="inline-flex flex-col rounded-2xl bg-white/92 px-4 py-2 text-slate-900 shadow-lg backdrop-blur hover:bg-white">
+        <Link href="/portfolio" className="inline-flex flex-col rounded-2xl bg-white/90 px-4 py-2 text-slate-900 shadow-lg backdrop-blur hover:bg-white">
           <span className="text-xs font-semibold text-slate-600" aria-live={running ? "off" : "polite"}>{current.title}</span>
           <span className="inline-flex items-center gap-2 text-sm font-bold">
             See more of our work <ArrowRight className="h-4 w-4" aria-hidden="true" />

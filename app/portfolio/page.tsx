@@ -26,8 +26,18 @@ export const metadata: Metadata = {
 
 const steps = [
   { icon: MousePointerClick, title: "Tap a photo you like", text: "Open it to see it larger." },
-  { icon: MessageSquare, title: "Answer a few quick questions", text: "One at a time. It takes about 30 seconds." },
+  { icon: MessageSquare, title: "Answer a few quick questions", text: "One at a time, mostly tapping. It takes about a minute." },
   { icon: Camera, title: "Send it on WhatsApp", text: "Your job card, and the photo you picked, reach us. We reply with a quote." },
+]
+
+const places = [
+  { href: "/carpenter-bryanston", label: "Bryanston" },
+  { href: "/areas/sandton", label: "Sandton" },
+  { href: "/areas/pretoria", label: "Pretoria" },
+  { href: "/areas/centurion", label: "Centurion" },
+  { href: "/areas/randburg", label: "Randburg" },
+  { href: "/areas/roodepoort", label: "Roodepoort" },
+  { href: "/areas/fourways", label: "Fourways" },
 ]
 
 const links = [
@@ -60,6 +70,7 @@ export default function PortfolioPage() {
           thumbnailUrl: `${SITE_URL}${imgSrc(p, 480)}`,
           width: p.width,
           height: p.height,
+          ...(p.suburb ? { contentLocation: { "@type": "Place", name: `${p.suburb}, Gauteng` } } : {}),
           creator: { "@type": "Organization", name: "Granite Carpentry" },
           copyrightHolder: { "@type": "Organization", name: "Granite Carpentry" },
         },
@@ -105,6 +116,20 @@ export default function PortfolioPage() {
               </li>
             ))}
           </ol>
+          <div className="mt-10 rounded-2xl bg-slate-900 p-6 text-white">
+            <h3 className="text-xl font-bold">Recent projects across Gauteng</h3>
+            <p className="mt-1 text-slate-300">We have recently worked in Bryanston, Sandton, Pretoria, Centurion, Randburg, Roodepoort and Fourways.</p>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {places.map((p) => (
+                <li key={p.href}>
+                  <Link href={p.href} className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-white/30 bg-white/10 px-4 text-sm font-semibold hover:bg-white/20">
+                    Carpenter in {p.label} <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
           <nav aria-label="Related pages" className="mt-10">
             <p className="mb-3 font-semibold text-slate-900">Looking for something specific?</p>
             <ul className="flex flex-wrap gap-2">
