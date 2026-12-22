@@ -8,18 +8,18 @@ import { Badge } from "@/components/ui/badge"
 import { CheckCircle, ArrowRight, Phone, Star, Award, Building2, MapPin, Clock, Shield, Users, Home } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Carpenter Sunninghill 2026 | Kitchen Renovations & Built-in Cupboards | Same Day Quotes",
+  title: "Carpenter Sunninghill | Kitchens, Cupboards & Granite",
   description:
-    "★★★★★ #1 Carpenter in Sunninghill. Expert kitchen renovations, luxury built-in cupboards & granite installations. 50+ completed Sunninghillprojects. Licensed & insured. Call 067 601 4490",
+    "Carpenter in Sunninghill: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
   keywords:
     "carpenter Sunninghill, kitchen renovation Sunninghill, built-in cupboards Sunninghill, granite installation Sunninghill, carpenter near me Sunninghill, Sunninghillcarpenter, kitchen cabinets Sunninghill, cupboards Sunninghill, best carpenter Sunninghill",
   alternates: {
     canonical: "https://granitecarpentry.co.za/carpenter-sunninghill",
   },
   openGraph: {
-    title: "Carpenter Sunninghill 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Sunninghill | Kitchens, Cupboards & Granite",
     description:
-      "★★★★★ #1 Carpenter in Sunninghill. Expert kitchen renovations, luxury built-in cupboards & granite installations. Call 067 601 4490",
+      "Carpenter in Sunninghill: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/carpenter-sunninghill",
     images: [
       {

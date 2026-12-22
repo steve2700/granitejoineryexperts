@@ -5,13 +5,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "★★★★★ Expert Granite Installers Midrand 2026 | #1 Professional Installation",
+  title: "Granite Installers Midrand | Countertop Supply & Fitting",
   description:
-    "★★★★★ #1 professional granite installers in Midrand. Expert countertop installation, supply & fitting. Serving all Midrand suburbs. Free quotes. Call 067 601 4490!",
+    "Granite countertop supply and fitting in Midrand for kitchens and bathrooms. Free quotes: call 067 601 4490.",
   openGraph: {
-    title: "Expert Granite Installers Midrand | Professional Installation Services",
+    title: "Granite Installers Midrand | Countertop Supply & Fitting",
     description:
-      "Professional granite installers in Midrand. Expert countertop installation, supply & fitting. Serving all Midrand suburbs. Free quotes.",
+      "Granite countertop supply and fitting in Midrand for kitchens and bathrooms. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/granite-installers-midrand",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

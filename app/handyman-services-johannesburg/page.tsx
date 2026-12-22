@@ -22,13 +22,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "Handyman Services Johannesburg 2026 | Trusted Local Handyman Near You",
+  title: "Handyman Services Johannesburg | Same-Day Available",
   description:
-    "Reliable handyman services in Johannesburg & Gauteng. Shelving, painting, repairs, installations & more. Same-day available. Trusted, vetted, experienced. Call 067 601 4490!",
+    "Shelving, painting, repairs and installations across Johannesburg and Gauteng. Same-day handyman service available: call 067 601 4490.",
   openGraph: {
-    title: "Handyman Services Johannesburg | Trusted Local Handyman",
+    title: "Handyman Services Johannesburg | Same-Day Available",
     description:
-      "Professional handyman services across Johannesburg and Gauteng. No job too small. Fast, reliable, fairly priced. Same-day bookings available.",
+      "Shelving, painting, repairs and installations across Johannesburg and Gauteng. Same-day handyman service available: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/handyman-services-johannesburg",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

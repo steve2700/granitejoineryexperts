@@ -4,7 +4,7 @@ import { useState } from "react"
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
+import { Sheet, SheetContent, SheetDescription, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { Menu, Phone, Mail, MapPin, ChevronDown, Star, DoorOpen, Gem, ChefHat, PanelsTopLeft } from "lucide-react"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
@@ -348,6 +348,8 @@ export function Header() {
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-[88vw] max-w-[360px] p-0">
+                <SheetTitle className="sr-only">Menu</SheetTitle>
+                <SheetDescription className="sr-only">Site navigation and contact links</SheetDescription>
                 <div className="flex h-full flex-col">
                   <div className="flex items-center border-b bg-slate-50 p-4">
                     <Link href="/" className="flex items-center space-x-2" onClick={() => setIsOpen(false)}>

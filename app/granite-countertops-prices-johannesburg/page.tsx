@@ -5,13 +5,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "Granite Countertops Prices Johannesburg 2026 | Complete Pricing Guide & Costs",
+  title: "Granite Countertop Prices Johannesburg: R2,500–R8,500/m²",
   description:
-    "Complete granite countertops pricing guide for Johannesburg 2026. Compare costs R2,500-R8,500/m². Real project examples, transparent quotes. Free consultation. Call 067 601 4490!",
+    "Granite countertop prices in Johannesburg: R2,500–R8,500/m² installed. See what changes the cost, with real project examples and a free quote.",
   openGraph: {
-    title: "Granite Countertops Prices Johannesburg 2026 | Complete Pricing Guide",
+    title: "Granite Countertop Prices Johannesburg: R2,500–R8,500/m²",
     description:
-      "Complete granite pricing guide for Johannesburg. Compare costs, get accurate quotes, and understand what you'll pay for your kitchen renovation.",
+      "Granite countertop prices in Johannesburg: R2,500–R8,500/m² installed. See what changes the cost, with real project examples and a free quote.",
     url: "https://granitecarpentry.co.za/granite-countertops-prices-johannesburg",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

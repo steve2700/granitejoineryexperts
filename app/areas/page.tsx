@@ -8,18 +8,18 @@ import { MapPin, Phone, Star, ArrowRight, CheckCircle, Award, Users, Clock } fro
 
 export const metadata: Metadata = {
   title:
-    "Service Areas | Professional Carpenter & Plumber Gauteng | Johannesburg, Pretoria, East & West Rand | Granite Carpentry",
+    "Areas We Serve | Carpenter & Plumber in Gauteng",
   description:
-    "Professional carpenter & plumber services across Gauteng. Serving 23+ areas including Johannesburg, Sandton, Pretoria, Centurion, Midrand, East Rand & West Rand. Kitchen renovations, built-in cupboards, granite installation & emergency plumbing. Licensed & insured. Free quotes. Call 067 601 4490",
+    "Carpenters and plumbers serving 23+ areas across Gauteng, including Johannesburg, Sandton, Pretoria, Centurion, Midrand, East Rand and West Rand.",
   keywords:
     "carpenter Gauteng, plumber Gauteng, carpenter Johannesburg, plumber Pretoria, carpenter Sandton, plumber Midrand, carpenter East Rand, plumber West Rand, kitchen renovations Gauteng, built-in cupboards Gauteng, granite installation Gauteng, emergency plumbing Gauteng, service areas, coverage areas, where we work",
   alternates: {
     canonical: "https://granitecarpentry.co.za/areas",
   },
   openGraph: {
-    title: "Service Areas | Professional Carpenter & Plumber Gauteng | 23+ Areas Covered",
+    title: "Areas We Serve | Carpenter & Plumber in Gauteng",
     description:
-      "Professional carpenter & plumber services across Gauteng. Serving Johannesburg, Sandton, Pretoria, Centurion, Midrand, East & West Rand. Free quotes. Call 067 601 4490",
+      "Carpenters and plumbers serving 23+ areas across Gauteng, including Johannesburg, Sandton, Pretoria, Centurion, Midrand, East Rand and West Rand.",
     url: "https://granitecarpentry.co.za/areas",
     images: [
       {

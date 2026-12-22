@@ -5,15 +5,15 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle2, Clock, Shield, Star, Phone, MapPin, Award, Users } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Drywall Installation Edenvale | Professional Drywalling Services 2026",
+  title: "Drywall Installation Edenvale | Partitions & Ceilings",
   description:
-    "Expert drywall installation in Edenvale. Professional drywalling, partitions, ceilings & repairs. Quality workmanship, competitive prices. Free quotes. Call now!",
+    "Drywalling, partitions, ceilings and repairs in Edenvale. Quality workmanship at competitive prices. Free quotes.",
   keywords:
     "drywall Edenvale, drywall installation Edenvale, drywalling Edenvale, drywall contractors Edenvale, partition walls Edenvale, drywall services Edenvale 2026",
   openGraph: {
-    title: "Drywall Installation Edenvale | Professional Drywalling Services 2026",
+    title: "Drywall Installation Edenvale | Partitions & Ceilings",
     description:
-      "Expert drywall installation in Edenvale. Professional drywalling, partitions, ceilings & repairs. Quality workmanship, competitive prices.",
+      "Drywalling, partitions, ceilings and repairs in Edenvale. Quality workmanship at competitive prices. Free quotes.",
     url: "https://granitecarpentry.co.za/drywall-edenvale",
     siteName: "Granite Carpentry & Joinery Experts",
     locale: "en_ZA",

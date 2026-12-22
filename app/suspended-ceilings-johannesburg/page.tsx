@@ -5,15 +5,15 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle2, Phone, Mail, MapPin, Star, Award, Shield, Zap } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Suspended Ceilings Johannesburg | Professional Ceiling Installation 2026",
+  title: "Suspended Ceiling Installation Johannesburg | Free Quote",
   description:
-    "Expert suspended ceiling installation in Johannesburg. Professional drop ceiling contractors offering acoustic tiles, grid systems, and modern ceiling solutions. Free quotes available.",
+    "Suspended ceilings installed in Johannesburg: acoustic tiles, grid systems and modern ceiling solutions for homes and offices. Free quotes.",
   keywords:
     "suspended ceilings Johannesburg, drop ceilings Johannesburg, ceiling installation Johannesburg, acoustic ceilings Johannesburg, ceiling contractors Johannesburg, false ceilings Johannesburg",
   openGraph: {
-    title: "Suspended Ceilings Johannesburg | Professional Ceiling Installation 2026",
+    title: "Suspended Ceiling Installation Johannesburg | Free Quote",
     description:
-      "Expert suspended ceiling installation in Johannesburg. Professional contractors offering acoustic tiles, grid systems, and modern ceiling solutions.",
+      "Suspended ceilings installed in Johannesburg: acoustic tiles, grid systems and modern ceiling solutions for homes and offices. Free quotes.",
     url: "https://granitecarpentry.co.za/suspended-ceilings-johannesburg",
     siteName: "Granite Carpentry & Joinery Experts",
     locale: "en_ZA",

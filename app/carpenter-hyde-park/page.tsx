@@ -8,18 +8,18 @@ import { Badge } from "@/components/ui/badge"
 import { CheckCircle, ArrowRight, Phone, Star, Award, Building2, MapPin, Clock, Shield, Users, Home } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Carpenter Hyde Park 2026 | Kitchen Renovations & Built-in Cupboards | Same Day Quotes",
+  title: "Carpenter Hyde Park | Kitchens, Cupboards & Granite",
   description:
-    "★★★★★ #1 Carpenter in Hyde Park. Expert kitchen renovations, luxury built-in cupboards & granite installations. 50+ completed Hyde Park projects. Licensed & insured. Call 067 601 4490",
+    "Carpenter in Hyde Park: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
   keywords:
     "carpenter Hyde Park, kitchen renovation Hyde Park, built-in cupboards Hyde Park, granite installation Hyde Park, carpenter near me Hyde Park, Hyde Park carpenter, kitchen cabinets Hyde Park, cupboards Hyde Park, best carpenter Hyde Park",
   alternates: {
     canonical: "https://granitecarpentry.co.za/carpenter-hyde-park",
   },
   openGraph: {
-    title: "Carpenter Hyde Park 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Hyde Park | Kitchens, Cupboards & Granite",
     description:
-      "★★★★★ #1 Carpenter in Hyde Park. Expert kitchen renovations, luxury built-in cupboards & granite installations. Call 067 601 4490",
+      "Carpenter in Hyde Park: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/carpenter-hyde-park",
     images: [
       {

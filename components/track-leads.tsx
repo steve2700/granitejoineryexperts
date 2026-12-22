@@ -7,7 +7,7 @@ export function TrackLeads() {
   useEffect(() => {
     function onClick(event: MouseEvent) {
       const link = (event.target as Element | null)?.closest?.("a[href]")
-      if (!link) return
+      if (!link || link.hasAttribute("data-no-track")) return
       const href = link.getAttribute("href") ?? ""
 
       const name = link.hasAttribute("data-quote")

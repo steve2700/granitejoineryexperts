@@ -6,15 +6,15 @@ import { CheckCircle2, Phone, MapPin, Clock, Award, Shield, Hammer, Home } from 
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Same Day Carpenter Gauteng | Fast Repairs & Installations 2026',
+  title: "Same-Day Carpenter Gauteng | Repairs & Installations",
   description:
-    'Same day carpenter services across Gauteng. Door repairs, lock replacements, cupboard fixes, hanging doors, small carpentry jobs. Fast turnaround. Free quotes. Call 067 601 4490',
+    "Same-day carpenter across Gauteng: door repairs, lock replacements, cupboard fixes, hanging doors and small carpentry jobs. Free quotes.",
   keywords:
     'same day carpenter Gauteng, emergency carpenter Johannesburg, carpenter near me, door repair same day, door lock replacement Gauteng, cupboard repair same day, handyman carpenter Gauteng, urgent carpentry repairs, fast carpentry service',
   openGraph: {
-    title: 'Same Day Carpenter Gauteng | Fast Repairs & Installations 2026',
+    title: "Same-Day Carpenter Gauteng | Repairs & Installations",
     description:
-      'Fast same-day carpentry across Gauteng. Door repairs, lock replacements, cupboard fixes, and small installations with clean finishing.',
+      "Same-day carpenter across Gauteng: door repairs, lock replacements, cupboard fixes, hanging doors and small carpentry jobs. Free quotes.",
     url: 'https://granitecarpentry.co.za/same-day-carpenter-gauteng',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',

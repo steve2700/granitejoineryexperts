@@ -21,15 +21,15 @@ import {
 
 export const metadata: Metadata = {
   title:
-    "Steel City Carpenter & Plumber Vanderbijlpark | Industrial Kitchen Renovations, Built-in Cupboards & Heavy-Duty Plumbing | Granite Carpentry",
+    "Carpenter Vanderbijlpark | Kitchens, Cupboards & Plumbing",
   description:
-    "Steel city carpenter & plumber services in Vanderbijlpark. Industrial kitchen renovations, built-in cupboards, granite installation & heavy-duty plumbing. Licensed & insured for steel city living. Call 067 601 4490 for free quote.",
+    "Carpenter and plumber in Vanderbijlpark: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Vanderbijlpark, steel city plumber Vanderbijlpark, industrial kitchen renovations Vanderbijlpark, built-in cupboards Vanderbijlpark, granite installation Vanderbijlpark, heavy-duty plumbing Vanderbijlpark, steel city carpenter, emergency plumber Vanderbijlpark, industrial plumbing Vanderbijlpark",
   openGraph: {
-    title: "Steel City Carpenter & Plumber Vanderbijlpark | Industrial Kitchen Renovations & Heavy-Duty Plumbing",
+    title: "Carpenter Vanderbijlpark | Kitchens, Cupboards & Plumbing",
     description:
-      "Steel city carpenter & plumber services in Vanderbijlpark. Industrial kitchen renovations, built-in cupboards, granite installation & heavy-duty plumbing. Licensed & insured for steel city living.",
+      "Carpenter and plumber in Vanderbijlpark: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/vanderbijlpark",
     siteName: "Granite Carpentry",
     images: [
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Steel City Carpenter & Plumber Vanderbijlpark | Industrial Kitchen Renovations & Heavy-Duty Plumbing",
+    title: "Carpenter Vanderbijlpark | Kitchens, Cupboards & Plumbing",
     description:
-      "Steel city carpenter & plumber services in Vanderbijlpark. Industrial kitchen renovations, built-in cupboards, granite installation & heavy-duty plumbing. Licensed & insured for steel city living.",
+      "Carpenter and plumber in Vanderbijlpark: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     images: ["https://granitecarpentry.co.za/og-image.png"],
   },
   alternates: {

@@ -5,9 +5,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle2, Phone, Clock, Award, Home } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Drywall Installation Centurion | Professional Drywalling Services 2026",
+  title: "Drywall Installation Centurion | Homes & Offices",
   description:
-    "Expert drywall installation in Centurion. Serving residential and commercial properties with quality finishes. Call 0676014490 for a free quote.",
+    "Drywall installation in Centurion for residential and commercial properties, with quality finishes. Free quotes.",
   keywords:
     "drywall Centurion, drywalling Centurion, drywall installation Centurion, ceiling installation Centurion, drywall contractors Centurion",
 }

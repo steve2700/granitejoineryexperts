@@ -8,18 +8,18 @@ import { CheckCircle, ArrowRight, Phone, Star, Award, Building2, MapPin, Clock, 
 
 export const metadata: Metadata = {
   title:
-    "Best Carpenter & Plumber Centurion 2026 | Kitchen Renovations, Built-in Cupboards & Modern Plumbing | Free Quotes",
+    "Carpenter Centurion | Kitchens, Cupboards & Plumbing",
   description:
-    "★★★★★ #1 Rated Carpenter & Plumber in Centurion. Expert kitchen renovations, modern built-in cupboards, granite installation & smart plumbing systems. Serving Irene, Highveld, Lyttelton. Licensed & insured. Free quotes. Call 067 601 4490",
+    "Carpenter and plumber in Centurion, Irene and Lyttelton: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Centurion, plumber Centurion, kitchen renovation Centurion, built-in cupboards Centurion, granite installation Centurion, modern plumbing Centurion, carpenter Irene, carpenter Highveld, kitchen cabinets Centurion, best carpenter Centurion, affordable carpenter Centurion, Centurion kitchen contractor, granite Centurion, cupboards Centurion, smart plumbing Centurion",
   alternates: {
     canonical: "https://granitecarpentry.co.za/areas/centurion",
   },
   openGraph: {
-    title: "Best Carpenter & Plumber Centurion 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Centurion | Kitchens, Cupboards & Plumbing",
     description:
-      "★★★★★ #1 Rated Carpenter & Plumber in Centurion. Expert kitchen renovations, granite installation & smart plumbing systems. Free quotes. Call 067 601 4490",
+      "Carpenter and plumber in Centurion, Irene and Lyttelton: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/centurion",
     images: [
       {

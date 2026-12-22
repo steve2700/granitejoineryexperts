@@ -6,9 +6,9 @@ import { Badge } from "@/components/ui/badge"
 import { Phone, AlertCircle } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Ceiling Repairs Centurion 2026 | Emergency Ceiling Repair Services",
+  title: "Ceiling Repairs Centurion | Cracks & Water Damage",
   description:
-    "Professional ceiling repair services in Centurion. Water damage, cracks, sagging ceilings. Emergency repairs available. 5-star rated. Free quotes. Call 067 601 4490.",
+    "Ceiling repairs in Centurion: water damage, cracks and sagging ceilings. Emergency repairs available. Free quotes.",
   keywords:
     "ceiling repairs Centurion, ceiling repair Centurion, water damage ceiling Centurion, ceiling crack repair Centurion, sagging ceiling repair Centurion, emergency ceiling repair Centurion, ceiling restoration Centurion, ceiling contractors Centurion, ceiling repair cost Centurion, ceiling water damage Centurion",
 }

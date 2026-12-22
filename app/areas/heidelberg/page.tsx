@@ -21,15 +21,15 @@ import {
 
 export const metadata: Metadata = {
   title:
-    "Historic Carpenter & Plumber Heidelberg | Traditional Carpentry, Granite Installation & Heritage Plumbing | Granite Carpentry",
+    "Carpenter Heidelberg | Kitchens, Cupboards & Plumbing",
   description:
-    "Historic carpenter & plumber services in Heidelberg. Traditional carpentry, kitchen renovations, built-in cupboards, granite installation & heritage plumbing. Licensed & insured with historic expertise. Call 067 601 4490 for free quote.",
+    "Carpenter and plumber in Heidelberg: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Heidelberg, historic plumber Heidelberg, traditional carpentry Heidelberg, kitchen renovations Heidelberg, built-in cupboards Heidelberg, granite installation Heidelberg, heritage plumbing Heidelberg",
   openGraph: {
-    title: "Historic Carpenter & Plumber Heidelberg | Traditional Carpentry & Granite Installation",
+    title: "Carpenter Heidelberg | Kitchens, Cupboards & Plumbing",
     description:
-      "Historic carpenter & plumber services in Heidelberg. Traditional carpentry, kitchen renovations, built-in cupboards, granite installation & heritage plumbing. Licensed & insured with historic expertise.",
+      "Carpenter and plumber in Heidelberg: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/heidelberg",
     siteName: "Granite Carpentry",
     images: [
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Historic Carpenter & Plumber Heidelberg | Traditional Carpentry & Granite Installation",
+    title: "Carpenter Heidelberg | Kitchens, Cupboards & Plumbing",
     description:
-      "Historic carpenter & plumber services in Heidelberg. Traditional carpentry, kitchen renovations, built-in cupboards, granite installation & heritage plumbing. Licensed & insured with historic expertise.",
+      "Carpenter and plumber in Heidelberg: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     images: ["https://granitecarpentry.co.za/og-image.png"],
   },
   alternates: {

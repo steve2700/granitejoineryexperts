@@ -5,13 +5,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "★★★★★ Expert Granite Installers Centurion 2026 | #1 Professional Installation",
+  title: "Granite Installers Centurion | Countertop Supply & Fitting",
   description:
-    "★★★★★ #1 professional granite installers in Centurion. Expert countertop installation, supply & fitting. Serving all Centurion suburbs. Free quotes. Call 067 601 4490!",
+    "Granite countertop supply and fitting in Centurion for kitchens and bathrooms. Free quotes: call 067 601 4490.",
   openGraph: {
-    title: "Expert Granite Installers Centurion | Professional Installation Services",
+    title: "Granite Installers Centurion | Countertop Supply & Fitting",
     description:
-      "Professional granite installers in Centurion. Expert countertop installation, supply & fitting. Serving all Centurion suburbs. Free quotes.",
+      "Granite countertop supply and fitting in Centurion for kitchens and bathrooms. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/granite-installers-centurion",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

@@ -6,9 +6,9 @@ import { Badge } from "@/components/ui/badge"
 import { Phone, ArrowRight, Home } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Drywall Installation Boksburg 2026 | Professional Drywalling Services",
+  title: "Drywall Installation Boksburg | Walls & Ceilings",
   description:
-    "Professional drywall installation in Boksburg. Residential & commercial drywalling, plasterboard walls, ceiling installation. 5-star rated. Free quotes. Call 067 601 4490.",
+    "Drywall installation in Boksburg for homes and businesses: plasterboard walls and ceilings. Free quotes.",
   keywords:
     "drywall installation Boksburg, drywalling Boksburg, plasterboard installation Boksburg, drywall contractors Boksburg, drywall repair Boksburg, ceiling installation Boksburg, drywall finishing Boksburg, commercial drywall Boksburg, residential drywall Boksburg, drywall cost Boksburg",
 }

@@ -5,13 +5,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "★★★★★ Expert Granite Installers Fourways 2026 | #1 Professional Installation",
+  title: "Granite Installers Fourways | Countertop Supply & Fitting",
   description:
-    "★★★★★ #1 professional granite installers in Fourways. Expert countertop installation, supply & fitting. Serving all Fourways suburbs. Free quotes. Call 067 601 4490!",
+    "Granite countertop supply and fitting in Fourways for kitchens and bathrooms. Free quotes: call 067 601 4490.",
   openGraph: {
-    title: "Expert Granite Installers Fourways | Professional Installation Services",
+    title: "Granite Installers Fourways | Countertop Supply & Fitting",
     description:
-      "Professional granite installers in Fourways. Expert countertop installation, supply & fitting. Serving all Fourways suburbs. Free quotes.",
+      "Granite countertop supply and fitting in Fourways for kitchens and bathrooms. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/granite-installers-fourways",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

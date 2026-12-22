@@ -5,15 +5,15 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle2, Phone, Mail, MapPin, Star, Award, Shield, Users } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Drywall Installation in Rosebank | Professional Drywalling Services 2026",
+  title: "Drywall Installation & Repair Rosebank | Free Quote",
   description:
-    "Expert drywall installation and repair services in Rosebank. Professional drywalling contractors offering quality workmanship, competitive pricing, and guaranteed results. Call now for a free quote.",
+    "Drywall installation and repair in Rosebank: quality workmanship, competitive pricing. Call for a free quote.",
   keywords:
     "drywall Rosebank, drywall installation Rosebank, drywalling contractors Rosebank, drywall repair Rosebank, partition walls Rosebank, drywall services Rosebank",
   openGraph: {
-    title: "Drywall Installation in Rosebank | Professional Drywalling Services 2026",
+    title: "Drywall Installation & Repair Rosebank | Free Quote",
     description:
-      "Expert drywall installation and repair services in Rosebank. Professional drywalling contractors offering quality workmanship and competitive pricing.",
+      "Drywall installation and repair in Rosebank: quality workmanship, competitive pricing. Call for a free quote.",
     url: "https://granitecarpentry.co.za/drywall-rosebank",
     siteName: "Granite Carpentry & Joinery Experts",
     locale: "en_ZA",

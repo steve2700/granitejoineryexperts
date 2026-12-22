@@ -20,18 +20,18 @@ import {
 
 export const metadata: Metadata = {
   title:
-    "Best Carpenter & Plumber Midrand 2026 | Kitchen Renovations, Commercial Carpentry & Business Plumbing | Free Quotes",
+    "Carpenter Midrand | Kitchens, Cupboards & Plumbing",
   description:
-    "★★★★★ #1 Rated Carpenter & Plumber in Midrand business hub. Expert kitchen renovations, commercial carpentry, built-in solutions & business plumbing services. Serving Fourways, Waterfall City, Grand Central. Licensed & insured. Call 067 601 4490",
+    "Carpenter and plumber in Midrand, Fourways and Waterfall City: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Midrand, plumber Midrand, kitchen renovation Midrand, commercial carpentry Midrand, built-in cupboards Midrand, business plumbing Midrand, carpenter Fourways, carpenter Waterfall City, kitchen cabinets Midrand, office carpentry Midrand, best carpenter Midrand, affordable carpenter Midrand, Midrand kitchen contractor, business carpentry Midrand, commercial plumbing Midrand",
   alternates: {
     canonical: "https://granitecarpentry.co.za/areas/midrand",
   },
   openGraph: {
-    title: "Best Carpenter & Plumber Midrand 2026 | Kitchen Renovations & Commercial Carpentry",
+    title: "Carpenter Midrand | Kitchens, Cupboards & Plumbing",
     description:
-      "★★★★★ #1 Rated Carpenter & Plumber in Midrand. Expert kitchen renovations, commercial carpentry & business plumbing services. Free quotes. Call 067 601 4490",
+      "Carpenter and plumber in Midrand, Fourways and Waterfall City: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/midrand",
     images: [
       {

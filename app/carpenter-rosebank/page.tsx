@@ -8,18 +8,18 @@ import { Badge } from "@/components/ui/badge"
 import { CheckCircle, ArrowRight, Phone, Star, Award, Building2, MapPin, Clock, Shield, Users, Home } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Carpenter Rosebank 2026 | Kitchen Renovations & Built-in Cupboards | Same Day Quotes",
+  title: "Carpenter Rosebank | Kitchens, Cupboards & Granite",
   description:
-    "★★★★★ #1 Carpenter in Rosebank. Expert kitchen renovations, luxury built-in cupboards & granite installations. 50+ completed Rosebank projects. Licensed & insured. Call 067 601 4490",
+    "Carpenter in Rosebank: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
   keywords:
     "carpenter Rosebank, kitchen renovation Rosebank, built-in cupboards Rosebank, granite installation Rosebank, carpenter near me Rosebank, Rosebank carpenter, kitchen cabinets Rosebank, cupboards Rosebank, best carpenter Rosebank",
   alternates: {
     canonical: "https://granitecarpentry.co.za/carpenter-rosebank",
   },
   openGraph: {
-    title: "Carpenter Rosebank 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Rosebank | Kitchens, Cupboards & Granite",
     description:
-      "★★★★★ #1 Carpenter in Rosebank. Expert kitchen renovations, luxury built-in cupboards & granite installations. Call 067 601 4490",
+      "Carpenter in Rosebank: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/carpenter-rosebank",
     images: [
       {

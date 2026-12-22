@@ -5,11 +5,11 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Check, Shield, Clock, Award, Phone, MapPin, Star } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: "★★★★★ Security Doors Johannesburg 2026 | #1 Professional Installation",
-  description: "★★★★★ #1 security door specialists in Johannesburg. Expert installation of steel security doors, burglar bars & access control. 500+ Gauteng installations. FREE security assessment & quotes.",
+  title: "Security Doors Johannesburg | Steel Doors & Burglar Bars",
+  description: "Steel security doors, burglar bars and access control installed in Johannesburg. Free security assessment and quotes.",
   openGraph: {
-    title: "Security Doors Johannesburg | Professional Installation",
-    description: "Leading security door installation in Johannesburg. Steel security doors, burglar bars & access control systems. FREE quotes.",
+    title: "Security Doors Johannesburg | Steel Doors & Burglar Bars",
+    description: "Steel security doors, burglar bars and access control installed in Johannesburg. Free security assessment and quotes.",
     url: "https://granitecarpentry.co.za/security-doors-johannesburg",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

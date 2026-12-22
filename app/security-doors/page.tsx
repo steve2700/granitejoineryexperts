@@ -5,12 +5,12 @@ import { Button } from '@/components/ui/button'
 import { Phone, MapPin, Clock, Shield, Lock, Eye, CheckCircle2, Star, ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Security Door Installation Johannesburg & Pretoria | Expert Installers 2026',
-  description: 'Professional security door installation services in Johannesburg, Pretoria, and Gauteng. Steel security doors, burglar bars, and access control. Get a free quote today!',
+  title: "Security Door Installation Johannesburg & Pretoria",
+  description: "Steel security doors, burglar bars and access control installed in Johannesburg, Pretoria and across Gauteng. Free quotes.",
   keywords: 'security doors johannesburg, security door installation pretoria, steel security doors, burglar bars, home security doors, commercial security doors, security gate installation',
   openGraph: {
-    title: 'Security Door Installation Johannesburg & Pretoria | Expert Installers 2026',
-    description: 'Professional security door installation services in Johannesburg, Pretoria, and Gauteng. Steel security doors, burglar bars, and access control.',
+    title: "Security Door Installation Johannesburg & Pretoria",
+    description: "Steel security doors, burglar bars and access control installed in Johannesburg, Pretoria and across Gauteng. Free quotes.",
     type: 'website',
   },
 }

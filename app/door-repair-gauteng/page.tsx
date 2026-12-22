@@ -6,15 +6,15 @@ import { CheckCircle2, Phone, MapPin, Clock, Award, Shield, Hammer, Home } from 
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Door Repair Gauteng | Fix Sticking & Misaligned Doors 2026',
+  title: "Door Repair Gauteng | Sticking & Misaligned Doors",
   description:
-    'Professional door repair services across Gauteng. Fix doors that won’t close, stick, scrape the floor, or sag. Fast turnaround. Free quotes. Call 067 601 4490',
+    "Doors that won't close, stick, scrape the floor or sag, repaired across Gauteng. Fast turnaround and free quotes.",
   keywords:
     'door repair Gauteng, door won’t close repair, fix sticking door, door scraping floor repair, door sagging repair, door hinge repair, door alignment repair, emergency door repair near me, door repair Johannesburg',
   openGraph: {
-    title: 'Door Repair Gauteng | Fix Sticking & Misaligned Doors 2026',
+    title: "Door Repair Gauteng | Sticking & Misaligned Doors",
     description:
-      'Fix doors that won’t close, stick, scrape the floor or sag. Fast door repairs across Gauteng.',
+      "Doors that won't close, stick, scrape the floor or sag, repaired across Gauteng. Fast turnaround and free quotes.",
     url: 'https://granitecarpentry.co.za/door-repair-gauteng',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',

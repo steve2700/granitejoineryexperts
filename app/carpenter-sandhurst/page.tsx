@@ -8,18 +8,18 @@ import { Badge } from "@/components/ui/badge"
 import { CheckCircle, ArrowRight, Phone, Star, Award, Building2, MapPin, Clock, Shield, Users, Home } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Carpenter Sandhurst 2026 | Kitchen Renovations & Built-in Cupboards | Same Day Quotes",
+  title: "Carpenter Sandhurst | Kitchens, Cupboards & Granite",
   description:
-    "★★★★★ #1 Carpenter in Sandhurst. Expert kitchen renovations, luxury built-in cupboards & granite installations. 50+ completed Sandhurstprojects. Licensed & insured. Call 067 601 4490",
+    "Carpenter in Sandhurst: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
   keywords:
     "carpenter Sandhurst, kitchen renovation Sandhurst, built-in cupboards Sandhurst, granite installation Sandhurst, carpenter near me Sandhurst, Sandhurstcarpenter, kitchen cabinets Sandhurst, cupboards Sandhurst, best carpenter Sandhurst",
   alternates: {
     canonical: "https://granitecarpentry.co.za/carpenter-sandhurst",
   },
   openGraph: {
-    title: "Carpenter Sandhurst 2026 | Kitchen Renovations & Built-in Cupboards",
+    title: "Carpenter Sandhurst | Kitchens, Cupboards & Granite",
     description:
-      "★★★★★ #1 Carpenter in Sandhurst. Expert kitchen renovations, luxury built-in cupboards & granite installations. Call 067 601 4490",
+      "Carpenter in Sandhurst: kitchen renovations, built-in cupboards and granite installation. Free quotes: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/carpenter-sandhurst",
     images: [
       {

@@ -21,15 +21,15 @@ import {
 
 export const metadata: Metadata = {
   title:
-    "City Carpenter & Plumber Johannesburg | Premium Kitchen Renovations, Built-in Cupboards & Professional Plumbing | Granite Carpentry",
+    "Carpenter Johannesburg | Kitchens, Cupboards & Plumbing",
   description:
-    "City carpenter & plumber services in Johannesburg CBD & Central. Premium kitchen renovations, built-in cupboards, granite installation & professional plumbing. Licensed & insured for city living. Call 067 601 4490 for free quote.",
+    "Carpenter and plumber in Johannesburg: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Johannesburg, city plumber Johannesburg, premium kitchen renovations Johannesburg, built-in cupboards Johannesburg, granite installation Johannesburg, professional plumbing Johannesburg, Johannesburg CBD carpenter, emergency plumber Johannesburg, commercial plumbing Johannesburg",
   openGraph: {
-    title: "City Carpenter & Plumber Johannesburg | Premium Kitchen Renovations & Professional Plumbing",
+    title: "Carpenter Johannesburg | Kitchens, Cupboards & Plumbing",
     description:
-      "City carpenter & plumber services in Johannesburg CBD & Central. Premium kitchen renovations, built-in cupboards, granite installation & professional plumbing. Licensed & insured for city living.",
+      "Carpenter and plumber in Johannesburg: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/johannesburg",
     siteName: "Granite Carpentry",
     images: [
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "City Carpenter & Plumber Johannesburg | Premium Kitchen Renovations & Professional Plumbing",
+    title: "Carpenter Johannesburg | Kitchens, Cupboards & Plumbing",
     description:
-      "City carpenter & plumber services in Johannesburg CBD & Central. Premium kitchen renovations, built-in cupboards, granite installation & professional plumbing. Licensed & insured for city living.",
+      "Carpenter and plumber in Johannesburg: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     images: ["https://granitecarpentry.co.za/og-image.png"],
   },
   alternates: {

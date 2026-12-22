@@ -6,15 +6,15 @@ import { CheckCircle2, Phone, MapPin, Clock, Award, Shield, Hammer, Home } from 
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Door Handle Replacement Gauteng | Fast Fixes 2026',
+  title: "Door Handle Replacement Gauteng | Fast Turnaround",
   description:
-    'Door handle replacement across Gauteng. Replace broken handles, latches and locksets for bathroom and internal doors. Fast turnaround. Call 067 601 4490',
+    "Broken handles, latches and locksets replaced on bathroom and internal doors across Gauteng. Fast turnaround.",
   keywords:
     'door handle replacement Gauteng, replace door handle near me, door latch replacement, internal door handle replacement, bathroom door handle replacement, lockset replacement Gauteng, door handle repair Johannesburg',
   openGraph: {
-    title: 'Door Handle Replacement Gauteng | Fast Fixes 2026',
+    title: "Door Handle Replacement Gauteng | Fast Turnaround",
     description:
-      'Replace broken door handles, latches and locksets quickly across Gauteng. Clean finishing and fast turnaround.',
+      "Broken handles, latches and locksets replaced on bathroom and internal doors across Gauteng. Fast turnaround.",
     url: 'https://granitecarpentry.co.za/door-handle-replacement-gauteng',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',

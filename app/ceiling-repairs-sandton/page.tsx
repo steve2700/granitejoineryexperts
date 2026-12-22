@@ -5,15 +5,15 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle2, Phone, Mail, MapPin, Clock, Award, Shield, Wrench } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Ceiling Repairs Sandton | Professional Ceiling Contractors 2026",
+  title: "Ceiling Repairs Sandton | Cracks, Leaks & Sagging",
   description:
-    "Expert ceiling repairs in Sandton, Sandton City & Nelson Mandela Square. Water damage, cracks, sagging ceilings fixed fast. Call 0676014490 for emergency repairs.",
+    "Ceiling repairs in Sandton, Sandton City and Nelson Mandela Square: water damage, cracks and sagging ceilings fixed fast. Call 067 601 4490.",
   keywords:
     "ceiling repairs sandton, ceiling contractors sandton, ceiling repair sandton city, water damage ceiling sandton, sagging ceiling repair sandton, ceiling specialists sandton",
   openGraph: {
-    title: "Ceiling Repairs Sandton | Professional Ceiling Contractors 2026",
+    title: "Ceiling Repairs Sandton | Cracks, Leaks & Sagging",
     description:
-      "Expert ceiling repairs in Sandton, Sandton City & Nelson Mandela Square. Water damage, cracks, sagging ceilings fixed fast.",
+      "Ceiling repairs in Sandton, Sandton City and Nelson Mandela Square: water damage, cracks and sagging ceilings fixed fast. Call 067 601 4490.",
     url: "https://granitecarpentry.co.za/ceiling-repairs-sandton",
     siteName: "Granite Carpentry & Joinery Experts",
     locale: "en_ZA",

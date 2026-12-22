@@ -7,15 +7,15 @@ import { CheckCircle, Phone, Star, MapPin, Award, Users, Clock, Shield, Heart } 
 
 export const metadata: Metadata = {
   title:
-    "★★★★★ Best Carpenter & Plumber Alberton 2026 | #1 Trusted Kitchen Renovations, Built-in Cupboards & Family Plumbing",
+    "Carpenter Alberton | Kitchens, Cupboards & Plumbing",
   description:
-    "★★★★★ #1 trusted carpenter & plumber in Alberton 2026. Family-focused kitchen renovations, built-in cupboards, granite installations & family plumbing services. 350+ South Rand projects. FREE quotes. Licensed & insured. Call 067 601 4490.",
+    "Carpenter and plumber in Alberton: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "best carpenter Alberton, trusted plumber Alberton 2026, kitchen renovation Alberton, built-in cupboards Alberton, granite installation Alberton, family plumbing Alberton, professional carpentry Alberton, #1 carpenter Alberton, carpenter near me Alberton, Meyerton carpenter, Vereeniging carpenter, South Rand carpenter, family plumber Alberton, emergency plumber Alberton, affordable carpenter Alberton, Alberton kitchen renovations 2026",
   openGraph: {
-    title: "★★★★★ Best Carpenter & Plumber Alberton 2026 | #1 Trusted Family Services",
+    title: "Carpenter Alberton | Kitchens, Cupboards & Plumbing",
     description:
-      "★★★★★ #1 trusted carpenter & plumber in Alberton. Family-focused kitchen renovations, built-in cupboards, granite installations & family plumbing services. 350+ South Rand projects. FREE quotes.",
+      "Carpenter and plumber in Alberton: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/alberton",
   },
   alternates: {

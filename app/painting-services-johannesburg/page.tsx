@@ -21,13 +21,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "Painting Services Johannesburg 2026 | Interior & Exterior Painters Near You",
+  title: "Painting Services Johannesburg | Interior & Exterior",
   description:
-    "Professional painting services in Johannesburg & Gauteng. Interior, exterior, waterproofing paint, ceiling painting & more. Clean finish, fair price. Call 067 601 4490!",
+    "Interior, exterior and ceiling painting in Johannesburg and Gauteng, including waterproofing paint. Clean finish, fair price: call 067 601 4490.",
   openGraph: {
-    title: "Painting Services Johannesburg | Interior & Exterior Painters",
+    title: "Painting Services Johannesburg | Interior & Exterior",
     description:
-      "Professional interior and exterior painting across Johannesburg and Gauteng. Homes, apartments, offices. Neat finish, on time, fairly priced.",
+      "Interior, exterior and ceiling painting in Johannesburg and Gauteng, including waterproofing paint. Clean finish, fair price: call 067 601 4490.",
     url: "https://granitecarpentry.co.za/painting-services-johannesburg",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

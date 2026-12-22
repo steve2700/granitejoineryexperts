@@ -20,15 +20,15 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Granite & Quartz Countertops Johannesburg 2026 | Professional Installation",
+  title: "Granite & Quartz Countertops Johannesburg | Free Quote",
   description:
-    "Premium granite & quartz countertops in Johannesburg. Kitchen countertops, bathroom vanities, custom stone work. Professional installation, 5-star service, 24-month warranty. Free quotes. Call 067 601 4490.",
+    "Granite and quartz kitchen countertops and bathroom vanities installed in Johannesburg, with custom stone work. Free quotes.",
   keywords:
     "granite countertops johannesburg, quartz countertops johannesburg, kitchen countertops sandton, granite installation johannesburg, quartz installation randburg, bathroom vanities granite, granite suppliers johannesburg, quartz suppliers sandton, stone countertops midrand, granite kitchen tops, quartz kitchen counters, granite bathroom vanities, stone fabrication johannesburg, granite cutting johannesburg, quartz cutting services",
   openGraph: {
-    title: "Granite & Quartz Countertops Johannesburg 2026 | Professional Installation",
+    title: "Granite & Quartz Countertops Johannesburg | Free Quote",
     description:
-      "Premium granite & quartz countertops in Johannesburg. Professional installation, 5-star service, 24-month warranty, extensive stone selection.",
+      "Granite and quartz kitchen countertops and bathroom vanities installed in Johannesburg, with custom stone work. Free quotes.",
     images: [{ url: "/granite-countertop.jpg", width: 1200, height: 630 }],
     url: "https://granitecarpentry.co.za/services/quartz-granite",
   },

@@ -5,12 +5,12 @@ import { Button } from '@/components/ui/button'
 import { Phone, MapPin, Clock, Home, CheckCircle2, Star, ArrowRight, Lightbulb } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'French Door Installation Johannesburg & Pretoria | Expert Installers 2026',
-  description: 'Professional French door installation services in Johannesburg, Pretoria, and Gauteng. Interior and exterior French doors, patio doors, and glass doors. Get a free quote!',
+  title: "French Door Installation Johannesburg & Pretoria",
+  description: "Interior and exterior French doors, patio doors and glass doors installed in Johannesburg, Pretoria and across Gauteng. Free quotes.",
   keywords: 'french doors johannesburg, french door installation pretoria, patio doors, glass french doors, interior french doors, exterior french doors, double french doors',
   openGraph: {
-    title: 'French Door Installation Johannesburg & Pretoria | Expert Installers 2026',
-    description: 'Professional French door installation services in Johannesburg, Pretoria, and Gauteng. Interior and exterior French doors, patio doors, and glass doors.',
+    title: "French Door Installation Johannesburg & Pretoria",
+    description: "Interior and exterior French doors, patio doors and glass doors installed in Johannesburg, Pretoria and across Gauteng. Free quotes.",
     url: 'https://granitecarpentry.co.za/french-doors',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',

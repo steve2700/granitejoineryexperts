@@ -20,18 +20,18 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Drywall Installation Sandton 2026 | Professional Drywalling Services | Free Quotes",
+  title: "Drywall Installation Sandton | Homes & Offices",
   description:
-    "★★★★★ Expert drywall installation in Sandton. Premium drywalling for luxury homes & offices in Rosebank, Hyde Park, Bryanston. Licensed contractors, 5-year warranty. Call 067 601 4490 for free quotes.",
+    "Drywall installation for Sandton homes and offices, including Rosebank, Hyde Park and Bryanston. Free quotes.",
   keywords:
     "drywall installation Sandton, drywalling Sandton, drywall contractors Sandton, plasterboard installation Sandton, drywall Rosebank, drywall Hyde Park, drywall Bryanston, drywall Sandton City, luxury drywall Sandton, commercial drywall Sandton, residential drywall Sandton, drywall finishing Sandton, drywall repairs Sandton, professional drywalling Sandton 2026",
   alternates: {
     canonical: "https://granitecarpentry.co.za/drywall-sandton",
   },
   openGraph: {
-    title: "Drywall Installation Sandton 2026 | Professional Drywalling Services",
+    title: "Drywall Installation Sandton | Homes & Offices",
     description:
-      "★★★★★ Expert drywall installation in Sandton. Premium drywalling for luxury homes & offices. Licensed contractors, 5-year warranty. Free quotes.",
+      "Drywall installation for Sandton homes and offices, including Rosebank, Hyde Park and Bryanston. Free quotes.",
     url: "https://granitecarpentry.co.za/drywall-sandton",
     images: [{ url: "/drywall-contractor.jpg", width: 1200, height: 630 }],
   },

@@ -21,13 +21,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "Complete Home Renovations Sandton 2026 | Full House Renovation Specialists",
+  title: "Complete Home Renovations Sandton | Under One Roof",
   description:
-    "Complete home renovations in Sandton & Johannesburg North. Kitchen, bathroom, built-in cupboards, granite countertops, drywall & more under one roof. Call 067 601 4490!",
+    "Kitchens, bathrooms, built-in cupboards, granite countertops and drywall for Sandton and Johannesburg North homes, all under one roof. Call 067 601 4490.",
   openGraph: {
-    title: "Complete Home Renovations Sandton | Full-Service Renovation Specialists",
+    title: "Complete Home Renovations Sandton | Under One Roof",
     description:
-      "Full home renovation service in Sandton. Kitchen, bathroom, cupboards, granite, drywall, flooring & doors — all managed by one trusted team.",
+      "Kitchens, bathrooms, built-in cupboards, granite countertops and drywall for Sandton and Johannesburg North homes, all under one roof. Call 067 601 4490.",
     url: "https://granitecarpentry.co.za/complete-home-renovations-sandton",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

@@ -6,15 +6,15 @@ import { CheckCircle2, Phone, MapPin, Clock, Award, Shield, Hammer, Home } from 
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Door Alignment Repair Gauteng | Fix Sagging & Stuck Doors 2026',
+  title: "Door Alignment Repair Gauteng | Sticking & Sagging Doors",
   description:
-    'Door alignment repair across Gauteng. Fix doors that rub, sag, won’t close, or don’t latch properly. Hinge adjustments and rehanging. Free quotes. Call 067 601 4490',
+    "Doors that rub, sag, won't close or won't latch? Hinge adjustments and rehanging across Gauteng. Free quotes.",
   keywords:
     'door alignment repair Gauteng, door rehanging service, fix door that won’t close, door rubbing floor repair, door sagging hinge repair, strike plate alignment, door latch alignment, internal door repair near me',
   openGraph: {
-    title: 'Door Alignment Repair Gauteng | Fix Sagging & Stuck Doors 2026',
+    title: "Door Alignment Repair Gauteng | Sticking & Sagging Doors",
     description:
-      'Fix doors that rub, sag, or won’t latch. Professional door alignment, hinge adjustment and rehanging across Gauteng.',
+      "Doors that rub, sag, won't close or won't latch? Hinge adjustments and rehanging across Gauteng. Free quotes.",
     url: 'https://granitecarpentry.co.za/door-alignment-repair-gauteng',
     siteName: 'Granite Carpentry',
     locale: 'en_ZA',

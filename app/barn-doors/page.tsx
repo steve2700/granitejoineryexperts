@@ -5,12 +5,12 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Phone, Mail, MapPin, Clock, CheckCircle, ArrowRight, Home, Warehouse, TrendingUp } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Barn Doors Installation | Sliding Barn Door Systems | Granite Carpentry',
-  description: 'Professional barn door installation services across South Africa. Custom sliding barn doors for homes and commercial spaces. Modern hardware, rustic designs, and expert installation.',
+  title: "Sliding Barn Door Installation | Custom Barn Doors",
+  description: "Custom sliding barn doors for homes and offices, with modern hardware and rustic or contemporary designs. Free quotes.",
   keywords: 'barn doors, sliding barn doors, barn door installation, rustic barn doors, modern barn doors, barn door hardware, sliding door track, interior barn doors, Cape Town barn doors',
   openGraph: {
-    title: 'Expert Barn Door Installation Services | Granite Carpentry',
-    description: 'Transform your space with custom barn doors. Professional installation, premium hardware, rustic and modern designs for any interior.',
+    title: "Sliding Barn Door Installation | Custom Barn Doors",
+    description: "Custom sliding barn doors for homes and offices, with modern hardware and rustic or contemporary designs. Free quotes.",
     type: 'website',
   },
 }

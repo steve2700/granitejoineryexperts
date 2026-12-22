@@ -21,16 +21,16 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Contact Johannesburg's #1 Carpenter | Free Quotes Kitchen Renovations 2026",
+  title: "Contact Granite Carpentry | Free Quotes in Johannesburg",
   description:
-    "Contact Granite Carpentry for door installation, granite cutting & installation, kitchen renovations and built-in cupboards. Send your job on WhatsApp or call 067 601 4490. 5-star rated carpenter serving Johannesburg, Sandton, Randburg.",
+    "Send your job on WhatsApp or call 067 601 4490 for a free quote: doors, granite, kitchens and built-in cupboards. Rated 5.0 on Google.",
   keywords:
     "contact carpenter Johannesburg, free kitchen renovation quote, granite installation quote Johannesburg, built-in cupboards quote, carpenter contact details Johannesburg, kitchen renovation consultation, professional carpenter contact",
   robots: "index, follow",
   openGraph: {
-    title: "Contact Johannesburg's #1 Carpenter | Free Quotes 2026",
+    title: "Contact Granite Carpentry | Free Quotes in Johannesburg",
     description:
-      "Get free quotes for kitchen renovations, built-in cupboards & granite installation. 5-star rated carpenter serving Greater Johannesburg.",
+      "Send your job on WhatsApp or call 067 601 4490 for a free quote: doors, granite, kitchens and built-in cupboards. Rated 5.0 on Google.",
     url: "https://granitecarpentry.co.za/contact",
     siteName: "Granite Carpentry",
     images: [

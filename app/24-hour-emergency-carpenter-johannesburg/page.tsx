@@ -5,13 +5,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "24-Hour Emergency Carpenter Johannesburg | After-Hours Repairs Available Now",
+  title: "24-Hour Emergency Carpenter Johannesburg | Call Now",
   description:
-    "Need an emergency carpenter in Johannesburg NOW? 24/7 after-hours service. Broken doors, security issues, urgent repairs. 60-min response time. Call 067 601 4490!",
+    "Emergency carpenter in Johannesburg, day or night: broken doors, security issues and urgent repairs. 60-minute response. Call 067 601 4490.",
   openGraph: {
-    title: "24-Hour Emergency Carpenter Johannesburg | Available After Hours",
+    title: "24-Hour Emergency Carpenter Johannesburg | Call Now",
     description:
-      "Emergency carpentry services 24/7 across Johannesburg. Broken doors, security repairs, urgent fixes. Fast response, expert service.",
+      "Emergency carpenter in Johannesburg, day or night: broken doors, security issues and urgent repairs. 60-minute response. Call 067 601 4490.",
     url: "https://granitecarpentry.co.za/24-hour-emergency-carpenter-johannesburg",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

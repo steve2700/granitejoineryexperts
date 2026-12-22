@@ -1,4 +1,9 @@
 import Link from "next/link"
+import { ContactActions } from "@/components/contact-actions"
+import { QuoteFlowButton } from "@/components/quote-flow"
+import { HeroCarousel } from "@/components/hero-carousel"
+import { ServicesGrid } from "@/components/services-grid"
+import { CUTOUT_PRICES, DOOR_PRICES, rand } from "@/lib/prices"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
@@ -7,139 +12,6 @@ import { Separator } from "@/components/ui/separator"
 import { Phone, Star, CheckCircle, Clock, Shield, Award, Users, MapPin, ArrowRight, Quote, Zap } from "lucide-react"
 
 export default function HomePage() {
-  const services = [
-    {
-      title: "Kitchen Renovations",
-      description:
-        "Transform your kitchen with custom cabinetry, premium granite countertops, and modern appliances. Expert Johannesburg kitchen remodeling specialists delivering stunning results.",
-      image: "/Kitchen-renovations-sandton.webp",
-      href: "/kitchen-renovations",
-      price: "From R50,000",
-      duration: "7-14 days",
-      linkText: "Explore Kitchen Renovations",
-    },
-    {
-      title: "Kitchen Cupboards", // Added kitchen cupboards service card
-      description:
-        "Custom kitchen cabinetry with premium finishes. Shaker, modern, and contemporary designs with soft-close mechanisms and durable materials for lasting quality.",
-      image: "/Kitchen-renovations-sandton.webp",
-      href: "/kitchen-cupboards",
-      price: "From R35,000",
-      duration: "5-10 days",
-      linkText: "View Kitchen Cupboard Designs",
-    },
-    {
-      title: "Bathroom Renovations", // Added bathroom renovations service card
-      description:
-        "Complete bathroom makeovers with modern fixtures, tiling, waterproofing, and plumbing. Contemporary, classic, and luxury designs for Johannesburg homes.",
-      image: "/professional-plumber-working.png",
-      href: "/bathroom-renovations",
-      price: "From R45,000",
-      duration: "7-14 days",
-      linkText: "Explore Bathroom Renovations",
-    },
-    {
-      title: "Built-in Cupboards",
-      description:
-        "Bespoke wardrobes, study units, and custom storage solutions maximizing your space. Premium carpentry craftsmanship for Gauteng homes and offices.",
-      image: "/Built-Built-in-Cupboards-Midrand.jpg",
-      href: "/built-in-cupboards",
-      price: "From R15,000",
-      duration: "3-7 days",
-      linkText: "View Built-in Cupboard Options",
-    },
-    {
-      title: "Granite & Quartz",
-      description:
-        "Luxury stone countertops and surfaces with precision installation. Imported and local granite, quartz, and marble for kitchens, bathrooms, and commercial spaces.",
-      image: "/granite-installation-Johannesburg.jpg",
-      href: "/quartz-granite",
-      price: "From R8,000",
-      duration: "2-5 days",
-      linkText: "Discover Granite & Quartz Services",
-    },
-    {
-      title: "Granite Countertops",
-      description:
-        "Premium natural granite countertops with unique patterns. Heat-resistant, scratch-resistant, and luxurious stone surfaces for kitchens and bathrooms.",
-      image: "/granite-installation-Johannesburg.jpg",
-      href: "/granite-countertops",
-      price: "From R1,200/m²",
-      duration: "1-2 weeks",
-      linkText: "View Granite Options",
-    },
-    {
-      title: "Quartz Countertops",
-      description:
-        "Engineered quartz surfaces with consistent patterns. Non-porous, stain-resistant, and low-maintenance countertops from Caesarstone, Silestone, and Compac.",
-      image: "/granite-installation-sandton.jpg",
-      href: "/quartz-countertops",
-      price: "From R3,500/m²",
-      duration: "1-2 weeks",
-      linkText: "Explore Quartz Designs",
-    },
-    {
-      title: "Professional Plumbing",
-      description:
-        "24/7 emergency plumbing, bathroom installations, geyser repairs, and leak detection. Licensed plumbers serving all of Johannesburg and Gauteng.",
-      image: "/professional-plumber-working.png",
-      href: "/plumbing",
-      price: "From R280",
-      duration: "Same day",
-      linkText: "Get Plumbing Services",
-    },
-    {
-      title: "Decking & Flooring",
-      description:
-        "Premium outdoor wooden decking and indoor flooring solutions. Durable materials, expert installation, and weather-resistant treatments for Johannesburg climate.",
-      image: "/beautiful-decking.jpg",
-      href: "/decking-flooring",
-      price: "From R12,000",
-      duration: "3-8 days",
-      linkText: "See Decking & Flooring Work",
-    },
-    {
-      title: "Drywall & Ceilings",
-      description:
-        "Expert drywall installation, ceiling repairs, and suspended ceiling systems. Commercial and residential solutions with quality finishing throughout Gauteng.",
-      image: "/drywall-contractor.jpg",
-      href: "/drywall-ceilings",
-      price: "From R6,000",
-      duration: "2-6 days",
-      linkText: "Learn About Drywall Services",
-    },
-    {
-      title: "Door Installation",
-      description:
-        "Professional door installation including luxury pivot doors, barn doors, security doors, and French doors. Modern and traditional designs for homes and businesses.",
-      image: "/modern-door-installation.jpg",
-      href: "/door-installation",
-      price: "From R4,500",
-      duration: "1-3 days",
-      linkText: "Explore Door Services",
-    },
-    {
-      title: "Granite Supply & Installation",
-      description:
-        "Complete granite supply and installation services. Premium imported and local granite slabs, expert fabrication, and professional installation throughout Gauteng.",
-      image: "/granite-installation-Johannesburg.jpg",
-      href: "/granite-supply-and-installation",
-      price: "From R900/m²",
-      duration: "10-14 days",
-      linkText: "View Supply & Installation",
-    },
-    {
-      title: "Granite Installers Sandton",
-      description:
-        "Expert granite installation in Sandton. Precision templating, professional fabrication, and flawless installation for residential and commercial projects.",
-      image: "/granite-installation-Johannesburg.jpg",
-      href: "/granite-installers-sandton",
-      price: "From R1,200/m²",
-      duration: "1-2 weeks",
-      linkText: "Sandton Installation Services",
-    },
-  ]
-
   const areas = [
     { name: "Johannesburg South", href: "/areas/johannesburg-south" },
     { name: "Sandton", href: "/areas/sandton" },
@@ -248,11 +120,11 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="relative container mx-auto px-4 py-10 sm:py-14 lg:py-16">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
-            {/* Left: message, buttons, trust */}
+            {/* Left: message and contact buttons */}
             <div className="space-y-5 lg:space-y-6">
               <div className="space-y-4">
                 <Badge className="bg-amber-600 hover:bg-amber-700 text-white px-4 py-2">
-                  Johannesburg's #1 Rated Carpenter, Plumber & Granite Installer 2025
+                  Carpenter, Plumber & Granite Installer, Johannesburg & Gauteng
                 </Badge>
                 <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">
                   Expert Carpentry, Plumbing &{" "}
@@ -260,32 +132,43 @@ export default function HomePage() {
                   <span className="block">Services Johannesburg</span>
                 </h1>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
-                  Johannesburg's most trusted home improvement specialists. Door installation, granite cutting, kitchen
-                  renovations, built-in cupboards and 24/7 emergency plumbing, backed by 5-star reviews and a 24-month
-                  warranty across Gauteng.
+                  Doors, kitchens, built-in cupboards, granite countertops and emergency plumbing across Gauteng. Tell us
+                  what you need and get a free quote.
                 </p>
               </div>
 
-              {/* Buttons first, so they show without scrolling */}
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                <Button
-                  asChild
-                  size="lg"
-                  className="bg-amber-600 hover:bg-amber-700 text-base sm:text-lg px-6 sm:px-8 py-4 sm:py-6"
-                >
-                  <Link href="/contact">
-                    <Phone className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                    Get Free Quote
-                  </Link>
-                </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                  size="lg"
-                  className="border-white text-white hover:bg-white hover:text-slate-900 text-base sm:text-lg px-6 sm:px-8 py-4 sm:py-6 bg-transparent"
-                >
-                  <Link href="/portfolio">View Our Work</Link>
-                </Button>
+              {/* Three clear ways to reach us */}
+              <ContactActions tone="dark" />
+
+              {/* Our prices, linked to the full price sections */}
+              <div className="space-y-2">
+                <p className="text-sm font-semibold text-slate-300">Standard door prices and oven cutouts</p>
+                <ul className="flex flex-wrap gap-2 text-sm">
+                  <li>
+                    <Link href="/door-hanging-johannesburg#prices" className="inline-flex min-h-11 items-center rounded-full border border-white/25 bg-white/10 px-4 font-semibold hover:bg-white/20">
+                      Interior doors {rand(DOOR_PRICES.interior)}
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/door-hanging-johannesburg#prices" className="inline-flex min-h-11 items-center rounded-full border border-white/25 bg-white/10 px-4 font-semibold hover:bg-white/20">
+                      Exterior doors {rand(DOOR_PRICES.exterior)}
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/countertop-cutting-service-gauteng#prices" className="inline-flex min-h-11 items-center rounded-full border border-white/25 bg-white/10 px-4 font-semibold hover:bg-white/20">
+                      Oven not fitting? Cutouts from {rand(CUTOUT_PRICES.from)}
+                    </Link>
+                  </li>
+                </ul>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-1 text-sm sm:text-base">
+                <QuoteFlowButton className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-amber-300 underline-offset-4 hover:underline">
+                  Build your quote in a few taps <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </QuoteFlowButton>
+                <Link href="/portfolio" className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-white underline-offset-4 hover:underline">
+                  See our work <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
               </div>
 
               {/* Instant quotes (mobile: here; desktop: under the image) */}
@@ -322,28 +205,7 @@ export default function HomePage() {
 
             {/* Right: image starts at the top and fills the height; Yebo note sits underneath on desktop */}
             <div className="flex flex-col gap-4">
-              <div className="relative min-h-[260px] sm:min-h-[340px] lg:min-h-[360px] flex-1 rounded-2xl overflow-hidden shadow-2xl">
-                <Image
-                  src="/granitecarpentry.webp"
-                  alt="Professional Carpenter, Plumber & Granite Installation Johannesburg"
-                  fill
-                  sizes="(min-width: 1024px) 50vw, 100vw"
-                  className="object-cover"
-                  priority
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
-                <div className="absolute bottom-4 sm:bottom-6 left-4 sm:left-6 right-4 sm:right-6">
-                  <div className="bg-white/90 backdrop-blur-sm rounded-lg p-3 sm:p-4">
-                    <div className="flex items-center justify-between">
-                      <div>
-                        <p className="font-semibold text-slate-900 text-sm sm:text-base">Quick Response</p>
-                        <p className="text-xs sm:text-sm text-slate-600">Call 067 601 4490</p>
-                      </div>
-                      <Phone className="h-6 w-6 sm:h-8 sm:w-8 text-amber-600" />
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <HeroCarousel />
               <div className="hidden lg:block">{yeboCallout}</div>
             </div>
           </div>
@@ -359,55 +221,13 @@ export default function HomePage() {
               Complete Home Improvement & Renovation Solutions Across Gauteng
             </h2>
             <p className="text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto">
-              From luxury kitchen makeovers to emergency plumbing repairs - we deliver world-class craftsmanship with
-              premium materials, expert installation, and unmatched customer service throughout Johannesburg, Pretoria,
-              and surrounding areas.
+              Doors, kitchens, built-in cupboards, granite and oven cutouts, ceilings, plumbing and more, done by our team
+              across Johannesburg, Pretoria and the rest of Gauteng. Tap Get a quote on any service and answer a few quick
+              questions.
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-            {services.map((service, index) => (
-              <Card key={index} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg">
-                <div className="relative overflow-hidden rounded-t-lg">
-                  <Image
-                    src={service.image || "/placeholder.svg"}
-                    alt={service.title}
-                    width={400}
-                    height={250}
-                    className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute top-4 left-4">
-                    <Badge className="bg-amber-600 text-white">{service.price}</Badge>
-                  </div>
-                </div>
-                <CardHeader>
-                  <CardTitle className="text-xl group-hover:text-amber-600 transition-colors">
-                    {service.title}
-                  </CardTitle>
-                  <CardDescription className="text-slate-600">{service.description}</CardDescription>
-                </CardHeader>
-                <CardContent>
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="flex items-center space-x-2 text-sm text-slate-500">
-                      <Clock className="h-4 w-4" />
-                      <span>{service.duration}</span>
-                    </div>
-                    <div className="flex items-center space-x-1">
-                      {[...Array(5)].map((_, i) => (
-                        <Star key={i} className="h-4 w-4 text-amber-400 fill-current" />
-                      ))}
-                    </div>
-                  </div>
-                  <Button asChild className="w-full bg-amber-600 hover:bg-amber-700">
-                    <Link href={service.href}>
-                      {service.linkText}
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </Link>
-                  </Button>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
+          <ServicesGrid />
 
           {/* Drywall location services section */}
           <div className="mt-16 pt-16 border-t border-slate-200">

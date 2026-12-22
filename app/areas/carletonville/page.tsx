@@ -21,15 +21,15 @@ import {
 
 export const metadata: Metadata = {
   title:
-    "Mining Town Carpenter & Plumber Carletonville | Heavy-Duty Carpentry, Granite Installation & Industrial Plumbing | Granite Carpentry",
+    "Carpenter Carletonville | Kitchens, Cupboards & Plumbing",
   description:
-    "Mining town carpenter & plumber services in Carletonville. Heavy-duty carpentry, kitchen renovations, built-in cupboards, granite installation & industrial plumbing. Licensed & insured for mining communities. Call 067 601 4490 for free quote.",
+    "Carpenter and plumber in Carletonville: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Carletonville, mining town plumber Carletonville, heavy-duty carpentry Carletonville, kitchen renovations Carletonville, built-in cupboards Carletonville, granite installation Carletonville, industrial plumbing Carletonville",
   openGraph: {
-    title: "Mining Town Carpenter & Plumber Carletonville | Heavy-Duty Carpentry & Granite Installation",
+    title: "Carpenter Carletonville | Kitchens, Cupboards & Plumbing",
     description:
-      "Mining town carpenter services in Carletonville. Heavy-duty carpentry, kitchen renovations, built-in cupboards, granite installation. Licensed & insured for mining communities.",
+      "Carpenter and plumber in Carletonville: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/carletonville",
     siteName: "Granite Carpentry",
     images: [
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mining Town Carpenter & Plumber Carletonville | Heavy-Duty Carpentry & Granite Installation",
+    title: "Carpenter Carletonville | Kitchens, Cupboards & Plumbing",
     description:
-      "Mining town carpenter services in Carletonville. Heavy-duty carpentry, kitchen renovations, built-in cupboards, granite installation. Licensed & insured for mining communities.",
+      "Carpenter and plumber in Carletonville: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     images: ["https://granitecarpentry.co.za/og-image.png"],
   },
   alternates: {

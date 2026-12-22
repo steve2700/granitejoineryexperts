@@ -1,3 +1,4 @@
+import { DoorPrices } from "@/components/door-prices"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
 import type { Metadata } from "next"
 import Link from "next/link"
@@ -13,16 +14,16 @@ const SLUG = "door-hanging-johannesburg"
 const CANONICAL = `https://granitecarpentry.co.za/${SLUG}`
 
 export const metadata: Metadata = {
-  title: `Door Hanging ${CITY} 2026 | Door Fitters, Hinges, Locks & Door Repairs | Same-Day Quotes`,
+  title: "Door Hanging Johannesburg | R650 Interior, R850 Exterior",
   description:
-    `★★★★★ Door hanging in ${CITY}. We hang internal & external doors, fix doors that don’t close, replace hinges, align doors, install locksets/handles, and do bathroom door replacements. Fast turnaround. Call 067 601 4490`,
+    "Door hanging in Johannesburg: R650 per standard interior door, R850 per exterior door. R300 call-out on single-door jobs. Call 067 601 4490.",
   keywords:
     `door hanging ${CITY}, door fitters ${CITY}, hang a door ${CITY}, interior door hanging ${CITY}, external door hanging ${CITY}, door won’t close repair ${CITY}, door hinge repair ${CITY}, door alignment ${CITY}, door scraping floor ${CITY}, door latch alignment ${CITY}, strike plate adjustment ${CITY}, lockset installation ${CITY}, door handle replacement ${CITY}, bathroom door replacement ${CITY}, hollow core door installation ${CITY}, solid door installation ${CITY}`,
   alternates: { canonical: CANONICAL },
   openGraph: {
-    title: `Door Hanging ${CITY} 2026 | Door Fitters, Hinges, Locks & Door Repairs`,
+    title: "Door Hanging Johannesburg | R650 Interior, R850 Exterior",
     description:
-      `★★★★★ Door hanging in ${CITY}. Hanging, alignment, hinges, locks and fast door repairs. Call 067 601 4490`,
+      "Door hanging in Johannesburg: R650 per standard interior door, R850 per exterior door. R300 call-out on single-door jobs. Call 067 601 4490.",
     url: CANONICAL,
     images: [
       {
@@ -44,7 +45,7 @@ const schemaMarkup = {
       "name": `Granite Carpentry - Door Hanging ${CITY}`,
       "image": "https://granitecarpentry.co.za/door-hanging.jpg",
       "telephone": "+27676014490",
-      "priceRange": "R450-R25000",
+      "priceRange": "R250-R25000",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": CITY,
@@ -106,7 +107,7 @@ const schemaMarkup = {
           "name": `How much does door hanging cost in ${CITY}?`,
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": `Door hanging in ${CITY} usually starts from around R450 for basic labour, depending on the door type, hinge work, trimming, lockset installation and alignment. Send a photo + your location for an accurate quote.`,
+            "text": `Door hanging in ${CITY} costs R650 per standard interior door and R850 per standard exterior door. A R300 call-out fee applies when we come for one door only; for two or more doors there is no call-out fee. Non-standard doors are priced per door, so send a photo for an accurate quote.`,
           },
         },
         {
@@ -290,11 +291,13 @@ export default function DoorHangingCityPage() {
       </section>
 
       {/* Pricing Guide (bigger + detailed) */}
+      <DoorPrices />
+
       <section className="py-16 bg-gradient-to-br from-amber-50 to-slate-50">
         <div className="container mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">
-              Door Hanging Pricing Guide in {CITY}
+              More Door Work Pricing Guide in {CITY}
             </h2>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
               Transparent pricing ranges. Final cost depends on door type, hardware, trimming, and site conditions.
@@ -311,12 +314,12 @@ export default function DoorHangingCityPage() {
               </CardHeader>
               <CardContent className="space-y-5">
                 {[
-                  { name: "Door Hanging (labour only) – interior", price: "From R450 – R950", note: "If frame is OK + minor adjustments" },
+                  { name: "Standard interior door – hanging", price: "R650 per door", note: "R300 call-out fee on single-door jobs" },
                   { name: "Door Alignment / Door won’t close", price: "R450 – R1,200", note: "Hinges, latch/strike adjustments" },
                   { name: "Hinge Replacement (pair)", price: "R250 – R650", note: "Depends on hinge type/quality" },
                   { name: "Lockset / Handle Install", price: "R450 – R1,100", note: "Includes strike alignment" },
                   { name: "Bathroom Door Replacement (supply + fit)", price: "R1,800 – R3,500", note: "Door + lockset + install (varies)" },
-                  { name: "Exterior Door Hanging (heavy duty)", price: "R900 – R2,500", note: "Security/solid doors take longer" },
+                  { name: "Standard exterior door – hanging", price: "R850 per door", note: "R300 call-out fee on single-door jobs" },
                 ].map((row) => (
                   <div key={row.name} className="flex items-start justify-between gap-6 border-b pb-4 last:border-b-0 last:pb-0">
                     <div>
@@ -653,7 +656,7 @@ export default function DoorHangingCityPage() {
 
           <div className="space-y-6">
             {[
-              { q: `How much does door hanging cost in ${CITY}?`, a: `Prices start from around R450 for basic labour. Cost depends on door type, hinges, trimming and lock alignment. Send photos for a quick estimate.` },
+              { q: `How much does door hanging cost in ${CITY}?`, a: `Standard interior doors are R650 each and standard exterior doors R850 each. A R300 call-out fee applies when we come for one door only; there is no call-out fee for two or more doors. Other work depends on the door type, hinges, trimming and lock alignment, so send photos for a quick estimate.` },
               { q: `Can you fix a door that won’t close?`, a: `Yes. We fix hinge sag, latch/strike misalignment, swollen doors, and scraping floors. Most jobs are done same day.` },
               { q: `Do you supply doors and locksets?`, a: `Yes. We can supply and fit doors, hinges, locksets and handles — or install customer-supplied items.` },
               { q: `How long does a door hanging job take?`, a: `Most interior door hanging and alignment jobs take 1–2 hours depending on trimming and lock alignment.` },

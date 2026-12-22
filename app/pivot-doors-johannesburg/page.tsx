@@ -1,10 +1,10 @@
 export const metadata = {
-  title: "Pivot Doors Johannesburg | Custom Installation 2026 | Granite Carpentry",
-  description: "Premium pivot door installation in Johannesburg. Modern architectural doors, custom designs, expert fitting. 15+ years experience. Free quotes. Call 067 601 4490",
+  title: "Pivot Doors Johannesburg | Custom Design & Fitting",
+  description: "Modern pivot doors designed and fitted in Johannesburg: architectural entrances, custom sizes and finishes. Free quotes.",
   keywords: "pivot doors Johannesburg, pivot door installation Johannesburg, modern doors JHB, architectural doors Johannesburg, custom pivot doors, door installation Johannesburg",
   openGraph: {
-    title: "Pivot Doors Johannesburg | Custom Installation | Granite Carpentry",
-    description: "Premium pivot door installation in Johannesburg. Modern architectural doors, custom designs, expert fitting. Free quotes.",
+    title: "Pivot Doors Johannesburg | Custom Design & Fitting",
+    description: "Modern pivot doors designed and fitted in Johannesburg: architectural entrances, custom sizes and finishes. Free quotes.",
     url: "https://granitecarpentry.co.za/pivot-doors-johannesburg",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

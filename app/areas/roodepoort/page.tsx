@@ -6,9 +6,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle, ArrowRight, Phone, Star, Award, Mountain } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Quality Carpenter & Plumber Roodepoort | Kitchen Renovations, Granite Installation & Emergency Plumbing",
+  title: "Carpenter Roodepoort | Kitchens, Cupboards & Plumbing",
   description:
-    "Quality carpenter & plumber in Roodepoort with affordable rates. Expert kitchen renovations, built-in cupboards, granite installation & emergency plumbing for Roodepoort, Krugersdorp, Florida. Professional carpentry & plumbing services.",
+    "Carpenter and plumber in Roodepoort, Krugersdorp and Florida: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Roodepoort, plumber Roodepoort, kitchen renovation Roodepoort, granite installation Roodepoort, built-in cupboards Roodepoort, emergency plumbing Roodepoort, carpenter Krugersdorp, kitchen cabinets Florida, affordable carpenter Roodepoort, quality carpenter Roodepoort, custom carpentry Roodepoort, 24/7 plumber Roodepoort",
 }

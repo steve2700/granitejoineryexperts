@@ -8,13 +8,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "Kitchen Renovation Cost Johannesburg 2026 | Complete Price Guide & Budget Calculator",
+  title: "Kitchen Renovation Cost Johannesburg: R50,000–R500,000+",
   description:
-    "Complete kitchen renovation cost guide for Johannesburg 2026. Budget, mid-range & luxury pricing R50,000-R500,000+. Real project examples, cost breakdown. Free quote 067 601 4490!",
+    "What a kitchen renovation costs in Johannesburg: budget, mid-range and luxury pricing from R50,000 to R500,000+, with a cost breakdown and real projects.",
   openGraph: {
-    title: "Kitchen Renovation Cost Johannesburg 2026 | Complete Price Guide",
+    title: "Kitchen Renovation Cost Johannesburg: R50,000–R500,000+",
     description:
-      "Detailed kitchen renovation costs for Johannesburg. Budget to luxury pricing, real project examples, and expert advice on planning your dream kitchen.",
+      "What a kitchen renovation costs in Johannesburg: budget, mid-range and luxury pricing from R50,000 to R500,000+, with a cost breakdown and real projects.",
     url: "https://granitecarpentry.co.za/kitchen-renovation-cost-johannesburg",
     siteName: "Granite Carpentry",
     locale: "en_ZA",

@@ -21,15 +21,15 @@ import {
 
 export const metadata: Metadata = {
   title:
-    "River City Carpenter & Plumber Vereeniging | Traditional Kitchen Renovations, Built-in Cupboards & Reliable Plumbing | Granite Carpentry",
+    "Carpenter Vereeniging | Kitchens, Cupboards & Plumbing",
   description:
-    "River city carpenter & plumber services in Vereeniging. Traditional kitchen renovations, built-in cupboards, granite installation & reliable plumbing. Licensed & insured for Vaal Triangle living. Call 067 601 4490 for free quote.",
+    "Carpenter and plumber in Vereeniging: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
   keywords:
     "carpenter Vereeniging, river city plumber Vereeniging, traditional kitchen renovations Vereeniging, built-in cupboards Vereeniging, granite installation Vereeniging, reliable plumbing Vereeniging, Vaal Triangle carpenter, emergency plumber Vereeniging, heritage plumbing Vereeniging",
   openGraph: {
-    title: "River City Carpenter & Plumber Vereeniging | Traditional Kitchen Renovations & Reliable Plumbing",
+    title: "Carpenter Vereeniging | Kitchens, Cupboards & Plumbing",
     description:
-      "River city carpenter & plumber services in Vereeniging. Traditional kitchen renovations, built-in cupboards, granite installation & reliable plumbing. Licensed & insured for Vaal Triangle living.",
+      "Carpenter and plumber in Vereeniging: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     url: "https://granitecarpentry.co.za/areas/vereeniging",
     siteName: "Granite Carpentry",
     images: [
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "River City Carpenter & Plumber Vereeniging | Traditional Kitchen Renovations & Reliable Plumbing",
+    title: "Carpenter Vereeniging | Kitchens, Cupboards & Plumbing",
     description:
-      "River city carpenter & plumber services in Vereeniging. Traditional kitchen renovations, built-in cupboards, granite installation & reliable plumbing. Licensed & insured for Vaal Triangle living.",
+      "Carpenter and plumber in Vereeniging: kitchens, built-in cupboards, granite installation and emergency plumbing. Free quotes.",
     images: ["https://granitecarpentry.co.za/og-image.png"],
   },
   alternates: {

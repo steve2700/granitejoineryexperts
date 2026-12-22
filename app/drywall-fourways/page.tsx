@@ -5,15 +5,15 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle2, Phone, Mail, MapPin, Clock, Award, Shield, Users } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Drywall Installation Fourways | Expert Drywalling Contractors 2026",
+  title: "Drywall Installation Fourways | New Builds & Renovations",
   description:
-    "Professional drywall installation in Fourways, Monte Casino & Dainfern. Expert drywalling contractors for new builds, extensions & renovations. Call 0676014490 for free quotes.",
+    "Drywall installation in Fourways, Monte Casino and Dainfern for new builds, extensions and renovations. Free quotes.",
   keywords:
     "drywall fourways, drywalling fourways, drywall installation fourways, drywall contractors fourways, fourways drywall, monte casino drywall, dainfern drywall",
   openGraph: {
-    title: "Drywall Installation Fourways | Expert Drywalling Contractors 2026",
+    title: "Drywall Installation Fourways | New Builds & Renovations",
     description:
-      "Professional drywall installation in Fourways, Monte Casino & Dainfern. Expert drywalling contractors for new builds, extensions & renovations.",
+      "Drywall installation in Fourways, Monte Casino and Dainfern for new builds, extensions and renovations. Free quotes.",
     url: "https://granitecarpentry.co.za/drywall-fourways",
     siteName: "Granite Carpentry & Joinery Experts",
     locale: "en_ZA",

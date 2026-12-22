@@ -6,9 +6,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle, ArrowRight, Phone, Star, Award, Users, Clock } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "About Us | Granite & Joinery Experts Johannesburg - 5-Star Rated Carpenter",
+  title: "About Granite Carpentry | Johannesburg Carpenters",
   description:
-    "Learn about Granite & Joinery Experts Johannesburg. 5-star rated carpenter specializing in kitchen renovations, built-in cupboards, and stone installations across Gauteng.",
+    "Meet Granite Carpentry: Johannesburg carpenters and stone installers for kitchens, cupboards, doors and granite. Rated 5.0 on Google.",
   keywords:
     "about Granite Joinery Experts, best carpenter Johannesburg South, 5-star carpenter, professional carpentry Gauteng, trusted carpenter Randburg",
 }
