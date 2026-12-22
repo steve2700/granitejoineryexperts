@@ -2,6 +2,7 @@ import Link from "next/link"
 import { ContactActions } from "@/components/contact-actions"
 import { QuoteFlowButton } from "@/components/quote-flow"
 import { HeroCarousel } from "@/components/hero-carousel"
+import { ServicesGrid } from "@/components/services-grid"
 import { CUTOUT_PRICES, DOOR_PRICES, rand } from "@/lib/prices"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
@@ -11,139 +12,6 @@ import { Separator } from "@/components/ui/separator"
 import { Phone, Star, CheckCircle, Clock, Shield, Award, Users, MapPin, ArrowRight, Quote, Zap } from "lucide-react"
 
 export default function HomePage() {
-  const services = [
-    {
-      title: "Kitchen Renovations",
-      description:
-        "Transform your kitchen with custom cabinetry, premium granite countertops, and modern appliances. Expert Johannesburg kitchen remodeling specialists delivering stunning results.",
-      image: "/Kitchen-renovations-sandton.webp",
-      href: "/kitchen-renovations",
-      price: "From R50,000",
-      duration: "7-14 days",
-      linkText: "Explore Kitchen Renovations",
-    },
-    {
-      title: "Kitchen Cupboards", // Added kitchen cupboards service card
-      description:
-        "Custom kitchen cabinetry with premium finishes. Shaker, modern, and contemporary designs with soft-close mechanisms and durable materials for lasting quality.",
-      image: "/Kitchen-renovations-sandton.webp",
-      href: "/kitchen-cupboards",
-      price: "From R35,000",
-      duration: "5-10 days",
-      linkText: "View Kitchen Cupboard Designs",
-    },
-    {
-      title: "Bathroom Renovations", // Added bathroom renovations service card
-      description:
-        "Complete bathroom makeovers with modern fixtures, tiling, waterproofing, and plumbing. Contemporary, classic, and luxury designs for Johannesburg homes.",
-      image: "/professional-plumber-working.png",
-      href: "/bathroom-renovations",
-      price: "From R45,000",
-      duration: "7-14 days",
-      linkText: "Explore Bathroom Renovations",
-    },
-    {
-      title: "Built-in Cupboards",
-      description:
-        "Bespoke wardrobes, study units, and custom storage solutions maximizing your space. Premium carpentry craftsmanship for Gauteng homes and offices.",
-      image: "/Built-Built-in-Cupboards-Midrand.jpg",
-      href: "/built-in-cupboards",
-      price: "From R15,000",
-      duration: "3-7 days",
-      linkText: "View Built-in Cupboard Options",
-    },
-    {
-      title: "Granite & Quartz",
-      description:
-        "Luxury stone countertops and surfaces with precision installation. Imported and local granite, quartz, and marble for kitchens, bathrooms, and commercial spaces.",
-      image: "/granite-installation-Johannesburg.jpg",
-      href: "/quartz-granite",
-      price: "From R8,000",
-      duration: "2-5 days",
-      linkText: "Discover Granite & Quartz Services",
-    },
-    {
-      title: "Granite Countertops",
-      description:
-        "Premium natural granite countertops with unique patterns. Heat-resistant, scratch-resistant, and luxurious stone surfaces for kitchens and bathrooms.",
-      image: "/granite-installation-Johannesburg.jpg",
-      href: "/granite-countertops",
-      price: "From R1,200/m²",
-      duration: "1-2 weeks",
-      linkText: "View Granite Options",
-    },
-    {
-      title: "Quartz Countertops",
-      description:
-        "Engineered quartz surfaces with consistent patterns. Non-porous, stain-resistant, and low-maintenance countertops from Caesarstone, Silestone, and Compac.",
-      image: "/granite-installation-sandton.jpg",
-      href: "/quartz-countertops",
-      price: "From R3,500/m²",
-      duration: "1-2 weeks",
-      linkText: "Explore Quartz Designs",
-    },
-    {
-      title: "Professional Plumbing",
-      description:
-        "24/7 emergency plumbing, bathroom installations, geyser repairs, and leak detection. Licensed plumbers serving all of Johannesburg and Gauteng.",
-      image: "/professional-plumber-working.png",
-      href: "/plumbing",
-      price: "From R280",
-      duration: "Same day",
-      linkText: "Get Plumbing Services",
-    },
-    {
-      title: "Decking & Flooring",
-      description:
-        "Premium outdoor wooden decking and indoor flooring solutions. Durable materials, expert installation, and weather-resistant treatments for Johannesburg climate.",
-      image: "/beautiful-decking.jpg",
-      href: "/decking-flooring",
-      price: "From R12,000",
-      duration: "3-8 days",
-      linkText: "See Decking & Flooring Work",
-    },
-    {
-      title: "Drywall & Ceilings",
-      description:
-        "Expert drywall installation, ceiling repairs, and suspended ceiling systems. Commercial and residential solutions with quality finishing throughout Gauteng.",
-      image: "/drywall-contractor.jpg",
-      href: "/drywall-ceilings",
-      price: "From R6,000",
-      duration: "2-6 days",
-      linkText: "Learn About Drywall Services",
-    },
-    {
-      title: "Door Installation",
-      description:
-        "Professional door installation including luxury pivot doors, barn doors, security doors, and French doors. Modern and traditional designs for homes and businesses.",
-      image: "/modern-door-installation.jpg",
-      href: "/door-installation",
-      price: "From R4,500",
-      duration: "1-3 days",
-      linkText: "Explore Door Services",
-    },
-    {
-      title: "Granite Supply & Installation",
-      description:
-        "Complete granite supply and installation services. Premium imported and local granite slabs, expert fabrication, and professional installation throughout Gauteng.",
-      image: "/granite-installation-Johannesburg.jpg",
-      href: "/granite-supply-and-installation",
-      price: "From R900/m²",
-      duration: "10-14 days",
-      linkText: "View Supply & Installation",
-    },
-    {
-      title: "Granite Installers Sandton",
-      description:
-        "Expert granite installation in Sandton. Precision templating, professional fabrication, and flawless installation for residential and commercial projects.",
-      image: "/granite-installation-Johannesburg.jpg",
-      href: "/granite-installers-sandton",
-      price: "From R1,200/m²",
-      duration: "1-2 weeks",
-      linkText: "Sandton Installation Services",
-    },
-  ]
-
   const areas = [
     { name: "Johannesburg South", href: "/areas/johannesburg-south" },
     { name: "Sandton", href: "/areas/sandton" },
@@ -296,7 +164,7 @@ export default function HomePage() {
 
               <div className="flex flex-wrap items-center gap-x-6 gap-y-1 text-sm sm:text-base">
                 <QuoteFlowButton className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-amber-300 underline-offset-4 hover:underline">
-                  Build a quote in 4 quick questions <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  Build your quote in a few taps <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </QuoteFlowButton>
                 <Link href="/portfolio" className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-white underline-offset-4 hover:underline">
                   See our work <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -353,55 +221,13 @@ export default function HomePage() {
               Complete Home Improvement & Renovation Solutions Across Gauteng
             </h2>
             <p className="text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto">
-              From luxury kitchen makeovers to emergency plumbing repairs - we deliver world-class craftsmanship with
-              premium materials, expert installation, and unmatched customer service throughout Johannesburg, Pretoria,
-              and surrounding areas.
+              Doors, kitchens, built-in cupboards, granite and oven cutouts, ceilings, plumbing and more, done by our team
+              across Johannesburg, Pretoria and the rest of Gauteng. Tap Get a quote on any service and answer a few quick
+              questions.
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-            {services.map((service, index) => (
-              <Card key={index} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg">
-                <div className="relative overflow-hidden rounded-t-lg">
-                  <Image
-                    src={service.image || "/placeholder.svg"}
-                    alt={service.title}
-                    width={400}
-                    height={250}
-                    className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute top-4 left-4">
-                    <Badge className="bg-amber-600 text-white">{service.price}</Badge>
-                  </div>
-                </div>
-                <CardHeader>
-                  <CardTitle className="text-xl group-hover:text-amber-600 transition-colors">
-                    {service.title}
-                  </CardTitle>
-                  <CardDescription className="text-slate-600">{service.description}</CardDescription>
-                </CardHeader>
-                <CardContent>
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="flex items-center space-x-2 text-sm text-slate-500">
-                      <Clock className="h-4 w-4" />
-                      <span>{service.duration}</span>
-                    </div>
-                    <div className="flex items-center space-x-1">
-                      {[...Array(5)].map((_, i) => (
-                        <Star key={i} className="h-4 w-4 text-amber-400 fill-current" />
-                      ))}
-                    </div>
-                  </div>
-                  <Button asChild className="w-full bg-amber-600 hover:bg-amber-700">
-                    <Link href={service.href}>
-                      {service.linkText}
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </Link>
-                  </Button>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
+          <ServicesGrid />
 
           {/* Drywall location services section */}
           <div className="mt-16 pt-16 border-t border-slate-200">

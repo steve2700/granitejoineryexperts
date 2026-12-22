@@ -3,44 +3,10 @@
 import { useEffect, useRef, useState } from "react"
 import { ArrowLeft, ArrowRight, X } from "lucide-react"
 import { Modal } from "@/components/modal"
+import { Reveal } from "@/components/reveal"
 import { QuoteFlow, type QuoteProject } from "@/components/quote-flow"
 import { CONTACT } from "@/lib/contact"
 import { PORTFOLIO_FILTERS, imgSrc, imgSrcSet, largestSrc, portfolio, type PortfolioItem } from "@/lib/portfolio"
-
-// Photos fade in gently as you scroll to them. Photos already on screen stay still, so nothing flickers.
-function Reveal({ children, className = "" }: { children: React.ReactNode; className?: string }) {
-  const ref = useRef<HTMLDivElement>(null)
-  const [state, setState] = useState<"still" | "waiting" | "in">("still")
-
-  useEffect(() => {
-    const el = ref.current
-    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
-    if (el.getBoundingClientRect().top < window.innerHeight) return
-    setState("waiting")
-    const seen = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setState("in")
-          seen.disconnect()
-        }
-      },
-      { rootMargin: "0px 0px -8% 0px" },
-    )
-    seen.observe(el)
-    return () => seen.disconnect()
-  }, [])
-
-  return (
-    <div
-      ref={ref}
-      className={`${className} ${state === "waiting" ? "opacity-0" : ""} ${
-        state === "in" ? "duration-700 animate-in fade-in slide-in-from-bottom-4 fill-mode-both" : ""
-      }`}
-    >
-      {children}
-    </div>
-  )
-}
 
 export function PortfolioGallery() {
   const [filter, setFilter] = useState<(typeof PORTFOLIO_FILTERS)[number]>("All")
@@ -112,7 +78,7 @@ export function PortfolioGallery() {
               </span>
               <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 pb-4 pr-[26%] pt-14 text-white">
                 <span className="block text-sm font-bold leading-snug">{item.title}</span>
-                <span className="mt-1 block text-xs opacity-90">Tap to see it larger</span>
+                <span className="mt-1 block text-xs opacity-90">{item.suburb ? `${item.suburb} · Tap to see it larger` : "Tap to see it larger"}</span>
               </span>
             </button>
           </Reveal>
@@ -157,13 +123,13 @@ export function PortfolioGallery() {
               )}
             </div>
             <div className="space-y-3 overflow-y-auto p-5 sm:p-6">
-              <p className="text-xs font-bold uppercase tracking-wide text-amber-700">{current.category}</p>
+              <p className="text-xs font-bold uppercase tracking-wide text-amber-700">{current.category}{current.suburb ? ` · ${current.suburb}` : ""}</p>
               <h2 className="text-xl font-black text-slate-900">{current.title}</h2>
               <p className="text-slate-700">{current.blurb}</p>
               <button
                 type="button"
                 onClick={() => {
-                  setFlow({ title: current.title, image: largestSrc(current) })
+                  setFlow({ title: current.title, image: largestSrc(current), category: current.category })
                   setActive(null)
                 }}
                 className="flex min-h-14 w-full items-center justify-center gap-2 rounded-xl bg-amber-500 px-4 text-lg font-black text-slate-950 transition-transform hover:-translate-y-0.5 motion-reduce:transition-none"
