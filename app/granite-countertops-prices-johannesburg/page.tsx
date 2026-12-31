@@ -1,3 +1,5 @@
+import { LongAnswers } from "@/components/long-answers"
+import { granitePrices } from "@/lib/long-answers"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { Wrench, CheckCircle, Clock, Shield, MapPin, Phone, Mail, Calendar, DollarSign, TrendingUp, Award } from "lucide-react"
@@ -472,91 +474,7 @@ export default function GraniteCountertopsPricesJohannesburgPage() {
         </div>
       </section>
 
-      {/* FAQ */}
-      <section className="py-16 px-4 md:px-6">
-        <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Pricing Questions Answered</h2>
-
-          <div className="space-y-4">
-            <Card>
-              <CardHeader>
-                <CardTitle>How much does granite cost per square meter in Johannesburg?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  Granite prices range from R2,500/m² for budget options like Kashmir White, to R8,500/m² for exotic
-                  stones like Azul Aran. Mid-range options like Absolute Black average R3,800/m². All prices include
-                  supply and professional installation.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>What's the average cost for a kitchen granite installation?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  A typical medium kitchen (8-10m²) costs R24,000-R48,000 depending on granite choice. Small kitchens
-                  (4-6m²) range R12,000-R29,000, while large kitchens with islands (12-15m²) cost R36,000-R127,500.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>Are there cheaper alternatives to granite?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  Quartz countertops offer similar pricing (R2,800-R6,500/m²) with lower maintenance. Laminate is
-                  significantly cheaper but less durable. For natural stone beauty and durability, granite offers
-                  excellent value.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>Do you offer payment plans?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  Yes, we offer flexible payment options. Typically 50% deposit to order materials, balance on
-                  completion. We can discuss customized payment plans for larger projects. Call 067 601 4490 to discuss
-                  options.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>How accurate are online price estimates?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  Online estimates provide ballpark figures. For accurate pricing, we need to assess your space, measure
-                  dimensions, discuss granite preferences, and understand specific requirements like cutouts and edge
-                  profiles. We offer free on-site quotes.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>What's included in your quoted prices?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  Our quotes include granite supply, professional fabrication, templating, installation, standard edges,
-                  sealing, and cleanup. Additional costs may apply for waterfall edges, multiple cutouts, or old
-                  countertop removal if required.
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
+      <LongAnswers set={granitePrices} />
 
       {/* Related Services */}
       <section className="py-16 px-4 md:px-6 bg-muted/30">

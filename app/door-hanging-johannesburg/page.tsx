@@ -1,3 +1,5 @@
+import { LongAnswers } from "@/components/long-answers"
+import { doorHanging } from "@/lib/long-answers"
 import { DoorPrices } from "@/components/door-prices"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
 import type { Metadata } from "next"
@@ -98,36 +100,7 @@ const schemaMarkup = {
         { "@type": "ListItem", "position": 4, "name": `Door Hanging ${CITY}` },
       ],
     },
-    {
-      "@type": "FAQPage",
-      "@id": `${CANONICAL}#faq`,
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": `How much does door hanging cost in ${CITY}?`,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": `Door hanging in ${CITY} costs R650 per standard interior door and R850 per standard exterior door. A R300 call-out fee applies when we come for one door only; for two or more doors there is no call-out fee. Non-standard doors are priced per door, so send a photo for an accurate quote.`,
-          },
-        },
-        {
-          "@type": "Question",
-          "name": `Can you fix a door that won’t close or locks badly?`,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": `Yes. Most issues come from hinge sag, frame movement, latch/strike misalignment, swollen doors, or a door scraping the floor. We adjust hinges, plane/trim if needed, and realign the lock & strike.`,
-          },
-        },
-        {
-          "@type": "Question",
-          "name": `Do you supply doors, hinges and locksets?`,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": `Yes. We can supply and fit doors, hinges, locksets and handles — or install customer-supplied items. We’ll advise the best option based on budget and door type.`,
-          },
-        },
-      ],
-    },
+    
   ],
 }
 
@@ -645,43 +618,7 @@ export default function DoorHangingCityPage() {
 </section>
 
 
-      {/* FAQ - bigger */}
-      <section className="py-16 bg-white">
-        <div className="container mx-auto max-w-4xl">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">
-              FAQ — Door Hanging {CITY}
-            </h2>
-          </div>
-
-          <div className="space-y-6">
-            {[
-              { q: `How much does door hanging cost in ${CITY}?`, a: `Standard interior doors are R650 each and standard exterior doors R850 each. A R300 call-out fee applies when we come for one door only; there is no call-out fee for two or more doors. Other work depends on the door type, hinges, trimming and lock alignment, so send photos for a quick estimate.` },
-              { q: `Can you fix a door that won’t close?`, a: `Yes. We fix hinge sag, latch/strike misalignment, swollen doors, and scraping floors. Most jobs are done same day.` },
-              { q: `Do you supply doors and locksets?`, a: `Yes. We can supply and fit doors, hinges, locksets and handles — or install customer-supplied items.` },
-              { q: `How long does a door hanging job take?`, a: `Most interior door hanging and alignment jobs take 1–2 hours depending on trimming and lock alignment.` },
-              { q: `My door is scraping the floor — can you fix it without replacing the door?`, a: `Usually yes. We adjust hinges or trim carefully (only what’s needed) and reset gaps for a clean finish.` },
-              { q: `Can you replace a bathroom door quickly?`, a: `Yes. Bathroom door replacement is a popular quick job. We can match a white door and fit a lockset for privacy.` },
-              { q: `Do you work in complexes and apartments?`, a: `Yes. We’re apartment-friendly — clean, efficient, and we can follow body corporate rules and access times.` },
-              { q: `Can you align the lock so it stops jamming?`, a: `Yes. We align the latch and strike plate so the door locks properly without forcing or slamming.` },
-              { q: `Do you do emergency call-outs?`, a: `If your door can’t close/lock and it’s urgent, call us — we can often assist same day depending on location.` },
-              { q: `What information do you need to quote fast?`, a: `Send: 3 photos (door + hinges + lock area), door type (interior/exterior), and your suburb.` },
-            ].map((item) => (
-              <Card key={item.q}>
-                <CardHeader>
-                  <CardTitle className="flex items-center text-lg">
-                    <WhatsAppIcon className="w-5 h-5 text-amber-600 mr-2" />
-                    {item.q}
-                  </CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-slate-700 text-sm">{item.a}</p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
+            <LongAnswers set={doorHanging} />
 
       {/* Final CTA */}
       <section className="py-16 bg-gradient-to-r from-amber-600 to-amber-700 text-white">

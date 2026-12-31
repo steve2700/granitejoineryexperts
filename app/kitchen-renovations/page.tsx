@@ -1,3 +1,5 @@
+import { LongAnswers } from "@/components/long-answers"
+import { kitchenRenovations } from "@/lib/long-answers"
 import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
@@ -5,7 +7,6 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { CheckCircle, Star, Shield, Award, Phone, ArrowRight, Home, ChefHat } from "lucide-react"
-import { FAQAccordion } from "@/components/faq-accordion"
 
 export const metadata: Metadata = {
   title: "Kitchen Renovations Johannesburg | Free Quotes",
@@ -35,29 +36,6 @@ export const metadata: Metadata = {
     },
   },
 }
-
-const kitchenFAQs = [
-  {
-    question: "How much does a kitchen renovation cost in Johannesburg?",
-    answer:
-      "Kitchen renovation costs in Johannesburg vary based on size, materials, and scope of work. Basic renovations start from R80,000, mid-range renovations R120,000-R250,000, and luxury renovations R300,000+. Factors affecting cost include cabinet quality, countertop materials (granite R1,200-R2,000/m², quartz R1,500-R2,500/m²), appliances, plumbing changes, and electrical work. We provide detailed quotes with no hidden costs during our free consultation.",
-  },
-  {
-    question: "How long does a kitchen renovation take in Sandton and Randburg?",
-    answer:
-      "Kitchen renovation timelines depend on project complexity. Simple updates (painting, countertops, hardware) take 1-2 weeks. Full renovations with new cabinets, countertops, and appliances take 3-4 weeks. Major renovations involving plumbing, electrical, and structural changes take 5-8 weeks. We provide detailed project schedules and coordinate with other trades to minimize delays. Weather and permit approvals can affect timelines in Johannesburg.",
-  },
-  {
-    question: "What kitchen renovation services do you provide in Johannesburg?",
-    answer:
-      "We provide comprehensive kitchen renovation services including custom cabinet design and installation, granite and quartz countertops, kitchen islands, backsplash installation, plumbing and electrical work, flooring installation, lighting design, appliance installation, and project management. Our team handles everything from initial design consultation to final cleanup, ensuring a seamless renovation experience throughout Johannesburg, Sandton, Randburg, and Midrand.",
-  },
-  {
-    question: "Do you provide kitchen design services with 3D visualization?",
-    answer:
-      "Yes, we provide complete kitchen design services with 3D modeling and visualization. Our experienced designers create detailed plans showing layout, materials, colors, and finishes before construction begins. This helps you visualize your new kitchen and make informed decisions about design elements. We offer multiple design revisions and work closely with you to ensure the final design meets your functional needs and aesthetic preferences.",
-  },
-]
 
 export default function KitchenRenovationsPage() {
   return (
@@ -106,7 +84,7 @@ export default function KitchenRenovationsPage() {
                 offers: {
                   "@type": "Offer",
                   priceCurrency: "ZAR",
-                  priceRange: "R80000-R500000",
+                  priceRange: "R50000-R500000",
                   availability: "https://schema.org/InStock",
                 },
                 hasOfferCatalog: {
@@ -163,17 +141,7 @@ export default function KitchenRenovationsPage() {
                   },
                 ],
               },
-              {
-                "@type": "FAQPage",
-                mainEntity: kitchenFAQs.map((faq) => ({
-                  "@type": "Question",
-                  name: faq.question,
-                  acceptedAnswer: {
-                    "@type": "Answer",
-                    text: faq.answer,
-                  },
-                })),
-              },
+              
             ],
           }),
         }}
@@ -514,20 +482,7 @@ export default function KitchenRenovationsPage() {
         </div>
       </section>
 
-      {/* FAQ Section */}
-      <section className="py-16 bg-slate-50">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
-              <p className="text-lg text-slate-600">
-                Get answers to common questions about our kitchen renovation services in Johannesburg.
-              </p>
-            </div>
-            <FAQAccordion faqs={kitchenFAQs} />
-          </div>
-        </div>
-      </section>
+      <LongAnswers set={kitchenRenovations} />
 
       {/* Internal Linking Section */}
       <section className="py-16 bg-white">

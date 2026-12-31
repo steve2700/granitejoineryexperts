@@ -1,3 +1,5 @@
+import { LongAnswers } from "@/components/long-answers"
+import { kitchenCost } from "@/lib/long-answers"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { 
@@ -781,125 +783,7 @@ export default function KitchenRenovationCostJohannesburgPage() {
         </div>
       </section>
 
-      {/* FAQ */}
-      <section className="py-16 px-4 md:px-6 bg-muted/30">
-        <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
-            Kitchen Renovation Cost Questions Answered
-          </h2>
-
-          <div className="space-y-4">
-            <Card>
-              <CardHeader>
-                <CardTitle>How much does a kitchen renovation cost in Johannesburg?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  Kitchen renovations in Johannesburg range from R50,000 for basic budget updates to R500,000+ for 
-                  luxury renovations. A typical mid-range family kitchen costs R150,000-R300,000, including cupboards, 
-                  countertops, appliances, tiling, and labor. The final cost depends on kitchen size, material choices, 
-                  and scope of work.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>What's the biggest expense in a kitchen renovation?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  Kitchen cupboards and cabinetry typically account for 40-45% of your total budget, making them the 
-                  largest single expense. Countertops are the second biggest cost at 20-25%, followed by appliances at 
-                  15-20%. This is why it's crucial to get multiple quotes and compare quality carefully.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>How long does a kitchen renovation take?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  A complete kitchen renovation typically takes 6-12 weeks from planning to completion. This includes 
-                  2-4 weeks for planning and design, 2-5 days for demolition, 1-2 weeks for structural and electrical 
-                  work, 2-4 weeks for installation, and 3-5 days for finishing touches. Larger or more complex projects 
-                  may take longer.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>Can I renovate my kitchen for under R100,000?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  Yes, a budget-friendly kitchen renovation is possible for R50,000-R100,000 if you keep the existing 
-                  layout, choose affordable materials like laminate cupboards and standard granite, and handle some tasks 
-                  yourself like demolition and painting. Focus on essential updates rather than luxury finishes.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>Should I move out during the renovation?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  Most homeowners stay in their homes during kitchen renovations by setting up a temporary kitchen with 
-                  a microwave, kettle, and small fridge in another room. However, if you have young children, health 
-                  concerns, or a very extensive renovation, you might prefer to stay elsewhere for 2-3 weeks during the 
-                  most disruptive phases.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>Do I need permits for a kitchen renovation in Johannesburg?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  If you're only replacing cupboards and countertops without structural changes, you typically don't need 
-                  building plans. However, you'll need electrical and plumbing Certificates of Compliance (COCs). If 
-                  knocking down walls or making structural changes, you'll need approved building plans from your local 
-                  municipality. Budget R2,000-R8,000 for permits and inspections.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>What's the best time of year to renovate?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  May to July is often considered the best time for kitchen renovations in Johannesburg. Contractors are 
-                  less busy, you may get better rates, and the mild weather is ideal for having windows open during 
-                  messy work. Avoid December holidays when contractors take leave and suppliers have limited stock.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>How can I maximize my budget?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  Keep the existing layout to avoid expensive plumbing and electrical changes. Mix high and low—splurge 
-                  on visible items like countertops but save on hidden elements. Get multiple quotes and time your 
-                  purchases during sales. Consider refacing cabinets instead of replacing if they're structurally sound. 
-                  These strategies can save you 20-40% on total costs.
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
+      <LongAnswers set={kitchenCost} />
 
       {/* Related Services */}
       <section className="py-16 px-4 md:px-6">
