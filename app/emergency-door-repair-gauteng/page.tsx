@@ -1,3 +1,5 @@
+import { LongAnswers } from "@/components/long-answers"
+import { emergencyDoor } from "@/lib/long-answers"
 import type { Metadata } from 'next'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
@@ -453,6 +455,8 @@ export default function EmergencyDoorRepairGautengPage() {
           </div>
         </div>
       </section>
+
+      <LongAnswers set={emergencyDoor} tone="grey" />
 
       {/* CTA Section */}
       <section className="py-16 bg-gradient-to-br from-amber-600 to-amber-700 text-white">
